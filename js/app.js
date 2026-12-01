@@ -7,6 +7,7 @@ A.addEventListener('click',e=>{const b=e.target.closest('[data-a]');if(!b)return
  else if(a==='nivel')cfg.nivel=v==='mix'?'mix':+v;
  else if(a==='tema'){cfg.fallas=false;const t=TEMAS.find(x=>esc(x)===v);cfg.temas.has(t)?cfg.temas.size>1&&cfg.temas.delete(t):cfg.temas.add(t)}
  else if(a==='sortr')dsort=v;else if(a==='exp')return exportJ();else if(a==='imp')return $('#fi').click();else if(a==='rst'){if(!confirm('¿Borrar todos los registros y las preguntas falladas?'))return;DB.rec=[];DB.fail={};save()}
+ else if(a==='fmt')cfg.test=v==='test';
  else if(a==='n')cfg.n=+v;else if(a==='mode')cfg.mode=v;
  else if(a==='go'||a==='again')return start();
  else if(a==='wrong')return start(sh(S.qs.filter(x=>!good(x)).map(x=>x.id)));

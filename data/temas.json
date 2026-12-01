@@ -57,5 +57,20 @@
 {"id": 56, "fuente_id": "ED", "nombre": "Tema 4. Enfermedades sistémicas y trastornos mentales"},
 {"id": 57, "fuente_id": "ED", "nombre": "Tema 5. Aparato circulatorio"},
 {"id": 58, "fuente_id": "ED", "nombre": "Tema 6. Aparato respiratorio"},
-{"id": 59, "fuente_id": "ED", "nombre": "Tema 7. Aparato digestivo"}
+{"id": 59, "fuente_id": "ED", "nombre": "Tema 7. Aparato digestivo"},
+{"id": 60, "fuente_id": "S8", "nombre": "S8 · Anatomía, hemorragia y úlceras"},
+{"id": 61, "fuente_id": "S8", "nombre": "S8 · Peritonitis y hernias"},
+{"id": 62, "fuente_id": "S8", "nombre": "S8 · Hígado y páncreas"},
+{"id": 63, "fuente_id": "S8", "nombre": "S8 · Vesícula, ostomías y procedimientos"},
+{"id": 64, "fuente_id": "S8", "nombre": "S8 · Casos prácticos de clase"},
+{"id": 65, "fuente_id": "S8", "nombre": "S8 · Autotest rápido y dudas"},
+{"id": 66, "fuente_id": "S8", "nombre": "Relacionar · S8 Digestivo"},
+{"id": 67, "fuente_id": "GV", "nombre": "Guía · Autoevaluación (32 preguntas)"},
+{"id": 68, "fuente_id": "GV", "nombre": "Guía · Autotest T1-T2 (introducción e infecciosas)"},
+{"id": 69, "fuente_id": "GV", "nombre": "Guía · Autotest T3-T4 (neoplasias y sistémicas)"},
+{"id": 70, "fuente_id": "GV", "nombre": "Guía · Autotest T5-T7 (circulatorio, respiratorio y digestivo)"},
+{"id": 71, "fuente_id": "GV", "nombre": "Guía · Quién va primero (secuenciación)"},
+{"id": 72, "fuente_id": "GV", "nombre": "Guía · Errores típicos en casos resueltos"},
+{"id": 73, "fuente_id": "GV", "nombre": "Guía · Casos resueltos T2-T4"},
+{"id": 74, "fuente_id": "GV", "nombre": "Relacionar · Guía T1-T7"}
 ]

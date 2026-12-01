@@ -1,11 +1,11 @@
 /* Panel de conocimiento: consulta y búsqueda de glosarios, claves, guía básica, apuntes de clase, enlaces e índices de los manuales.
    Los datos (data/conocimiento.js) se cargan solo al abrir la pestaña. */
 const KB={d:null,q:'',src:'',tipo:'',n:20,rows:[]};
-const KLAB={examen:'Examen',guia:'Guía básica',apunte:'Apuntes',glosario:'Glosario',vocabulario:'Glosario',clave:'Clave',importante:'Importante',curiosidad:'Curiosidad',enlace:'Enlace',indice:'Índice'};
-const KSHORT={UF1:'UF1 · Introducción',UF2:'UF2 · Infecciosas',UF3:'UF3 · Neoplasias',UF4:'UF4 · Otras patologías',UF5:'UF5 · Circulatorio',UF6:'UF6 · Respiratorio',UF7:'UF7 · Digestivo',UF8:'UF8 · Embarazo y parto',S12:'Apuntes de sesiones 1-2',S34:'Apuntes de sesiones 3-4',GUIA:'Guía básica'};
-const KGROUP={examen:['examen'],guia:['guia'],glosario:['glosario','vocabulario'],clave:['clave','importante','curiosidad'],apunte:['apunte'],enlace:['enlace'],indice:['indice']};
-const KTIPOS=[['','Todo (sin índices)'],['examen','Qué se pide en el examen'],['guia','Guía básica'],['glosario','Glosario'],['clave','Claves, avisos y curiosidades'],['apunte','Apuntes de clase'],['enlace','Enlaces y vídeos'],['indice','Índices de los manuales']];
-const KPRAC={UF1:['U1'],UF2:['U2'],UF3:['U3','S3'],UF4:['S4']};
+const KLAB={estudio:'Guía de estudio',examen:'Examen',guia:'Guía básica',apunte:'Apuntes',glosario:'Glosario',vocabulario:'Glosario',clave:'Clave',importante:'Importante',curiosidad:'Curiosidad',enlace:'Enlace',indice:'Índice'};
+const KSHORT={UF1:'UF1 · Introducción',UF2:'UF2 · Infecciosas',UF3:'UF3 · Neoplasias',UF4:'UF4 · Otras patologías',UF5:'UF5 · Circulatorio',UF6:'UF6 · Respiratorio',UF7:'UF7 · Digestivo',UF8:'UF8 · Embarazo y parto',S12:'Apuntes de sesiones 1-2',S34:'Apuntes de sesiones 3-4',S8:'Apuntes sesión 8 · Digestivo',GV:'Guía de estudio T1-T7',GUIA:'Guía básica'};
+const KGROUP={estudio:['estudio'],examen:['examen'],guia:['guia'],glosario:['glosario','vocabulario'],clave:['clave','importante','curiosidad'],apunte:['apunte'],enlace:['enlace'],indice:['indice']};
+const KTIPOS=[['','Todo (sin índices)'],['examen','Qué se pide en el examen'],['guia','Guía básica'],['estudio','Guía de estudio T1-T7'],['glosario','Glosario'],['clave','Claves, avisos y curiosidades'],['apunte','Apuntes de clase'],['enlace','Enlaces y vídeos'],['indice','Índices de los manuales']];
+const KPRAC={UF1:['U1'],UF2:['U2'],UF3:['U3','S3'],UF4:['S4'],S8:['S8'],GV:['GV']};
 const kn=s=>String(s||'').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'');
 const loadKB=()=>new Promise((ok,ko)=>{if(window.CONOCIMIENTO)return ok(window.CONOCIMIENTO);const s=document.createElement('script');s.src='data/conocimiento.js';s.onload=()=>ok(window.CONOCIMIENTO);s.onerror=ko;document.head.appendChild(s)});
 const kterms=()=>kn(KB.q).split(/\s+/).filter(Boolean);
@@ -17,7 +17,7 @@ function kfilter(){const T=kterms(),g=KGROUP[KB.tipo];
 function hl(s){s=String(s||'');const T=kterms();if(!T.length)return esc(s);const n=kn(s),R=[];T.forEach(t=>{for(let p=n.indexOf(t);p>=0;p=n.indexOf(t,p+t.length))R.push([p,p+t.length])});if(!R.length)return esc(s);
  R.sort((a,b)=>a[0]-b[0]);const M=[];R.forEach(r=>{const l=M[M.length-1];l&&r[0]<=l[1]?l[1]=Math.max(l[1],r[1]):M.push([...r])});let o='',c=0;M.forEach(([a,b])=>{o+=esc(s.slice(c,a))+'<mark>'+esc(s.slice(a,b))+'</mark>';c=b});return o+esc(s.slice(c))}
 const kref=i=>{const p=i.pagina?' · pág. '+i.pagina:'',s0=(i.seccion||'').split(' › ').pop(),sc=s0?' · '+(s0.length>64?s0.slice(0,64).replace(/\s+\S*$/,'')+'…':s0):'';
- return i.manual_id==='GUIA'?'Guía básica'+sc+p:/^UF/.test(i.manual_id)?'Manual '+i.manual_id+sc+p:'Apuntes de clase'+(i.uf?' · '+i.uf:'')};
+ return i.manual_id==='GV'?'Guía de estudio'+sc:i.manual_id==='S8'?'Apuntes sesión 8'+sc:i.manual_id==='GUIA'?'Guía básica'+sc+p:/^UF/.test(i.manual_id)?'Manual '+i.manual_id+sc+p:'Apuntes de clase'+(i.uf?' · '+i.uf:'')};
 function kcard(i){const long=i.texto.length>380,id='kt'+i.id,pr=KPRAC[i.uf]&&!['indice','enlace','guia'].includes(i.tipo)?`<button class="b g s" type="button" data-kb="prac" data-uf="${i.uf}">Practicar ${i.uf}</button>`:'';
  return`<li class="kc"><article aria-labelledby="kh${i.id}"><div class="kh"><span class="kb k-${i.tipo}">${KLAB[i.tipo]}</span><span class="kr">${esc(kref(i))}</span></div><h3 id="kh${i.id}" tabindex="-1">${hl(i.titulo)}</h3>${i.texto?`<div class="kt${long?' clamp':''}" id="${id}">${hl(i.texto)}</div>`:''}${long||i.url||pr?`<div class="row">${long?`<button class="b g s" type="button" data-kb="more" data-id="${i.id}" aria-expanded="false" aria-controls="${id}">Leer más</button>`:''}${i.url?`<a class="b g s" href="${esc(i.url)}" target="_blank" rel="noopener noreferrer">Abrir enlace<span class="sr-only"> (se abre en otra pestaña)</span></a>`:''}${pr}</div>`:''}</article></li>`}
 function krender(focusFrom){KB.rows=kfilter();const r=KB.rows,box=document.getElementById('kres');if(!box)return;box.innerHTML=r.slice(0,KB.n).map(kcard).join('');

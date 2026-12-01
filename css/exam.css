@@ -51,3 +51,5 @@ h3{font:700 19px Georgia,serif;margin:26px 0 8px}
 .ml.ok{border-color:var(--ok);background:var(--okb)}.ml.no{border-color:var(--bad);background:var(--badb)}
 .mr.used{opacity:.45}.ml:disabled,.mr:disabled{cursor:default}
 @media(max-width:620px){.mt{grid-template-columns:1fr}}
+
+.tnote{color:var(--mute);font-weight:500;display:inline-block;margin-top:6px}

@@ -6,5 +6,7 @@
 {"id": "U2", "tipo": "unidad", "titulo": "Unidad 2", "orden": 5, "hue": 30},
 {"id": "U3", "tipo": "unidad", "titulo": "Unidad 3", "orden": 6, "hue": 345},
 {"id": "BC", "tipo": "banco", "titulo": "Banco de preguntas de Conceptos", "orden": 7, "hue": 125},
-{"id": "ED", "tipo": "especial", "titulo": "Preguntas especiales del docente", "orden": 8, "hue": 50}
+{"id": "ED", "tipo": "especial", "titulo": "Preguntas especiales del docente", "orden": 8, "hue": 50},
+{"id": "S8", "tipo": "sesion", "titulo": "Sesión 8", "orden": 9, "hue": 195},
+{"id": "GV", "tipo": "guia", "titulo": "Guía de estudio T1-T7", "orden": 10, "hue": 262}
 ]

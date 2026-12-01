@@ -89,3 +89,8 @@ contraste mínimo 5,25:1. Comprobado en Chromium a 375 y 320 px.
 
 ## Documentación
 `docs/modelo-conocimiento.md`, `docs/PUBLICAR.md`, `db/schema.sql`, `tools/hash-user.js`.
+
+
+## Novedades (diciembre 2026)
+- **Sesión 8 (aparato digestivo)** y **Guía de estudio T1-T7**: 184 preguntas nuevas (788 en total), 78 fichas de conocimiento con sus explicaciones y 15 temas nuevos. Se regeneran con `tools/` (ver scripts de construcción).
+- **Formato del examen → «Todo tipo test»** (Configuración, paso 2): la codificación se presenta eligiendo el conjunto de códigos correcto, «relacionar» pasa a «¿con cuál se relaciona…?» y la selección múltiple a «elige la opción correcta». Todas valen +1 / −⅓.
