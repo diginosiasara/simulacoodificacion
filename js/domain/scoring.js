@@ -17,6 +17,6 @@ const toTest=q=>{if(q.t==='mc'||q.t==='vf')return q;
  if(q.t==='match'){const i=Math.random()*q.L.length|0,o=[q.Rt[i],...sh([...q.Rt.filter((_,j)=>j!==i),...q.X]).slice(0,3)];if(o.length<3)o.push(NINGUNA);const m=q.q.match(/<b>(.*?)<\/b>/);
   return{...q,t:'mc',t0:'match',q:(m?'<b>'+m[1]+'</b><br>':'')+'¿Con cuál de estas opciones se relaciona «'+q.L[i]+'»?',o,c:0,L:undefined,Rt:undefined,X:undefined,exp:'«'+q.L[i]+'» → '+q.Rt[i]+'. Pares completos: '+q.L.map((l,j)=>l+' → '+q.Rt[j]).join(' · '),h:undefined}}
  return q};
-const prep=q=>{if(cfg.test)q=toTest(q);if(q.t==='match')return{...q,R:sh([...q.Rt.map((t,i)=>({t,i})),...q.X.map((t,j)=>({t,i:-1-j}))]),a:q.L.map(()=>-1),sl:-1,f:0,hu:0,lock:0};const ord=sh(q.o.map((_,i)=>i)),o=ord.map(i=>q.o[i]),c=ord.indexOf(q.c);
+const prep=q=>{if(cfg.test)q=toTest(q);if(q.t==='match')return{...q,R:sh([...q.Rt.map((t,i)=>({t,i})),...q.X.map((t,j)=>({t,i:-1-j}))]),a:q.L.map(()=>-1),sl:-1,f:0,hu:0,lock:0};const ord=sh(q.o.map((_,i)=>i)),fo=cfg.test||q.t==='code'?(x=>cieFmt(x,q.t==='code'||q.t0==='code')):(x=>x),o=ord.map(i=>fo(q.o[i])),c=ord.indexOf(q.c);
  if(q.t==='multi')return{...q,o,cs:q.cs.map(i=>ord.indexOf(i)),a:[],f:0,hu:0,lock:0};
  return q.t==='code'?{...q,o,c,a:{dp:'',ds:Array(Math.max(2,q.ds.length)).fill('')},oa:null,alt:0,skip:0,f:0,hu:0,lock:0}:{...q,o,c,a:null,f:0,hu:0,lock:0}};
