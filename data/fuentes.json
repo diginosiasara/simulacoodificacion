@@ -1,12 +1,79 @@
 [
-{"id": "S1", "tipo": "sesion", "titulo": "Sesión 1", "orden": 1, "hue": 168},
-{"id": "S3", "tipo": "sesion", "titulo": "Sesión 3", "orden": 2, "hue": 285},
-{"id": "S4", "tipo": "sesion", "titulo": "Sesión 4", "orden": 3, "hue": 80},
-{"id": "U1", "tipo": "unidad", "titulo": "Unidad 1", "orden": 4, "hue": 222},
-{"id": "U2", "tipo": "unidad", "titulo": "Unidad 2", "orden": 5, "hue": 30},
-{"id": "U3", "tipo": "unidad", "titulo": "Unidad 3", "orden": 6, "hue": 345},
-{"id": "BC", "tipo": "banco", "titulo": "Banco de preguntas de Conceptos", "orden": 7, "hue": 125},
-{"id": "ED", "tipo": "especial", "titulo": "Preguntas especiales del docente", "orden": 8, "hue": 50},
-{"id": "S8", "tipo": "sesion", "titulo": "Sesión 8", "orden": 9, "hue": 195},
-{"id": "GV", "tipo": "guia", "titulo": "Guía de estudio T1-T7", "orden": 10, "hue": 262}
+ {
+  "id": "S1",
+  "tipo": "sesion",
+  "titulo": "Sesión 1",
+  "orden": 1,
+  "hue": 168
+ },
+ {
+  "id": "S3",
+  "tipo": "sesion",
+  "titulo": "Sesión 3",
+  "orden": 2,
+  "hue": 285
+ },
+ {
+  "id": "S4",
+  "tipo": "sesion",
+  "titulo": "Sesión 4",
+  "orden": 3,
+  "hue": 80
+ },
+ {
+  "id": "U1",
+  "tipo": "unidad",
+  "titulo": "Unidad 1",
+  "orden": 4,
+  "hue": 222
+ },
+ {
+  "id": "U2",
+  "tipo": "unidad",
+  "titulo": "Unidad 2",
+  "orden": 5,
+  "hue": 30
+ },
+ {
+  "id": "U3",
+  "tipo": "unidad",
+  "titulo": "Unidad 3",
+  "orden": 6,
+  "hue": 345
+ },
+ {
+  "id": "BC",
+  "tipo": "banco",
+  "titulo": "Banco de preguntas de Conceptos",
+  "orden": 7,
+  "hue": 125
+ },
+ {
+  "id": "ED",
+  "tipo": "especial",
+  "titulo": "Preguntas especiales del docente",
+  "orden": 8,
+  "hue": 50
+ },
+ {
+  "id": "S8",
+  "tipo": "sesion",
+  "titulo": "Sesión 8",
+  "orden": 9,
+  "hue": 195
+ },
+ {
+  "id": "GV",
+  "tipo": "guia",
+  "titulo": "Guía de estudio T1-T7",
+  "orden": 10,
+  "hue": 262
+ },
+ {
+  "id": "PX",
+  "tipo": "banco",
+  "titulo": "Casos tipo examen (eCIE-Maps)",
+  "orden": 11,
+  "hue": 315
+ }
 ]
