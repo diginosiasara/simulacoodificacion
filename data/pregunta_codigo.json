@@ -1068,5 +1068,1170 @@
   "pregunta_id": 794,
   "codigo": "K74.3",
   "rol": "dp"
+ },
+ {
+  "pregunta_id": 797,
+  "codigo": "A41.51",
+  "rol": "dp"
+ },
+ {
+  "pregunta_id": 797,
+  "codigo": "N39.0",
+  "rol": "ds"
+ },
+ {
+  "pregunta_id": 798,
+  "codigo": "U07.1",
+  "rol": "dp"
+ },
+ {
+  "pregunta_id": 798,
+  "codigo": "J12.82",
+  "rol": "ds"
+ },
+ {
+  "pregunta_id": 799,
+  "codigo": "Z21",
+  "rol": "dp"
+ },
+ {
+  "pregunta_id": 800,
+  "codigo": "B20",
+  "rol": "dp"
+ },
+ {
+  "pregunta_id": 800,
+  "codigo": "B37.0",
+  "rol": "ds"
+ },
+ {
+  "pregunta_id": 801,
+  "codigo": "A15.0",
+  "rol": "dp"
+ },
+ {
+  "pregunta_id": 802,
+  "codigo": "A04.71",
+  "rol": "dp"
+ },
+ {
+  "pregunta_id": 803,
+  "codigo": "J15.212",
+  "rol": "dp"
+ },
+ {
+  "pregunta_id": 804,
+  "codigo": "A08.0",
+  "rol": "dp"
+ },
+ {
+  "pregunta_id": 805,
+  "codigo": "C50.412",
+  "rol": "dp"
+ },
+ {
+  "pregunta_id": 806,
+  "codigo": "C18.7",
+  "rol": "dp"
+ },
+ {
+  "pregunta_id": 806,
+  "codigo": "C78.7",
+  "rol": "ds"
+ },
+ {
+  "pregunta_id": 807,
+  "codigo": "Z51.11",
+  "rol": "dp"
+ },
+ {
+  "pregunta_id": 807,
+  "codigo": "C34.11",
+  "rol": "ds"
+ },
+ {
+  "pregunta_id": 808,
+  "codigo": "D06.9",
+  "rol": "dp"
+ },
+ {
+  "pregunta_id": 809,
+  "codigo": "D39.11",
+  "rol": "dp"
+ },
+ {
+  "pregunta_id": 810,
+  "codigo": "G89.3",
+  "rol": "dp"
+ },
+ {
+  "pregunta_id": 810,
+  "codigo": "C79.51",
+  "rol": "ds"
+ },
+ {
+  "pregunta_id": 811,
+  "codigo": "C22.0",
+  "rol": "dp"
+ },
+ {
+  "pregunta_id": 812,
+  "codigo": "E11.36",
+  "rol": "dp"
+ },
+ {
+  "pregunta_id": 813,
+  "codigo": "E11.65",
+  "rol": "dp"
+ },
+ {
+  "pregunta_id": 814,
+  "codigo": "E10.10",
+  "rol": "dp"
+ },
+ {
+  "pregunta_id": 815,
+  "codigo": "E10.641",
+  "rol": "dp"
+ },
+ {
+  "pregunta_id": 816,
+  "codigo": "E06.3",
+  "rol": "dp"
+ },
+ {
+  "pregunta_id": 817,
+  "codigo": "E66.812",
+  "rol": "dp"
+ },
+ {
+  "pregunta_id": 817,
+  "codigo": "Z68.37",
+  "rol": "ds"
+ },
+ {
+  "pregunta_id": 818,
+  "codigo": "F32.1",
+  "rol": "dp"
+ },
+ {
+  "pregunta_id": 819,
+  "codigo": "F20.0",
+  "rol": "dp"
+ },
+ {
+  "pregunta_id": 820,
+  "codigo": "F50.012",
+  "rol": "dp"
+ },
+ {
+  "pregunta_id": 821,
+  "codigo": "F10.230",
+  "rol": "dp"
+ },
+ {
+  "pregunta_id": 822,
+  "codigo": "F10.231",
+  "rol": "dp"
+ },
+ {
+  "pregunta_id": 823,
+  "codigo": "G30.1",
+  "rol": "dp"
+ },
+ {
+  "pregunta_id": 823,
+  "codigo": "F02.80",
+  "rol": "ds"
+ },
+ {
+  "pregunta_id": 824,
+  "codigo": "M05.79",
+  "rol": "dp"
+ },
+ {
+  "pregunta_id": 825,
+  "codigo": "I21.4",
+  "rol": "dp"
+ },
+ {
+  "pregunta_id": 826,
+  "codigo": "I48.0",
+  "rol": "dp"
+ },
+ {
+  "pregunta_id": 827,
+  "codigo": "I11.0",
+  "rol": "dp"
+ },
+ {
+  "pregunta_id": 827,
+  "codigo": "I50.9",
+  "rol": "ds"
+ },
+ {
+  "pregunta_id": 828,
+  "codigo": "I63.9",
+  "rol": "dp"
+ },
+ {
+  "pregunta_id": 829,
+  "codigo": "I82.412",
+  "rol": "dp"
+ },
+ {
+  "pregunta_id": 830,
+  "codigo": "I20.0",
+  "rol": "dp"
+ },
+ {
+  "pregunta_id": 831,
+  "codigo": "J13",
+  "rol": "dp"
+ },
+ {
+  "pregunta_id": 832,
+  "codigo": "J44.1",
+  "rol": "dp"
+ },
+ {
+  "pregunta_id": 833,
+  "codigo": "J45.41",
+  "rol": "dp"
+ },
+ {
+  "pregunta_id": 834,
+  "codigo": "J93.11",
+  "rol": "dp"
+ },
+ {
+  "pregunta_id": 835,
+  "codigo": "J96.01",
+  "rol": "dp"
+ },
+ {
+  "pregunta_id": 836,
+  "codigo": "I26.92",
+  "rol": "dp"
+ },
+ {
+  "pregunta_id": 837,
+  "codigo": "J90",
+  "rol": "dp"
+ },
+ {
+  "pregunta_id": 838,
+  "codigo": "J21.0",
+  "rol": "dp"
+ },
+ {
+  "pregunta_id": 839,
+  "codigo": "K35.200",
+  "rol": "dp"
+ },
+ {
+  "pregunta_id": 840,
+  "codigo": "K40.90",
+  "rol": "dp"
+ },
+ {
+  "pregunta_id": 841,
+  "codigo": "K80.00",
+  "rol": "dp"
+ },
+ {
+  "pregunta_id": 842,
+  "codigo": "K50.00",
+  "rol": "dp"
+ },
+ {
+  "pregunta_id": 843,
+  "codigo": "K51.50",
+  "rol": "dp"
+ },
+ {
+  "pregunta_id": 844,
+  "codigo": "K26.0",
+  "rol": "dp"
+ },
+ {
+  "pregunta_id": 845,
+  "codigo": "K85.10",
+  "rol": "dp"
+ },
+ {
+  "pregunta_id": 846,
+  "codigo": "K70.31",
+  "rol": "dp"
+ },
+ {
+  "pregunta_id": 847,
+  "codigo": "K57.32",
+  "rol": "dp"
+ },
+ {
+  "pregunta_id": 848,
+  "codigo": "K21.00",
+  "rol": "dp"
+ },
+ {
+  "pregunta_id": 849,
+  "codigo": "J81.0",
+  "rol": "dp"
+ },
+ {
+  "pregunta_id": 849,
+  "codigo": "F17.210",
+  "rol": "ds"
+ },
+ {
+  "pregunta_id": 850,
+  "codigo": "I50.1",
+  "rol": "dp"
+ },
+ {
+  "pregunta_id": 851,
+  "codigo": "J68.1",
+  "rol": "dp"
+ },
+ {
+  "pregunta_id": 852,
+  "codigo": "J18.2",
+  "rol": "dp"
+ },
+ {
+  "pregunta_id": 853,
+  "codigo": "J80",
+  "rol": "dp"
+ },
+ {
+  "pregunta_id": 854,
+  "codigo": "A02.0",
+  "rol": "dp"
+ },
+ {
+  "pregunta_id": 855,
+  "codigo": "A02.1",
+  "rol": "dp"
+ },
+ {
+  "pregunta_id": 856,
+  "codigo": "A02.24",
+  "rol": "dp"
+ },
+ {
+  "pregunta_id": 857,
+  "codigo": "A02.21",
+  "rol": "dp"
+ },
+ {
+  "pregunta_id": 858,
+  "codigo": "A23.0",
+  "rol": "dp"
+ },
+ {
+  "pregunta_id": 859,
+  "codigo": "A27.0",
+  "rol": "dp"
+ },
+ {
+  "pregunta_id": 860,
+  "codigo": "A28.0",
+  "rol": "dp"
+ },
+ {
+  "pregunta_id": 861,
+  "codigo": "B27.12",
+  "rol": "dp"
+ },
+ {
+  "pregunta_id": 862,
+  "codigo": "B27.01",
+  "rol": "dp"
+ },
+ {
+  "pregunta_id": 863,
+  "codigo": "B26.0",
+  "rol": "dp"
+ },
+ {
+  "pregunta_id": 864,
+  "codigo": "B30.1",
+  "rol": "dp"
+ },
+ {
+  "pregunta_id": 865,
+  "codigo": "B34.9",
+  "rol": "dp"
+ },
+ {
+  "pregunta_id": 866,
+  "codigo": "B27.00",
+  "rol": "dp"
+ },
+ {
+  "pregunta_id": 867,
+  "codigo": "B37.32",
+  "rol": "dp"
+ },
+ {
+  "pregunta_id": 868,
+  "codigo": "B37.42",
+  "rol": "dp"
+ },
+ {
+  "pregunta_id": 869,
+  "codigo": "B37.41",
+  "rol": "dp"
+ },
+ {
+  "pregunta_id": 870,
+  "codigo": "B37.7",
+  "rol": "dp"
+ },
+ {
+  "pregunta_id": 871,
+  "codigo": "B20",
+  "rol": "dp"
+ },
+ {
+  "pregunta_id": 871,
+  "codigo": "B39.3",
+  "rol": "ds"
+ },
+ {
+  "pregunta_id": 872,
+  "codigo": "B35.3",
+  "rol": "dp"
+ },
+ {
+  "pregunta_id": 873,
+  "codigo": "N30.01",
+  "rol": "dp"
+ },
+ {
+  "pregunta_id": 873,
+  "codigo": "B96.4",
+  "rol": "ds"
+ },
+ {
+  "pregunta_id": 874,
+  "codigo": "N41.3",
+  "rol": "dp"
+ },
+ {
+  "pregunta_id": 875,
+  "codigo": "G95.89",
+  "rol": "dp"
+ },
+ {
+  "pregunta_id": 876,
+  "codigo": "N34.1",
+  "rol": "dp"
+ },
+ {
+  "pregunta_id": 876,
+  "codigo": "B96.20",
+  "rol": "ds"
+ },
+ {
+  "pregunta_id": 877,
+  "codigo": "N39.0",
+  "rol": "dp"
+ },
+ {
+  "pregunta_id": 877,
+  "codigo": "B96.1",
+  "rol": "ds"
+ },
+ {
+  "pregunta_id": 878,
+  "codigo": "N39.0",
+  "rol": "dp"
+ },
+ {
+  "pregunta_id": 878,
+  "codigo": "B96.83",
+  "rol": "ds"
+ },
+ {
+  "pregunta_id": 879,
+  "codigo": "J15.7",
+  "rol": "dp"
+ },
+ {
+  "pregunta_id": 880,
+  "codigo": "N39.0",
+  "rol": "dp"
+ },
+ {
+  "pregunta_id": 880,
+  "codigo": "B95.2",
+  "rol": "ds"
+ },
+ {
+  "pregunta_id": 881,
+  "codigo": "J01.11",
+  "rol": "dp"
+ },
+ {
+  "pregunta_id": 881,
+  "codigo": "B95.3",
+  "rol": "ds"
+ },
+ {
+  "pregunta_id": 882,
+  "codigo": "J01.40",
+  "rol": "dp"
+ },
+ {
+  "pregunta_id": 883,
+  "codigo": "J02.8",
+  "rol": "dp"
+ },
+ {
+  "pregunta_id": 883,
+  "codigo": "B96.3",
+  "rol": "ds"
+ },
+ {
+  "pregunta_id": 884,
+  "codigo": "J00",
+  "rol": "dp"
+ },
+ {
+  "pregunta_id": 885,
+  "codigo": "J02.9",
+  "rol": "dp"
+ },
+ {
+  "pregunta_id": 886,
+  "codigo": "K29.20",
+  "rol": "dp"
+ },
+ {
+  "pregunta_id": 886,
+  "codigo": "F10.20",
+  "rol": "ds"
+ },
+ {
+  "pregunta_id": 887,
+  "codigo": "K29.41",
+  "rol": "dp"
+ },
+ {
+  "pregunta_id": 888,
+  "codigo": "K29.60",
+  "rol": "dp"
+ },
+ {
+  "pregunta_id": 889,
+  "codigo": "K30",
+  "rol": "dp"
+ },
+ {
+  "pregunta_id": 890,
+  "codigo": "K29.81",
+  "rol": "dp"
+ },
+ {
+  "pregunta_id": 891,
+  "codigo": "R12",
+  "rol": "dp"
+ },
+ {
+  "pregunta_id": 892,
+  "codigo": "C43.31",
+  "rol": "dp"
+ },
+ {
+  "pregunta_id": 893,
+  "codigo": "C43.62",
+  "rol": "dp"
+ },
+ {
+  "pregunta_id": 894,
+  "codigo": "C43.71",
+  "rol": "dp"
+ },
+ {
+  "pregunta_id": 895,
+  "codigo": "C63.2",
+  "rol": "dp"
+ },
+ {
+  "pregunta_id": 896,
+  "codigo": "D03.59",
+  "rol": "dp"
+ },
+ {
+  "pregunta_id": 897,
+  "codigo": "C4A.61",
+  "rol": "dp"
+ },
+ {
+  "pregunta_id": 898,
+  "codigo": "C46.0",
+  "rol": "dp"
+ },
+ {
+  "pregunta_id": 899,
+  "codigo": "C61",
+  "rol": "dp"
+ },
+ {
+  "pregunta_id": 899,
+  "codigo": "R97.21",
+  "rol": "ds"
+ },
+ {
+  "pregunta_id": 900,
+  "codigo": "C61",
+  "rol": "dp"
+ },
+ {
+  "pregunta_id": 900,
+  "codigo": "Z19.1",
+  "rol": "ds"
+ },
+ {
+  "pregunta_id": 901,
+  "codigo": "C63.7",
+  "rol": "dp"
+ },
+ {
+  "pregunta_id": 902,
+  "codigo": "C91.11",
+  "rol": "dp"
+ },
+ {
+  "pregunta_id": 903,
+  "codigo": "C91.12",
+  "rol": "dp"
+ },
+ {
+  "pregunta_id": 904,
+  "codigo": "C91.40",
+  "rol": "dp"
+ },
+ {
+  "pregunta_id": 905,
+  "codigo": "C91.00",
+  "rol": "dp"
+ },
+ {
+  "pregunta_id": 906,
+  "codigo": "Z85.6",
+  "rol": "dp"
+ },
+ {
+  "pregunta_id": 907,
+  "codigo": "Z85.71",
+  "rol": "dp"
+ },
+ {
+  "pregunta_id": 908,
+  "codigo": "C79.52",
+  "rol": "dp"
+ },
+ {
+  "pregunta_id": 909,
+  "codigo": "C92.10",
+  "rol": "dp"
+ },
+ {
+  "pregunta_id": 909,
+  "codigo": "D61.818",
+  "rol": "ds"
+ },
+ {
+  "pregunta_id": 910,
+  "codigo": "C50.412",
+  "rol": "dp"
+ },
+ {
+  "pregunta_id": 910,
+  "codigo": "C77.3",
+  "rol": "ds"
+ },
+ {
+  "pregunta_id": 911,
+  "codigo": "C80.0",
+  "rol": "dp"
+ },
+ {
+  "pregunta_id": 912,
+  "codigo": "C78.01",
+  "rol": "dp"
+ },
+ {
+  "pregunta_id": 913,
+  "codigo": "C18.9",
+  "rol": "dp"
+ },
+ {
+  "pregunta_id": 913,
+  "codigo": "C79.63",
+  "rol": "ds"
+ },
+ {
+  "pregunta_id": 914,
+  "codigo": "C79.32",
+  "rol": "dp"
+ },
+ {
+  "pregunta_id": 915,
+  "codigo": "C79.2",
+  "rol": "dp"
+ },
+ {
+  "pregunta_id": 916,
+  "codigo": "C34.90",
+  "rol": "dp"
+ },
+ {
+  "pregunta_id": 916,
+  "codigo": "C79.72",
+  "rol": "ds"
+ },
+ {
+  "pregunta_id": 917,
+  "codigo": "C32.9",
+  "rol": "dp"
+ },
+ {
+  "pregunta_id": 917,
+  "codigo": "F10.20",
+  "rol": "ds"
+ },
+ {
+  "pregunta_id": 917,
+  "codigo": "F17.210",
+  "rol": "ds"
+ },
+ {
+  "pregunta_id": 918,
+  "codigo": "C34.32",
+  "rol": "dp"
+ },
+ {
+  "pregunta_id": 918,
+  "codigo": "Z87.891",
+  "rol": "ds"
+ },
+ {
+  "pregunta_id": 919,
+  "codigo": "C34.11",
+  "rol": "dp"
+ },
+ {
+  "pregunta_id": 919,
+  "codigo": "Z77.22",
+  "rol": "ds"
+ },
+ {
+  "pregunta_id": 920,
+  "codigo": "C45.0",
+  "rol": "dp"
+ },
+ {
+  "pregunta_id": 921,
+  "codigo": "C7A.091",
+  "rol": "dp"
+ },
+ {
+  "pregunta_id": 922,
+  "codigo": "D17.24",
+  "rol": "dp"
+ },
+ {
+  "pregunta_id": 923,
+  "codigo": "D17.0",
+  "rol": "dp"
+ },
+ {
+  "pregunta_id": 924,
+  "codigo": "D17.79",
+  "rol": "dp"
+ },
+ {
+  "pregunta_id": 925,
+  "codigo": "D25.0",
+  "rol": "dp"
+ },
+ {
+  "pregunta_id": 926,
+  "codigo": "D25.2",
+  "rol": "dp"
+ },
+ {
+  "pregunta_id": 927,
+  "codigo": "Z08",
+  "rol": "dp"
+ },
+ {
+  "pregunta_id": 927,
+  "codigo": "Z85.118",
+  "rol": "ds"
+ },
+ {
+  "pregunta_id": 927,
+  "codigo": "Z87.891",
+  "rol": "ds"
+ },
+ {
+  "pregunta_id": 928,
+  "codigo": "Z08",
+  "rol": "dp"
+ },
+ {
+  "pregunta_id": 928,
+  "codigo": "Z85.46",
+  "rol": "ds"
+ },
+ {
+  "pregunta_id": 929,
+  "codigo": "Z85.51",
+  "rol": "dp"
+ },
+ {
+  "pregunta_id": 930,
+  "codigo": "Z86.001",
+  "rol": "dp"
+ },
+ {
+  "pregunta_id": 931,
+  "codigo": "Z93.3",
+  "rol": "dp"
+ },
+ {
+  "pregunta_id": 932,
+  "codigo": "K94.01",
+  "rol": "dp"
+ },
+ {
+  "pregunta_id": 933,
+  "codigo": "Z94.0",
+  "rol": "dp"
+ },
+ {
+  "pregunta_id": 934,
+  "codigo": "Z95.0",
+  "rol": "dp"
+ },
+ {
+  "pregunta_id": 935,
+  "codigo": "Z99.81",
+  "rol": "dp"
+ },
+ {
+  "pregunta_id": 936,
+  "codigo": "E11.22",
+  "rol": "dp"
+ },
+ {
+  "pregunta_id": 936,
+  "codigo": "N18.32",
+  "rol": "ds"
+ },
+ {
+  "pregunta_id": 936,
+  "codigo": "Z79.4",
+  "rol": "ds"
+ },
+ {
+  "pregunta_id": 937,
+  "codigo": "E11.21",
+  "rol": "dp"
+ },
+ {
+  "pregunta_id": 938,
+  "codigo": "E11.29",
+  "rol": "dp"
+ },
+ {
+  "pregunta_id": 939,
+  "codigo": "E11.3211",
+  "rol": "dp"
+ },
+ {
+  "pregunta_id": 940,
+  "codigo": "E11.3593",
+  "rol": "dp"
+ },
+ {
+  "pregunta_id": 941,
+  "codigo": "E11.3522",
+  "rol": "dp"
+ },
+ {
+  "pregunta_id": 942,
+  "codigo": "E11.3399",
+  "rol": "dp"
+ },
+ {
+  "pregunta_id": 943,
+  "codigo": "E11.3413",
+  "rol": "dp"
+ },
+ {
+  "pregunta_id": 944,
+  "codigo": "E11.37X2",
+  "rol": "dp"
+ },
+ {
+  "pregunta_id": 945,
+  "codigo": "E11.311",
+  "rol": "dp"
+ },
+ {
+  "pregunta_id": 946,
+  "codigo": "E11.40",
+  "rol": "dp"
+ },
+ {
+  "pregunta_id": 947,
+  "codigo": "E11.43",
+  "rol": "dp"
+ },
+ {
+  "pregunta_id": 948,
+  "codigo": "E11.44",
+  "rol": "dp"
+ },
+ {
+  "pregunta_id": 949,
+  "codigo": "E11.52",
+  "rol": "dp"
+ },
+ {
+  "pregunta_id": 950,
+  "codigo": "E11.610",
+  "rol": "dp"
+ },
+ {
+  "pregunta_id": 951,
+  "codigo": "E11.620",
+  "rol": "dp"
+ },
+ {
+  "pregunta_id": 952,
+  "codigo": "E11.621",
+  "rol": "dp"
+ },
+ {
+  "pregunta_id": 952,
+  "codigo": "L97.411",
+  "rol": "ds"
+ },
+ {
+  "pregunta_id": 953,
+  "codigo": "E11.630",
+  "rol": "dp"
+ },
+ {
+  "pregunta_id": 954,
+  "codigo": "E11.649",
+  "rol": "dp"
+ },
+ {
+  "pregunta_id": 954,
+  "codigo": "E16.A2",
+  "rol": "ds"
+ },
+ {
+  "pregunta_id": 955,
+  "codigo": "E11.01",
+  "rol": "dp"
+ },
+ {
+  "pregunta_id": 956,
+  "codigo": "E11.10",
+  "rol": "dp"
+ },
+ {
+  "pregunta_id": 957,
+  "codigo": "E11.8",
+  "rol": "dp"
+ },
+ {
+  "pregunta_id": 958,
+  "codigo": "E11.69",
+  "rol": "dp"
+ },
+ {
+  "pregunta_id": 958,
+  "codigo": "N52.1",
+  "rol": "ds"
+ },
+ {
+  "pregunta_id": 959,
+  "codigo": "E11.9",
+  "rol": "dp"
+ },
+ {
+  "pregunta_id": 959,
+  "codigo": "Z79.84",
+  "rol": "ds"
+ },
+ {
+  "pregunta_id": 960,
+  "codigo": "E11.9",
+  "rol": "dp"
+ },
+ {
+  "pregunta_id": 960,
+  "codigo": "Z79.85",
+  "rol": "ds"
+ },
+ {
+  "pregunta_id": 961,
+  "codigo": "E11.9",
+  "rol": "dp"
+ },
+ {
+  "pregunta_id": 961,
+  "codigo": "Z79.4",
+  "rol": "ds"
+ },
+ {
+  "pregunta_id": 961,
+  "codigo": "Z79.84",
+  "rol": "ds"
+ },
+ {
+  "pregunta_id": 962,
+  "codigo": "O24.410",
+  "rol": "dp"
+ },
+ {
+  "pregunta_id": 963,
+  "codigo": "P70.2",
+  "rol": "dp"
+ },
+ {
+  "pregunta_id": 964,
+  "codigo": "E09.65",
+  "rol": "dp"
+ },
+ {
+  "pregunta_id": 964,
+  "codigo": "T38.0X5A",
+  "rol": "ds"
+ },
+ {
+  "pregunta_id": 965,
+  "codigo": "E13.9",
+  "rol": "dp"
+ },
+ {
+  "pregunta_id": 965,
+  "codigo": "Z79.4",
+  "rol": "ds"
+ },
+ {
+  "pregunta_id": 966,
+  "codigo": "E84.9",
+  "rol": "dp"
+ },
+ {
+  "pregunta_id": 966,
+  "codigo": "E08.9",
+  "rol": "ds"
+ },
+ {
+  "pregunta_id": 967,
+  "codigo": "E24.9",
+  "rol": "dp"
+ },
+ {
+  "pregunta_id": 967,
+  "codigo": "E08.9",
+  "rol": "ds"
+ },
+ {
+  "pregunta_id": 968,
+  "codigo": "Z79.01",
+  "rol": "dp"
+ },
+ {
+  "pregunta_id": 969,
+  "codigo": "Z79.82",
+  "rol": "dp"
+ },
+ {
+  "pregunta_id": 970,
+  "codigo": "Z79.52",
+  "rol": "dp"
+ },
+ {
+  "pregunta_id": 971,
+  "codigo": "Z80.3",
+  "rol": "dp"
+ },
+ {
+  "pregunta_id": 972,
+  "codigo": "Z80.0",
+  "rol": "dp"
+ },
+ {
+  "pregunta_id": 973,
+  "codigo": "Z83.3",
+  "rol": "dp"
+ },
+ {
+  "pregunta_id": 974,
+  "codigo": "Z82.49",
+  "rol": "dp"
+ },
+ {
+  "pregunta_id": 975,
+  "codigo": "Z88.0",
+  "rol": "dp"
+ },
+ {
+  "pregunta_id": 976,
+  "codigo": "Z89.611",
+  "rol": "dp"
+ },
+ {
+  "pregunta_id": 977,
+  "codigo": "Z90.81",
+  "rol": "dp"
+ },
+ {
+  "pregunta_id": 978,
+  "codigo": "Z90.11",
+  "rol": "dp"
+ },
+ {
+  "pregunta_id": 979,
+  "codigo": "Z90.710",
+  "rol": "dp"
+ },
+ {
+  "pregunta_id": 980,
+  "codigo": "Z78.0",
+  "rol": "dp"
+ },
+ {
+  "pregunta_id": 981,
+  "codigo": "Z09",
+  "rol": "dp"
+ },
+ {
+  "pregunta_id": 981,
+  "codigo": "Z87.440",
+  "rol": "ds"
+ },
+ {
+  "pregunta_id": 982,
+  "codigo": "Z86.711",
+  "rol": "dp"
+ },
+ {
+  "pregunta_id": 983,
+  "codigo": "Z92.21",
+  "rol": "dp"
  }
 ]

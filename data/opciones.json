@@ -14493,7 +14493,7 @@
   "id": 2071,
   "pregunta_id": 548,
   "orden": 1,
-  "texto": "E05.91 (Tirotoxicosis, no especificada con crisis tirotóxica o tormenta tiroidea).",
+  "texto": "E05.5 (Crisis tirotóxica).",
   "es_correcta": true
  },
  {
@@ -14507,7 +14507,7 @@
   "id": 2073,
   "pregunta_id": 548,
   "orden": 3,
-  "texto": "E05.90 (Tirotoxicosis, no especificada sin crisis tirotóxica ni tormenta tiroidea).",
+  "texto": "E05.9 (Hipertiroidismo no especificado).",
   "es_correcta": false
  },
  {
@@ -14577,28 +14577,28 @@
   "id": 2083,
   "pregunta_id": 551,
   "orden": 1,
-  "texto": "F10.920 (Consumo de alcohol no especificado, con intoxicación sin complicaciones).",
+  "texto": "F10.00 (Intoxicación aguda sin complicaciones).",
   "es_correcta": true
  },
  {
   "id": 2084,
   "pregunta_id": 551,
   "orden": 2,
-  "texto": "F10.120 (Abuso de alcohol, con intoxicación, sin complicaciones).",
+  "texto": "F10.01 (Intoxicación con uso perjudicial).",
   "es_correcta": false
  },
  {
   "id": 2085,
   "pregunta_id": 551,
   "orden": 3,
-  "texto": "F10.220 (Dependencia de alcohol con intoxicación, sin complicaciones).",
+  "texto": "F10.02 (Intoxicación con dependencia).",
   "es_correcta": false
  },
  {
   "id": 2086,
   "pregunta_id": 551,
   "orden": 4,
-  "texto": "F10.929 (Consumo de alcohol no especificado, con intoxicación no especificada).",
+  "texto": "F10.08 (Intoxicación con otras complicaciones).",
   "es_correcta": false
  },
  {
@@ -14780,7 +14780,7 @@
   "id": 2112,
   "pregunta_id": 558,
   "orden": 2,
-  "texto": "Nódulo tiroideo único no tóxico.",
+  "texto": "Bocio simple no tóxico (Nódulo tiroideo).",
   "es_correcta": true
  },
  {
@@ -21109,6 +21109,5298 @@
   "pregunta_id": 794,
   "orden": 4,
   "texto": "K83.0",
+  "es_correcta": false
+ },
+ {
+  "id": 3017,
+  "pregunta_id": 795,
+  "orden": 1,
+  "texto": "E05.91",
+  "es_correcta": true
+ },
+ {
+  "id": 3018,
+  "pregunta_id": 795,
+  "orden": 2,
+  "texto": "E03.9",
+  "es_correcta": false
+ },
+ {
+  "id": 3019,
+  "pregunta_id": 795,
+  "orden": 3,
+  "texto": "E05.90",
+  "es_correcta": false
+ },
+ {
+  "id": 3020,
+  "pregunta_id": 795,
+  "orden": 4,
+  "texto": "I95.9",
+  "es_correcta": false
+ },
+ {
+  "id": 3021,
+  "pregunta_id": 796,
+  "orden": 1,
+  "texto": "F10.920",
+  "es_correcta": true
+ },
+ {
+  "id": 3022,
+  "pregunta_id": 796,
+  "orden": 2,
+  "texto": "F10.120",
+  "es_correcta": false
+ },
+ {
+  "id": 3023,
+  "pregunta_id": 796,
+  "orden": 3,
+  "texto": "F10.220",
+  "es_correcta": false
+ },
+ {
+  "id": 3024,
+  "pregunta_id": 796,
+  "orden": 4,
+  "texto": "F10.929",
+  "es_correcta": false
+ },
+ {
+  "id": 3025,
+  "pregunta_id": 797,
+  "orden": 1,
+  "texto": "A41.51 + N39.0",
+  "es_correcta": true
+ },
+ {
+  "id": 3026,
+  "pregunta_id": 797,
+  "orden": 2,
+  "texto": "N39.0 + A41.51",
+  "es_correcta": false
+ },
+ {
+  "id": 3027,
+  "pregunta_id": 797,
+  "orden": 3,
+  "texto": "A41.9 + N39.0",
+  "es_correcta": false
+ },
+ {
+  "id": 3028,
+  "pregunta_id": 797,
+  "orden": 4,
+  "texto": "A41.51 + N30.00",
+  "es_correcta": false
+ },
+ {
+  "id": 3029,
+  "pregunta_id": 798,
+  "orden": 1,
+  "texto": "U07.1 + J12.82",
+  "es_correcta": true
+ },
+ {
+  "id": 3030,
+  "pregunta_id": 798,
+  "orden": 2,
+  "texto": "J12.82 + U07.1",
+  "es_correcta": false
+ },
+ {
+  "id": 3031,
+  "pregunta_id": 798,
+  "orden": 3,
+  "texto": "U07.1 + J18.9",
+  "es_correcta": false
+ },
+ {
+  "id": 3032,
+  "pregunta_id": 798,
+  "orden": 4,
+  "texto": "U07.1 + J12.89",
+  "es_correcta": false
+ },
+ {
+  "id": 3033,
+  "pregunta_id": 799,
+  "orden": 1,
+  "texto": "Z21",
+  "es_correcta": true
+ },
+ {
+  "id": 3034,
+  "pregunta_id": 799,
+  "orden": 2,
+  "texto": "B20",
+  "es_correcta": false
+ },
+ {
+  "id": 3035,
+  "pregunta_id": 799,
+  "orden": 3,
+  "texto": "R75",
+  "es_correcta": false
+ },
+ {
+  "id": 3036,
+  "pregunta_id": 799,
+  "orden": 4,
+  "texto": "Z20.6",
+  "es_correcta": false
+ },
+ {
+  "id": 3037,
+  "pregunta_id": 800,
+  "orden": 1,
+  "texto": "B20 + B37.0",
+  "es_correcta": true
+ },
+ {
+  "id": 3038,
+  "pregunta_id": 800,
+  "orden": 2,
+  "texto": "B37.0 + B20",
+  "es_correcta": false
+ },
+ {
+  "id": 3039,
+  "pregunta_id": 800,
+  "orden": 3,
+  "texto": "Z21 + B37.0",
+  "es_correcta": false
+ },
+ {
+  "id": 3040,
+  "pregunta_id": 800,
+  "orden": 4,
+  "texto": "B37.0 + Z21",
+  "es_correcta": false
+ },
+ {
+  "id": 3041,
+  "pregunta_id": 801,
+  "orden": 1,
+  "texto": "A15.0",
+  "es_correcta": true
+ },
+ {
+  "id": 3042,
+  "pregunta_id": 801,
+  "orden": 2,
+  "texto": "A15.9",
+  "es_correcta": false
+ },
+ {
+  "id": 3043,
+  "pregunta_id": 801,
+  "orden": 3,
+  "texto": "A19.9",
+  "es_correcta": false
+ },
+ {
+  "id": 3044,
+  "pregunta_id": 801,
+  "orden": 4,
+  "texto": "B90.9",
+  "es_correcta": false
+ },
+ {
+  "id": 3045,
+  "pregunta_id": 802,
+  "orden": 1,
+  "texto": "A04.71",
+  "es_correcta": true
+ },
+ {
+  "id": 3046,
+  "pregunta_id": 802,
+  "orden": 2,
+  "texto": "A04.72",
+  "es_correcta": false
+ },
+ {
+  "id": 3047,
+  "pregunta_id": 802,
+  "orden": 3,
+  "texto": "A09",
+  "es_correcta": false
+ },
+ {
+  "id": 3048,
+  "pregunta_id": 802,
+  "orden": 4,
+  "texto": "K52.9",
+  "es_correcta": false
+ },
+ {
+  "id": 3049,
+  "pregunta_id": 803,
+  "orden": 1,
+  "texto": "J15.212",
+  "es_correcta": true
+ },
+ {
+  "id": 3050,
+  "pregunta_id": 803,
+  "orden": 2,
+  "texto": "J15.211",
+  "es_correcta": false
+ },
+ {
+  "id": 3051,
+  "pregunta_id": 803,
+  "orden": 3,
+  "texto": "J15.20",
+  "es_correcta": false
+ },
+ {
+  "id": 3052,
+  "pregunta_id": 803,
+  "orden": 4,
+  "texto": "J15.8",
+  "es_correcta": false
+ },
+ {
+  "id": 3053,
+  "pregunta_id": 804,
+  "orden": 1,
+  "texto": "A08.0",
+  "es_correcta": true
+ },
+ {
+  "id": 3054,
+  "pregunta_id": 804,
+  "orden": 2,
+  "texto": "A09",
+  "es_correcta": false
+ },
+ {
+  "id": 3055,
+  "pregunta_id": 804,
+  "orden": 3,
+  "texto": "A08.4",
+  "es_correcta": false
+ },
+ {
+  "id": 3056,
+  "pregunta_id": 804,
+  "orden": 4,
+  "texto": "K52.9",
+  "es_correcta": false
+ },
+ {
+  "id": 3057,
+  "pregunta_id": 805,
+  "orden": 1,
+  "texto": "C50.412",
+  "es_correcta": true
+ },
+ {
+  "id": 3058,
+  "pregunta_id": 805,
+  "orden": 2,
+  "texto": "C50.411",
+  "es_correcta": false
+ },
+ {
+  "id": 3059,
+  "pregunta_id": 805,
+  "orden": 3,
+  "texto": "C50.912",
+  "es_correcta": false
+ },
+ {
+  "id": 3060,
+  "pregunta_id": 805,
+  "orden": 4,
+  "texto": "D05.12",
+  "es_correcta": false
+ },
+ {
+  "id": 3061,
+  "pregunta_id": 806,
+  "orden": 1,
+  "texto": "C18.7 + C78.7",
+  "es_correcta": true
+ },
+ {
+  "id": 3062,
+  "pregunta_id": 806,
+  "orden": 2,
+  "texto": "C78.7 + C18.7",
+  "es_correcta": false
+ },
+ {
+  "id": 3063,
+  "pregunta_id": 806,
+  "orden": 3,
+  "texto": "C18.9 + C78.7",
+  "es_correcta": false
+ },
+ {
+  "id": 3064,
+  "pregunta_id": 806,
+  "orden": 4,
+  "texto": "C18.7 + C22.0",
+  "es_correcta": false
+ },
+ {
+  "id": 3065,
+  "pregunta_id": 807,
+  "orden": 1,
+  "texto": "Z51.11 + C34.11",
+  "es_correcta": true
+ },
+ {
+  "id": 3066,
+  "pregunta_id": 807,
+  "orden": 2,
+  "texto": "C34.11 + Z51.11",
+  "es_correcta": false
+ },
+ {
+  "id": 3067,
+  "pregunta_id": 807,
+  "orden": 3,
+  "texto": "Z51.0 + C34.11",
+  "es_correcta": false
+ },
+ {
+  "id": 3068,
+  "pregunta_id": 807,
+  "orden": 4,
+  "texto": "Z51.11 + C34.91",
+  "es_correcta": false
+ },
+ {
+  "id": 3069,
+  "pregunta_id": 808,
+  "orden": 1,
+  "texto": "D06.9",
+  "es_correcta": true
+ },
+ {
+  "id": 3070,
+  "pregunta_id": 808,
+  "orden": 2,
+  "texto": "C53.9",
+  "es_correcta": false
+ },
+ {
+  "id": 3071,
+  "pregunta_id": 808,
+  "orden": 3,
+  "texto": "D26.0",
+  "es_correcta": false
+ },
+ {
+  "id": 3072,
+  "pregunta_id": 808,
+  "orden": 4,
+  "texto": "D39.0",
+  "es_correcta": false
+ },
+ {
+  "id": 3073,
+  "pregunta_id": 809,
+  "orden": 1,
+  "texto": "D39.11",
+  "es_correcta": true
+ },
+ {
+  "id": 3074,
+  "pregunta_id": 809,
+  "orden": 2,
+  "texto": "D27.0",
+  "es_correcta": false
+ },
+ {
+  "id": 3075,
+  "pregunta_id": 809,
+  "orden": 3,
+  "texto": "C56.1",
+  "es_correcta": false
+ },
+ {
+  "id": 3076,
+  "pregunta_id": 809,
+  "orden": 4,
+  "texto": "D39.10",
+  "es_correcta": false
+ },
+ {
+  "id": 3077,
+  "pregunta_id": 810,
+  "orden": 1,
+  "texto": "G89.3 + C79.51",
+  "es_correcta": true
+ },
+ {
+  "id": 3078,
+  "pregunta_id": 810,
+  "orden": 2,
+  "texto": "C79.51 + G89.3",
+  "es_correcta": false
+ },
+ {
+  "id": 3079,
+  "pregunta_id": 810,
+  "orden": 3,
+  "texto": "G89.29 + C79.51",
+  "es_correcta": false
+ },
+ {
+  "id": 3080,
+  "pregunta_id": 810,
+  "orden": 4,
+  "texto": "R52 + C79.51",
+  "es_correcta": false
+ },
+ {
+  "id": 3081,
+  "pregunta_id": 811,
+  "orden": 1,
+  "texto": "C22.0",
+  "es_correcta": true
+ },
+ {
+  "id": 3082,
+  "pregunta_id": 811,
+  "orden": 2,
+  "texto": "C22.9",
+  "es_correcta": false
+ },
+ {
+  "id": 3083,
+  "pregunta_id": 811,
+  "orden": 3,
+  "texto": "C78.7",
+  "es_correcta": false
+ },
+ {
+  "id": 3084,
+  "pregunta_id": 811,
+  "orden": 4,
+  "texto": "K76.89",
+  "es_correcta": false
+ },
+ {
+  "id": 3085,
+  "pregunta_id": 812,
+  "orden": 1,
+  "texto": "E11.36",
+  "es_correcta": true
+ },
+ {
+  "id": 3086,
+  "pregunta_id": 812,
+  "orden": 2,
+  "texto": "E10.36",
+  "es_correcta": false
+ },
+ {
+  "id": 3087,
+  "pregunta_id": 812,
+  "orden": 3,
+  "texto": "E11.9",
+  "es_correcta": false
+ },
+ {
+  "id": 3088,
+  "pregunta_id": 812,
+  "orden": 4,
+  "texto": "E11.8",
+  "es_correcta": false
+ },
+ {
+  "id": 3089,
+  "pregunta_id": 813,
+  "orden": 1,
+  "texto": "E11.65",
+  "es_correcta": true
+ },
+ {
+  "id": 3090,
+  "pregunta_id": 813,
+  "orden": 2,
+  "texto": "E11.9",
+  "es_correcta": false
+ },
+ {
+  "id": 3091,
+  "pregunta_id": 813,
+  "orden": 3,
+  "texto": "E11.69",
+  "es_correcta": false
+ },
+ {
+  "id": 3092,
+  "pregunta_id": 813,
+  "orden": 4,
+  "texto": "R73.9",
+  "es_correcta": false
+ },
+ {
+  "id": 3093,
+  "pregunta_id": 814,
+  "orden": 1,
+  "texto": "E10.10",
+  "es_correcta": true
+ },
+ {
+  "id": 3094,
+  "pregunta_id": 814,
+  "orden": 2,
+  "texto": "E10.11",
+  "es_correcta": false
+ },
+ {
+  "id": 3095,
+  "pregunta_id": 814,
+  "orden": 3,
+  "texto": "E10.641",
+  "es_correcta": false
+ },
+ {
+  "id": 3096,
+  "pregunta_id": 814,
+  "orden": 4,
+  "texto": "E10.649",
+  "es_correcta": false
+ },
+ {
+  "id": 3097,
+  "pregunta_id": 815,
+  "orden": 1,
+  "texto": "E10.641",
+  "es_correcta": true
+ },
+ {
+  "id": 3098,
+  "pregunta_id": 815,
+  "orden": 2,
+  "texto": "E10.649",
+  "es_correcta": false
+ },
+ {
+  "id": 3099,
+  "pregunta_id": 815,
+  "orden": 3,
+  "texto": "E16.2",
+  "es_correcta": false
+ },
+ {
+  "id": 3100,
+  "pregunta_id": 815,
+  "orden": 4,
+  "texto": "E11.641",
+  "es_correcta": false
+ },
+ {
+  "id": 3101,
+  "pregunta_id": 816,
+  "orden": 1,
+  "texto": "E06.3",
+  "es_correcta": true
+ },
+ {
+  "id": 3102,
+  "pregunta_id": 816,
+  "orden": 2,
+  "texto": "E03.9",
+  "es_correcta": false
+ },
+ {
+  "id": 3103,
+  "pregunta_id": 816,
+  "orden": 3,
+  "texto": "E03.8",
+  "es_correcta": false
+ },
+ {
+  "id": 3104,
+  "pregunta_id": 816,
+  "orden": 4,
+  "texto": "E05.00",
+  "es_correcta": false
+ },
+ {
+  "id": 3105,
+  "pregunta_id": 817,
+  "orden": 1,
+  "texto": "E66.812 + Z68.37",
+  "es_correcta": true
+ },
+ {
+  "id": 3106,
+  "pregunta_id": 817,
+  "orden": 2,
+  "texto": "E66.9 + Z68.37",
+  "es_correcta": false
+ },
+ {
+  "id": 3107,
+  "pregunta_id": 817,
+  "orden": 3,
+  "texto": "E66.811 + Z68.37",
+  "es_correcta": false
+ },
+ {
+  "id": 3108,
+  "pregunta_id": 817,
+  "orden": 4,
+  "texto": "E66.812 + Z68.36",
+  "es_correcta": false
+ },
+ {
+  "id": 3109,
+  "pregunta_id": 818,
+  "orden": 1,
+  "texto": "F32.1",
+  "es_correcta": true
+ },
+ {
+  "id": 3110,
+  "pregunta_id": 818,
+  "orden": 2,
+  "texto": "F32.2",
+  "es_correcta": false
+ },
+ {
+  "id": 3111,
+  "pregunta_id": 818,
+  "orden": 3,
+  "texto": "F32.9",
+  "es_correcta": false
+ },
+ {
+  "id": 3112,
+  "pregunta_id": 818,
+  "orden": 4,
+  "texto": "F33.1",
+  "es_correcta": false
+ },
+ {
+  "id": 3113,
+  "pregunta_id": 819,
+  "orden": 1,
+  "texto": "F20.0",
+  "es_correcta": true
+ },
+ {
+  "id": 3114,
+  "pregunta_id": 819,
+  "orden": 2,
+  "texto": "F20.9",
+  "es_correcta": false
+ },
+ {
+  "id": 3115,
+  "pregunta_id": 819,
+  "orden": 3,
+  "texto": "F20.5",
+  "es_correcta": false
+ },
+ {
+  "id": 3116,
+  "pregunta_id": 819,
+  "orden": 4,
+  "texto": "F22",
+  "es_correcta": false
+ },
+ {
+  "id": 3117,
+  "pregunta_id": 820,
+  "orden": 1,
+  "texto": "F50.012",
+  "es_correcta": true
+ },
+ {
+  "id": 3118,
+  "pregunta_id": 820,
+  "orden": 2,
+  "texto": "F50.011",
+  "es_correcta": false
+ },
+ {
+  "id": 3119,
+  "pregunta_id": 820,
+  "orden": 3,
+  "texto": "F50.013",
+  "es_correcta": false
+ },
+ {
+  "id": 3120,
+  "pregunta_id": 820,
+  "orden": 4,
+  "texto": "F50.019",
+  "es_correcta": false
+ },
+ {
+  "id": 3121,
+  "pregunta_id": 821,
+  "orden": 1,
+  "texto": "F10.230",
+  "es_correcta": true
+ },
+ {
+  "id": 3122,
+  "pregunta_id": 821,
+  "orden": 2,
+  "texto": "F10.239",
+  "es_correcta": false
+ },
+ {
+  "id": 3123,
+  "pregunta_id": 821,
+  "orden": 3,
+  "texto": "F10.231",
+  "es_correcta": false
+ },
+ {
+  "id": 3124,
+  "pregunta_id": 821,
+  "orden": 4,
+  "texto": "F10.130",
+  "es_correcta": false
+ },
+ {
+  "id": 3125,
+  "pregunta_id": 822,
+  "orden": 1,
+  "texto": "F10.231",
+  "es_correcta": true
+ },
+ {
+  "id": 3126,
+  "pregunta_id": 822,
+  "orden": 2,
+  "texto": "F10.232",
+  "es_correcta": false
+ },
+ {
+  "id": 3127,
+  "pregunta_id": 822,
+  "orden": 3,
+  "texto": "F10.230",
+  "es_correcta": false
+ },
+ {
+  "id": 3128,
+  "pregunta_id": 822,
+  "orden": 4,
+  "texto": "F10.221",
+  "es_correcta": false
+ },
+ {
+  "id": 3129,
+  "pregunta_id": 823,
+  "orden": 1,
+  "texto": "G30.1 + F02.80",
+  "es_correcta": true
+ },
+ {
+  "id": 3130,
+  "pregunta_id": 823,
+  "orden": 2,
+  "texto": "F02.80 + G30.1",
+  "es_correcta": false
+ },
+ {
+  "id": 3131,
+  "pregunta_id": 823,
+  "orden": 3,
+  "texto": "G30.9 + F02.80",
+  "es_correcta": false
+ },
+ {
+  "id": 3132,
+  "pregunta_id": 823,
+  "orden": 4,
+  "texto": "G30.1 + F03.90",
+  "es_correcta": false
+ },
+ {
+  "id": 3133,
+  "pregunta_id": 824,
+  "orden": 1,
+  "texto": "M05.79",
+  "es_correcta": true
+ },
+ {
+  "id": 3134,
+  "pregunta_id": 824,
+  "orden": 2,
+  "texto": "M06.9",
+  "es_correcta": false
+ },
+ {
+  "id": 3135,
+  "pregunta_id": 824,
+  "orden": 3,
+  "texto": "M05.9",
+  "es_correcta": false
+ },
+ {
+  "id": 3136,
+  "pregunta_id": 824,
+  "orden": 4,
+  "texto": "M06.09",
+  "es_correcta": false
+ },
+ {
+  "id": 3137,
+  "pregunta_id": 825,
+  "orden": 1,
+  "texto": "I21.4",
+  "es_correcta": true
+ },
+ {
+  "id": 3138,
+  "pregunta_id": 825,
+  "orden": 2,
+  "texto": "I21.3",
+  "es_correcta": false
+ },
+ {
+  "id": 3139,
+  "pregunta_id": 825,
+  "orden": 3,
+  "texto": "I21.A1",
+  "es_correcta": false
+ },
+ {
+  "id": 3140,
+  "pregunta_id": 825,
+  "orden": 4,
+  "texto": "I20.0",
+  "es_correcta": false
+ },
+ {
+  "id": 3141,
+  "pregunta_id": 826,
+  "orden": 1,
+  "texto": "I48.0",
+  "es_correcta": true
+ },
+ {
+  "id": 3142,
+  "pregunta_id": 826,
+  "orden": 2,
+  "texto": "I48.91",
+  "es_correcta": false
+ },
+ {
+  "id": 3143,
+  "pregunta_id": 826,
+  "orden": 3,
+  "texto": "I48.19",
+  "es_correcta": false
+ },
+ {
+  "id": 3144,
+  "pregunta_id": 826,
+  "orden": 4,
+  "texto": "I48.21",
+  "es_correcta": false
+ },
+ {
+  "id": 3145,
+  "pregunta_id": 827,
+  "orden": 1,
+  "texto": "I11.0 + I50.9",
+  "es_correcta": true
+ },
+ {
+  "id": 3146,
+  "pregunta_id": 827,
+  "orden": 2,
+  "texto": "I10 + I50.9",
+  "es_correcta": false
+ },
+ {
+  "id": 3147,
+  "pregunta_id": 827,
+  "orden": 3,
+  "texto": "I50.9 + I11.0",
+  "es_correcta": false
+ },
+ {
+  "id": 3148,
+  "pregunta_id": 827,
+  "orden": 4,
+  "texto": "I11.9 + I50.9",
+  "es_correcta": false
+ },
+ {
+  "id": 3149,
+  "pregunta_id": 828,
+  "orden": 1,
+  "texto": "I63.9",
+  "es_correcta": true
+ },
+ {
+  "id": 3150,
+  "pregunta_id": 828,
+  "orden": 2,
+  "texto": "I61.9",
+  "es_correcta": false
+ },
+ {
+  "id": 3151,
+  "pregunta_id": 828,
+  "orden": 3,
+  "texto": "I62.9",
+  "es_correcta": false
+ },
+ {
+  "id": 3152,
+  "pregunta_id": 828,
+  "orden": 4,
+  "texto": "G45.9",
+  "es_correcta": false
+ },
+ {
+  "id": 3153,
+  "pregunta_id": 829,
+  "orden": 1,
+  "texto": "I82.412",
+  "es_correcta": true
+ },
+ {
+  "id": 3154,
+  "pregunta_id": 829,
+  "orden": 2,
+  "texto": "I82.411",
+  "es_correcta": false
+ },
+ {
+  "id": 3155,
+  "pregunta_id": 829,
+  "orden": 3,
+  "texto": "I82.402",
+  "es_correcta": false
+ },
+ {
+  "id": 3156,
+  "pregunta_id": 829,
+  "orden": 4,
+  "texto": "I82.409",
+  "es_correcta": false
+ },
+ {
+  "id": 3157,
+  "pregunta_id": 830,
+  "orden": 1,
+  "texto": "I20.0",
+  "es_correcta": true
+ },
+ {
+  "id": 3158,
+  "pregunta_id": 830,
+  "orden": 2,
+  "texto": "I20.9",
+  "es_correcta": false
+ },
+ {
+  "id": 3159,
+  "pregunta_id": 830,
+  "orden": 3,
+  "texto": "I21.4",
+  "es_correcta": false
+ },
+ {
+  "id": 3160,
+  "pregunta_id": 830,
+  "orden": 4,
+  "texto": "I25.10",
+  "es_correcta": false
+ },
+ {
+  "id": 3161,
+  "pregunta_id": 831,
+  "orden": 1,
+  "texto": "J13",
+  "es_correcta": true
+ },
+ {
+  "id": 3162,
+  "pregunta_id": 831,
+  "orden": 2,
+  "texto": "J18.9",
+  "es_correcta": false
+ },
+ {
+  "id": 3163,
+  "pregunta_id": 831,
+  "orden": 3,
+  "texto": "J15.9",
+  "es_correcta": false
+ },
+ {
+  "id": 3164,
+  "pregunta_id": 831,
+  "orden": 4,
+  "texto": "J12.9",
+  "es_correcta": false
+ },
+ {
+  "id": 3165,
+  "pregunta_id": 832,
+  "orden": 1,
+  "texto": "J44.1",
+  "es_correcta": true
+ },
+ {
+  "id": 3166,
+  "pregunta_id": 832,
+  "orden": 2,
+  "texto": "J44.0",
+  "es_correcta": false
+ },
+ {
+  "id": 3167,
+  "pregunta_id": 832,
+  "orden": 3,
+  "texto": "J44.9",
+  "es_correcta": false
+ },
+ {
+  "id": 3168,
+  "pregunta_id": 832,
+  "orden": 4,
+  "texto": "J45.901",
+  "es_correcta": false
+ },
+ {
+  "id": 3169,
+  "pregunta_id": 833,
+  "orden": 1,
+  "texto": "J45.41",
+  "es_correcta": true
+ },
+ {
+  "id": 3170,
+  "pregunta_id": 833,
+  "orden": 2,
+  "texto": "J45.40",
+  "es_correcta": false
+ },
+ {
+  "id": 3171,
+  "pregunta_id": 833,
+  "orden": 3,
+  "texto": "J45.901",
+  "es_correcta": false
+ },
+ {
+  "id": 3172,
+  "pregunta_id": 833,
+  "orden": 4,
+  "texto": "J45.51",
+  "es_correcta": false
+ },
+ {
+  "id": 3173,
+  "pregunta_id": 834,
+  "orden": 1,
+  "texto": "J93.11",
+  "es_correcta": true
+ },
+ {
+  "id": 3174,
+  "pregunta_id": 834,
+  "orden": 2,
+  "texto": "J93.12",
+  "es_correcta": false
+ },
+ {
+  "id": 3175,
+  "pregunta_id": 834,
+  "orden": 3,
+  "texto": "J93.83",
+  "es_correcta": false
+ },
+ {
+  "id": 3176,
+  "pregunta_id": 834,
+  "orden": 4,
+  "texto": "J93.9",
+  "es_correcta": false
+ },
+ {
+  "id": 3177,
+  "pregunta_id": 835,
+  "orden": 1,
+  "texto": "J96.01",
+  "es_correcta": true
+ },
+ {
+  "id": 3178,
+  "pregunta_id": 835,
+  "orden": 2,
+  "texto": "J96.00",
+  "es_correcta": false
+ },
+ {
+  "id": 3179,
+  "pregunta_id": 835,
+  "orden": 3,
+  "texto": "J96.11",
+  "es_correcta": false
+ },
+ {
+  "id": 3180,
+  "pregunta_id": 835,
+  "orden": 4,
+  "texto": "J96.21",
+  "es_correcta": false
+ },
+ {
+  "id": 3181,
+  "pregunta_id": 836,
+  "orden": 1,
+  "texto": "I26.92",
+  "es_correcta": true
+ },
+ {
+  "id": 3182,
+  "pregunta_id": 836,
+  "orden": 2,
+  "texto": "I26.02",
+  "es_correcta": false
+ },
+ {
+  "id": 3183,
+  "pregunta_id": 836,
+  "orden": 3,
+  "texto": "I26.99",
+  "es_correcta": false
+ },
+ {
+  "id": 3184,
+  "pregunta_id": 836,
+  "orden": 4,
+  "texto": "I26.94",
+  "es_correcta": false
+ },
+ {
+  "id": 3185,
+  "pregunta_id": 837,
+  "orden": 1,
+  "texto": "J90",
+  "es_correcta": true
+ },
+ {
+  "id": 3186,
+  "pregunta_id": 837,
+  "orden": 2,
+  "texto": "J91.0",
+  "es_correcta": false
+ },
+ {
+  "id": 3187,
+  "pregunta_id": 837,
+  "orden": 3,
+  "texto": "J94.2",
+  "es_correcta": false
+ },
+ {
+  "id": 3188,
+  "pregunta_id": 837,
+  "orden": 4,
+  "texto": "J86.9",
+  "es_correcta": false
+ },
+ {
+  "id": 3189,
+  "pregunta_id": 838,
+  "orden": 1,
+  "texto": "J21.0",
+  "es_correcta": true
+ },
+ {
+  "id": 3190,
+  "pregunta_id": 838,
+  "orden": 2,
+  "texto": "J20.5",
+  "es_correcta": false
+ },
+ {
+  "id": 3191,
+  "pregunta_id": 838,
+  "orden": 3,
+  "texto": "J21.9",
+  "es_correcta": false
+ },
+ {
+  "id": 3192,
+  "pregunta_id": 838,
+  "orden": 4,
+  "texto": "J12.1",
+  "es_correcta": false
+ },
+ {
+  "id": 3193,
+  "pregunta_id": 839,
+  "orden": 1,
+  "texto": "K35.200",
+  "es_correcta": true
+ },
+ {
+  "id": 3194,
+  "pregunta_id": 839,
+  "orden": 2,
+  "texto": "K35.30",
+  "es_correcta": false
+ },
+ {
+  "id": 3195,
+  "pregunta_id": 839,
+  "orden": 3,
+  "texto": "K35.80",
+  "es_correcta": false
+ },
+ {
+  "id": 3196,
+  "pregunta_id": 839,
+  "orden": 4,
+  "texto": "K35.201",
+  "es_correcta": false
+ },
+ {
+  "id": 3197,
+  "pregunta_id": 840,
+  "orden": 1,
+  "texto": "K40.90",
+  "es_correcta": true
+ },
+ {
+  "id": 3198,
+  "pregunta_id": 840,
+  "orden": 2,
+  "texto": "K40.30",
+  "es_correcta": false
+ },
+ {
+  "id": 3199,
+  "pregunta_id": 840,
+  "orden": 3,
+  "texto": "K40.20",
+  "es_correcta": false
+ },
+ {
+  "id": 3200,
+  "pregunta_id": 840,
+  "orden": 4,
+  "texto": "K41.90",
+  "es_correcta": false
+ },
+ {
+  "id": 3201,
+  "pregunta_id": 841,
+  "orden": 1,
+  "texto": "K80.00",
+  "es_correcta": true
+ },
+ {
+  "id": 3202,
+  "pregunta_id": 841,
+  "orden": 2,
+  "texto": "K80.01",
+  "es_correcta": false
+ },
+ {
+  "id": 3203,
+  "pregunta_id": 841,
+  "orden": 3,
+  "texto": "K81.0",
+  "es_correcta": false
+ },
+ {
+  "id": 3204,
+  "pregunta_id": 841,
+  "orden": 4,
+  "texto": "K80.20",
+  "es_correcta": false
+ },
+ {
+  "id": 3205,
+  "pregunta_id": 842,
+  "orden": 1,
+  "texto": "K50.00",
+  "es_correcta": true
+ },
+ {
+  "id": 3206,
+  "pregunta_id": 842,
+  "orden": 2,
+  "texto": "K50.10",
+  "es_correcta": false
+ },
+ {
+  "id": 3207,
+  "pregunta_id": 842,
+  "orden": 3,
+  "texto": "K50.80",
+  "es_correcta": false
+ },
+ {
+  "id": 3208,
+  "pregunta_id": 842,
+  "orden": 4,
+  "texto": "K51.90",
+  "es_correcta": false
+ },
+ {
+  "id": 3209,
+  "pregunta_id": 843,
+  "orden": 1,
+  "texto": "K51.50",
+  "es_correcta": true
+ },
+ {
+  "id": 3210,
+  "pregunta_id": 843,
+  "orden": 2,
+  "texto": "K51.20",
+  "es_correcta": false
+ },
+ {
+  "id": 3211,
+  "pregunta_id": 843,
+  "orden": 3,
+  "texto": "K51.80",
+  "es_correcta": false
+ },
+ {
+  "id": 3212,
+  "pregunta_id": 843,
+  "orden": 4,
+  "texto": "K51.90",
+  "es_correcta": false
+ },
+ {
+  "id": 3213,
+  "pregunta_id": 844,
+  "orden": 1,
+  "texto": "K26.0",
+  "es_correcta": true
+ },
+ {
+  "id": 3214,
+  "pregunta_id": 844,
+  "orden": 2,
+  "texto": "K26.4",
+  "es_correcta": false
+ },
+ {
+  "id": 3215,
+  "pregunta_id": 844,
+  "orden": 3,
+  "texto": "K26.9",
+  "es_correcta": false
+ },
+ {
+  "id": 3216,
+  "pregunta_id": 844,
+  "orden": 4,
+  "texto": "K92.2",
+  "es_correcta": false
+ },
+ {
+  "id": 3217,
+  "pregunta_id": 845,
+  "orden": 1,
+  "texto": "K85.10",
+  "es_correcta": true
+ },
+ {
+  "id": 3218,
+  "pregunta_id": 845,
+  "orden": 2,
+  "texto": "K85.00",
+  "es_correcta": false
+ },
+ {
+  "id": 3219,
+  "pregunta_id": 845,
+  "orden": 3,
+  "texto": "K85.20",
+  "es_correcta": false
+ },
+ {
+  "id": 3220,
+  "pregunta_id": 845,
+  "orden": 4,
+  "texto": "K85.90",
+  "es_correcta": false
+ },
+ {
+  "id": 3221,
+  "pregunta_id": 846,
+  "orden": 1,
+  "texto": "K70.31",
+  "es_correcta": true
+ },
+ {
+  "id": 3222,
+  "pregunta_id": 846,
+  "orden": 2,
+  "texto": "K70.30",
+  "es_correcta": false
+ },
+ {
+  "id": 3223,
+  "pregunta_id": 846,
+  "orden": 3,
+  "texto": "K74.60",
+  "es_correcta": false
+ },
+ {
+  "id": 3224,
+  "pregunta_id": 846,
+  "orden": 4,
+  "texto": "K70.0",
+  "es_correcta": false
+ },
+ {
+  "id": 3225,
+  "pregunta_id": 847,
+  "orden": 1,
+  "texto": "K57.32",
+  "es_correcta": true
+ },
+ {
+  "id": 3226,
+  "pregunta_id": 847,
+  "orden": 2,
+  "texto": "K57.30",
+  "es_correcta": false
+ },
+ {
+  "id": 3227,
+  "pregunta_id": 847,
+  "orden": 3,
+  "texto": "K57.20",
+  "es_correcta": false
+ },
+ {
+  "id": 3228,
+  "pregunta_id": 847,
+  "orden": 4,
+  "texto": "K57.92",
+  "es_correcta": false
+ },
+ {
+  "id": 3229,
+  "pregunta_id": 848,
+  "orden": 1,
+  "texto": "K21.00",
+  "es_correcta": true
+ },
+ {
+  "id": 3230,
+  "pregunta_id": 848,
+  "orden": 2,
+  "texto": "K21.9",
+  "es_correcta": false
+ },
+ {
+  "id": 3231,
+  "pregunta_id": 848,
+  "orden": 3,
+  "texto": "K20.90",
+  "es_correcta": false
+ },
+ {
+  "id": 3232,
+  "pregunta_id": 848,
+  "orden": 4,
+  "texto": "K22.10",
+  "es_correcta": false
+ },
+ {
+  "id": 3233,
+  "pregunta_id": 849,
+  "orden": 1,
+  "texto": "J81.0 + F17.210",
+  "es_correcta": true
+ },
+ {
+  "id": 3234,
+  "pregunta_id": 849,
+  "orden": 2,
+  "texto": "F17.210 + J81.0",
+  "es_correcta": false
+ },
+ {
+  "id": 3235,
+  "pregunta_id": 849,
+  "orden": 3,
+  "texto": "J81.1 + F17.210",
+  "es_correcta": false
+ },
+ {
+  "id": 3236,
+  "pregunta_id": 849,
+  "orden": 4,
+  "texto": "J68.1 + F17.210",
+  "es_correcta": false
+ },
+ {
+  "id": 3237,
+  "pregunta_id": 850,
+  "orden": 1,
+  "texto": "I50.1",
+  "es_correcta": true
+ },
+ {
+  "id": 3238,
+  "pregunta_id": 850,
+  "orden": 2,
+  "texto": "J81.0",
+  "es_correcta": false
+ },
+ {
+  "id": 3239,
+  "pregunta_id": 850,
+  "orden": 3,
+  "texto": "J81.1",
+  "es_correcta": false
+ },
+ {
+  "id": 3240,
+  "pregunta_id": 850,
+  "orden": 4,
+  "texto": "J68.1",
+  "es_correcta": false
+ },
+ {
+  "id": 3241,
+  "pregunta_id": 851,
+  "orden": 1,
+  "texto": "J68.1",
+  "es_correcta": true
+ },
+ {
+  "id": 3242,
+  "pregunta_id": 851,
+  "orden": 2,
+  "texto": "J81.0",
+  "es_correcta": false
+ },
+ {
+  "id": 3243,
+  "pregunta_id": 851,
+  "orden": 3,
+  "texto": "J81.1",
+  "es_correcta": false
+ },
+ {
+  "id": 3244,
+  "pregunta_id": 851,
+  "orden": 4,
+  "texto": "J80",
+  "es_correcta": false
+ },
+ {
+  "id": 3245,
+  "pregunta_id": 852,
+  "orden": 1,
+  "texto": "J18.2",
+  "es_correcta": true
+ },
+ {
+  "id": 3246,
+  "pregunta_id": 852,
+  "orden": 2,
+  "texto": "J81.0",
+  "es_correcta": false
+ },
+ {
+  "id": 3247,
+  "pregunta_id": 852,
+  "orden": 3,
+  "texto": "J18.9",
+  "es_correcta": false
+ },
+ {
+  "id": 3248,
+  "pregunta_id": 852,
+  "orden": 4,
+  "texto": "J18.1",
+  "es_correcta": false
+ },
+ {
+  "id": 3249,
+  "pregunta_id": 853,
+  "orden": 1,
+  "texto": "J80",
+  "es_correcta": true
+ },
+ {
+  "id": 3250,
+  "pregunta_id": 853,
+  "orden": 2,
+  "texto": "P22.0",
+  "es_correcta": false
+ },
+ {
+  "id": 3251,
+  "pregunta_id": 853,
+  "orden": 3,
+  "texto": "J96.00",
+  "es_correcta": false
+ },
+ {
+  "id": 3252,
+  "pregunta_id": 853,
+  "orden": 4,
+  "texto": "J81.0",
+  "es_correcta": false
+ },
+ {
+  "id": 3253,
+  "pregunta_id": 854,
+  "orden": 1,
+  "texto": "A02.0",
+  "es_correcta": true
+ },
+ {
+  "id": 3254,
+  "pregunta_id": 854,
+  "orden": 2,
+  "texto": "A02.9",
+  "es_correcta": false
+ },
+ {
+  "id": 3255,
+  "pregunta_id": 854,
+  "orden": 3,
+  "texto": "A02.1",
+  "es_correcta": false
+ },
+ {
+  "id": 3256,
+  "pregunta_id": 854,
+  "orden": 4,
+  "texto": "A09",
+  "es_correcta": false
+ },
+ {
+  "id": 3257,
+  "pregunta_id": 855,
+  "orden": 1,
+  "texto": "A02.1",
+  "es_correcta": true
+ },
+ {
+  "id": 3258,
+  "pregunta_id": 855,
+  "orden": 2,
+  "texto": "A02.0",
+  "es_correcta": false
+ },
+ {
+  "id": 3259,
+  "pregunta_id": 855,
+  "orden": 3,
+  "texto": "A02.29",
+  "es_correcta": false
+ },
+ {
+  "id": 3260,
+  "pregunta_id": 855,
+  "orden": 4,
+  "texto": "A41.9",
+  "es_correcta": false
+ },
+ {
+  "id": 3261,
+  "pregunta_id": 856,
+  "orden": 1,
+  "texto": "A02.24",
+  "es_correcta": true
+ },
+ {
+  "id": 3262,
+  "pregunta_id": 856,
+  "orden": 2,
+  "texto": "A02.29",
+  "es_correcta": false
+ },
+ {
+  "id": 3263,
+  "pregunta_id": 856,
+  "orden": 3,
+  "texto": "A02.20",
+  "es_correcta": false
+ },
+ {
+  "id": 3264,
+  "pregunta_id": 856,
+  "orden": 4,
+  "texto": "A02.8",
+  "es_correcta": false
+ },
+ {
+  "id": 3265,
+  "pregunta_id": 857,
+  "orden": 1,
+  "texto": "A02.21",
+  "es_correcta": true
+ },
+ {
+  "id": 3266,
+  "pregunta_id": 857,
+  "orden": 2,
+  "texto": "A02.20",
+  "es_correcta": false
+ },
+ {
+  "id": 3267,
+  "pregunta_id": 857,
+  "orden": 3,
+  "texto": "A02.29",
+  "es_correcta": false
+ },
+ {
+  "id": 3268,
+  "pregunta_id": 857,
+  "orden": 4,
+  "texto": "A02.1",
+  "es_correcta": false
+ },
+ {
+  "id": 3269,
+  "pregunta_id": 858,
+  "orden": 1,
+  "texto": "A23.0",
+  "es_correcta": true
+ },
+ {
+  "id": 3270,
+  "pregunta_id": 858,
+  "orden": 2,
+  "texto": "A23.9",
+  "es_correcta": false
+ },
+ {
+  "id": 3271,
+  "pregunta_id": 858,
+  "orden": 3,
+  "texto": "A23.1",
+  "es_correcta": false
+ },
+ {
+  "id": 3272,
+  "pregunta_id": 858,
+  "orden": 4,
+  "texto": "A28.9",
+  "es_correcta": false
+ },
+ {
+  "id": 3273,
+  "pregunta_id": 859,
+  "orden": 1,
+  "texto": "A27.0",
+  "es_correcta": true
+ },
+ {
+  "id": 3274,
+  "pregunta_id": 859,
+  "orden": 2,
+  "texto": "A27.9",
+  "es_correcta": false
+ },
+ {
+  "id": 3275,
+  "pregunta_id": 859,
+  "orden": 3,
+  "texto": "A27.89",
+  "es_correcta": false
+ },
+ {
+  "id": 3276,
+  "pregunta_id": 859,
+  "orden": 4,
+  "texto": "A28.9",
+  "es_correcta": false
+ },
+ {
+  "id": 3277,
+  "pregunta_id": 860,
+  "orden": 1,
+  "texto": "A28.0",
+  "es_correcta": true
+ },
+ {
+  "id": 3278,
+  "pregunta_id": 860,
+  "orden": 2,
+  "texto": "A28.8",
+  "es_correcta": false
+ },
+ {
+  "id": 3279,
+  "pregunta_id": 860,
+  "orden": 3,
+  "texto": "A28.9",
+  "es_correcta": false
+ },
+ {
+  "id": 3280,
+  "pregunta_id": 860,
+  "orden": 4,
+  "texto": "A27.9",
+  "es_correcta": false
+ },
+ {
+  "id": 3281,
+  "pregunta_id": 861,
+  "orden": 1,
+  "texto": "B27.12",
+  "es_correcta": true
+ },
+ {
+  "id": 3282,
+  "pregunta_id": 861,
+  "orden": 2,
+  "texto": "B25.9",
+  "es_correcta": false
+ },
+ {
+  "id": 3283,
+  "pregunta_id": 861,
+  "orden": 3,
+  "texto": "B27.02",
+  "es_correcta": false
+ },
+ {
+  "id": 3284,
+  "pregunta_id": 861,
+  "orden": 4,
+  "texto": "B27.92",
+  "es_correcta": false
+ },
+ {
+  "id": 3285,
+  "pregunta_id": 862,
+  "orden": 1,
+  "texto": "B27.01",
+  "es_correcta": true
+ },
+ {
+  "id": 3286,
+  "pregunta_id": 862,
+  "orden": 2,
+  "texto": "B27.11",
+  "es_correcta": false
+ },
+ {
+  "id": 3287,
+  "pregunta_id": 862,
+  "orden": 3,
+  "texto": "B27.81",
+  "es_correcta": false
+ },
+ {
+  "id": 3288,
+  "pregunta_id": 862,
+  "orden": 4,
+  "texto": "B27.91",
+  "es_correcta": false
+ },
+ {
+  "id": 3289,
+  "pregunta_id": 863,
+  "orden": 1,
+  "texto": "B26.0",
+  "es_correcta": true
+ },
+ {
+  "id": 3290,
+  "pregunta_id": 863,
+  "orden": 2,
+  "texto": "B26.9",
+  "es_correcta": false
+ },
+ {
+  "id": 3291,
+  "pregunta_id": 863,
+  "orden": 3,
+  "texto": "B26.89",
+  "es_correcta": false
+ },
+ {
+  "id": 3292,
+  "pregunta_id": 863,
+  "orden": 4,
+  "texto": "B26.1",
+  "es_correcta": false
+ },
+ {
+  "id": 3293,
+  "pregunta_id": 864,
+  "orden": 1,
+  "texto": "B30.1",
+  "es_correcta": true
+ },
+ {
+  "id": 3294,
+  "pregunta_id": 864,
+  "orden": 2,
+  "texto": "B30.9",
+  "es_correcta": false
+ },
+ {
+  "id": 3295,
+  "pregunta_id": 864,
+  "orden": 3,
+  "texto": "B30.2",
+  "es_correcta": false
+ },
+ {
+  "id": 3296,
+  "pregunta_id": 864,
+  "orden": 4,
+  "texto": "H10.9",
+  "es_correcta": false
+ },
+ {
+  "id": 3297,
+  "pregunta_id": 865,
+  "orden": 1,
+  "texto": "B34.9",
+  "es_correcta": true
+ },
+ {
+  "id": 3298,
+  "pregunta_id": 865,
+  "orden": 2,
+  "texto": "B33.8",
+  "es_correcta": false
+ },
+ {
+  "id": 3299,
+  "pregunta_id": 865,
+  "orden": 3,
+  "texto": "B97.89",
+  "es_correcta": false
+ },
+ {
+  "id": 3300,
+  "pregunta_id": 865,
+  "orden": 4,
+  "texto": "B34.8",
+  "es_correcta": false
+ },
+ {
+  "id": 3301,
+  "pregunta_id": 866,
+  "orden": 1,
+  "texto": "B27.00",
+  "es_correcta": true
+ },
+ {
+  "id": 3302,
+  "pregunta_id": 866,
+  "orden": 2,
+  "texto": "J02.8 + B27.00",
+  "es_correcta": false
+ },
+ {
+  "id": 3303,
+  "pregunta_id": 866,
+  "orden": 3,
+  "texto": "J02.9",
+  "es_correcta": false
+ },
+ {
+  "id": 3304,
+  "pregunta_id": 866,
+  "orden": 4,
+  "texto": "J02.0",
+  "es_correcta": false
+ },
+ {
+  "id": 3305,
+  "pregunta_id": 867,
+  "orden": 1,
+  "texto": "B37.32",
+  "es_correcta": true
+ },
+ {
+  "id": 3306,
+  "pregunta_id": 867,
+  "orden": 2,
+  "texto": "B37.31",
+  "es_correcta": false
+ },
+ {
+  "id": 3307,
+  "pregunta_id": 867,
+  "orden": 3,
+  "texto": "B37.9",
+  "es_correcta": false
+ },
+ {
+  "id": 3308,
+  "pregunta_id": 867,
+  "orden": 4,
+  "texto": "B37.89",
+  "es_correcta": false
+ },
+ {
+  "id": 3309,
+  "pregunta_id": 868,
+  "orden": 1,
+  "texto": "B37.42",
+  "es_correcta": true
+ },
+ {
+  "id": 3310,
+  "pregunta_id": 868,
+  "orden": 2,
+  "texto": "N48.1",
+  "es_correcta": false
+ },
+ {
+  "id": 3311,
+  "pregunta_id": 868,
+  "orden": 3,
+  "texto": "B37.49",
+  "es_correcta": false
+ },
+ {
+  "id": 3312,
+  "pregunta_id": 868,
+  "orden": 4,
+  "texto": "B37.9",
+  "es_correcta": false
+ },
+ {
+  "id": 3313,
+  "pregunta_id": 869,
+  "orden": 1,
+  "texto": "B37.41",
+  "es_correcta": true
+ },
+ {
+  "id": 3314,
+  "pregunta_id": 869,
+  "orden": 2,
+  "texto": "N30.00",
+  "es_correcta": false
+ },
+ {
+  "id": 3315,
+  "pregunta_id": 869,
+  "orden": 3,
+  "texto": "N30.01",
+  "es_correcta": false
+ },
+ {
+  "id": 3316,
+  "pregunta_id": 869,
+  "orden": 4,
+  "texto": "B37.49",
+  "es_correcta": false
+ },
+ {
+  "id": 3317,
+  "pregunta_id": 870,
+  "orden": 1,
+  "texto": "B37.7",
+  "es_correcta": true
+ },
+ {
+  "id": 3318,
+  "pregunta_id": 870,
+  "orden": 2,
+  "texto": "B37.9",
+  "es_correcta": false
+ },
+ {
+  "id": 3319,
+  "pregunta_id": 870,
+  "orden": 3,
+  "texto": "B37.6",
+  "es_correcta": false
+ },
+ {
+  "id": 3320,
+  "pregunta_id": 870,
+  "orden": 4,
+  "texto": "B37.1",
+  "es_correcta": false
+ },
+ {
+  "id": 3321,
+  "pregunta_id": 871,
+  "orden": 1,
+  "texto": "B20 + B39.3",
+  "es_correcta": true
+ },
+ {
+  "id": 3322,
+  "pregunta_id": 871,
+  "orden": 2,
+  "texto": "B39.3 + B20",
+  "es_correcta": false
+ },
+ {
+  "id": 3323,
+  "pregunta_id": 871,
+  "orden": 3,
+  "texto": "B20 + B39.9",
+  "es_correcta": false
+ },
+ {
+  "id": 3324,
+  "pregunta_id": 871,
+  "orden": 4,
+  "texto": "B20 + B39.4",
+  "es_correcta": false
+ },
+ {
+  "id": 3325,
+  "pregunta_id": 872,
+  "orden": 1,
+  "texto": "B35.3",
+  "es_correcta": true
+ },
+ {
+  "id": 3326,
+  "pregunta_id": 872,
+  "orden": 2,
+  "texto": "B35.9",
+  "es_correcta": false
+ },
+ {
+  "id": 3327,
+  "pregunta_id": 872,
+  "orden": 3,
+  "texto": "B35.1",
+  "es_correcta": false
+ },
+ {
+  "id": 3328,
+  "pregunta_id": 872,
+  "orden": 4,
+  "texto": "B49",
+  "es_correcta": false
+ },
+ {
+  "id": 3329,
+  "pregunta_id": 873,
+  "orden": 1,
+  "texto": "N30.01 + B96.4",
+  "es_correcta": true
+ },
+ {
+  "id": 3330,
+  "pregunta_id": 873,
+  "orden": 2,
+  "texto": "N30.00 + B96.4",
+  "es_correcta": false
+ },
+ {
+  "id": 3331,
+  "pregunta_id": 873,
+  "orden": 3,
+  "texto": "N30.01 + B96.20",
+  "es_correcta": false
+ },
+ {
+  "id": 3332,
+  "pregunta_id": 873,
+  "orden": 4,
+  "texto": "N39.0 + B96.4",
+  "es_correcta": false
+ },
+ {
+  "id": 3333,
+  "pregunta_id": 874,
+  "orden": 1,
+  "texto": "N41.3",
+  "es_correcta": true
+ },
+ {
+  "id": 3334,
+  "pregunta_id": 874,
+  "orden": 2,
+  "texto": "N30.00",
+  "es_correcta": false
+ },
+ {
+  "id": 3335,
+  "pregunta_id": 874,
+  "orden": 3,
+  "texto": "N41.0",
+  "es_correcta": false
+ },
+ {
+  "id": 3336,
+  "pregunta_id": 874,
+  "orden": 4,
+  "texto": "N39.0",
+  "es_correcta": false
+ },
+ {
+  "id": 3337,
+  "pregunta_id": 875,
+  "orden": 1,
+  "texto": "G95.89",
+  "es_correcta": true
+ },
+ {
+  "id": 3338,
+  "pregunta_id": 875,
+  "orden": 2,
+  "texto": "N31.9",
+  "es_correcta": false
+ },
+ {
+  "id": 3339,
+  "pregunta_id": 875,
+  "orden": 3,
+  "texto": "N31.2",
+  "es_correcta": false
+ },
+ {
+  "id": 3340,
+  "pregunta_id": 875,
+  "orden": 4,
+  "texto": "G83.4",
+  "es_correcta": false
+ },
+ {
+  "id": 3341,
+  "pregunta_id": 876,
+  "orden": 1,
+  "texto": "N34.1 + B96.20",
+  "es_correcta": true
+ },
+ {
+  "id": 3342,
+  "pregunta_id": 876,
+  "orden": 2,
+  "texto": "N34.2 + B96.20",
+  "es_correcta": false
+ },
+ {
+  "id": 3343,
+  "pregunta_id": 876,
+  "orden": 3,
+  "texto": "N30.00 + B96.20",
+  "es_correcta": false
+ },
+ {
+  "id": 3344,
+  "pregunta_id": 876,
+  "orden": 4,
+  "texto": "N34.1",
+  "es_correcta": false
+ },
+ {
+  "id": 3345,
+  "pregunta_id": 877,
+  "orden": 1,
+  "texto": "N39.0 + B96.1",
+  "es_correcta": true
+ },
+ {
+  "id": 3346,
+  "pregunta_id": 877,
+  "orden": 2,
+  "texto": "B96.1 + N39.0",
+  "es_correcta": false
+ },
+ {
+  "id": 3347,
+  "pregunta_id": 877,
+  "orden": 3,
+  "texto": "N39.0 + B96.20",
+  "es_correcta": false
+ },
+ {
+  "id": 3348,
+  "pregunta_id": 877,
+  "orden": 4,
+  "texto": "N39.0 + B96.5",
+  "es_correcta": false
+ },
+ {
+  "id": 3349,
+  "pregunta_id": 878,
+  "orden": 1,
+  "texto": "N39.0 + B96.83",
+  "es_correcta": true
+ },
+ {
+  "id": 3350,
+  "pregunta_id": 878,
+  "orden": 2,
+  "texto": "N39.0 + B96.89",
+  "es_correcta": false
+ },
+ {
+  "id": 3351,
+  "pregunta_id": 878,
+  "orden": 3,
+  "texto": "N39.0 + B96.5",
+  "es_correcta": false
+ },
+ {
+  "id": 3352,
+  "pregunta_id": 878,
+  "orden": 4,
+  "texto": "B96.83 + N39.0",
+  "es_correcta": false
+ },
+ {
+  "id": 3353,
+  "pregunta_id": 879,
+  "orden": 1,
+  "texto": "J15.7",
+  "es_correcta": true
+ },
+ {
+  "id": 3354,
+  "pregunta_id": 879,
+  "orden": 2,
+  "texto": "J18.9 + B96.0",
+  "es_correcta": false
+ },
+ {
+  "id": 3355,
+  "pregunta_id": 879,
+  "orden": 3,
+  "texto": "J15.9",
+  "es_correcta": false
+ },
+ {
+  "id": 3356,
+  "pregunta_id": 879,
+  "orden": 4,
+  "texto": "J15.69",
+  "es_correcta": false
+ },
+ {
+  "id": 3357,
+  "pregunta_id": 880,
+  "orden": 1,
+  "texto": "N39.0 + B95.2",
+  "es_correcta": true
+ },
+ {
+  "id": 3358,
+  "pregunta_id": 880,
+  "orden": 2,
+  "texto": "N39.0 + B95.61",
+  "es_correcta": false
+ },
+ {
+  "id": 3359,
+  "pregunta_id": 880,
+  "orden": 3,
+  "texto": "B95.2 + N39.0",
+  "es_correcta": false
+ },
+ {
+  "id": 3360,
+  "pregunta_id": 880,
+  "orden": 4,
+  "texto": "N39.0 + B96.20",
+  "es_correcta": false
+ },
+ {
+  "id": 3361,
+  "pregunta_id": 881,
+  "orden": 1,
+  "texto": "J01.11 + B95.3",
+  "es_correcta": true
+ },
+ {
+  "id": 3362,
+  "pregunta_id": 881,
+  "orden": 2,
+  "texto": "J01.10 + B95.3",
+  "es_correcta": false
+ },
+ {
+  "id": 3363,
+  "pregunta_id": 881,
+  "orden": 3,
+  "texto": "J01.11 + B96.3",
+  "es_correcta": false
+ },
+ {
+  "id": 3364,
+  "pregunta_id": 881,
+  "orden": 4,
+  "texto": "J32.1 + B95.3",
+  "es_correcta": false
+ },
+ {
+  "id": 3365,
+  "pregunta_id": 882,
+  "orden": 1,
+  "texto": "J01.40",
+  "es_correcta": true
+ },
+ {
+  "id": 3366,
+  "pregunta_id": 882,
+  "orden": 2,
+  "texto": "J01.41",
+  "es_correcta": false
+ },
+ {
+  "id": 3367,
+  "pregunta_id": 882,
+  "orden": 3,
+  "texto": "J01.90",
+  "es_correcta": false
+ },
+ {
+  "id": 3368,
+  "pregunta_id": 882,
+  "orden": 4,
+  "texto": "J32.4",
+  "es_correcta": false
+ },
+ {
+  "id": 3369,
+  "pregunta_id": 883,
+  "orden": 1,
+  "texto": "J02.8 + B96.3",
+  "es_correcta": true
+ },
+ {
+  "id": 3370,
+  "pregunta_id": 883,
+  "orden": 2,
+  "texto": "J02.9 + B96.3",
+  "es_correcta": false
+ },
+ {
+  "id": 3371,
+  "pregunta_id": 883,
+  "orden": 3,
+  "texto": "J02.0 + B96.3",
+  "es_correcta": false
+ },
+ {
+  "id": 3372,
+  "pregunta_id": 883,
+  "orden": 4,
+  "texto": "J02.8",
+  "es_correcta": false
+ },
+ {
+  "id": 3373,
+  "pregunta_id": 884,
+  "orden": 1,
+  "texto": "J00",
+  "es_correcta": true
+ },
+ {
+  "id": 3374,
+  "pregunta_id": 884,
+  "orden": 2,
+  "texto": "J06.9",
+  "es_correcta": false
+ },
+ {
+  "id": 3375,
+  "pregunta_id": 884,
+  "orden": 3,
+  "texto": "J31.0",
+  "es_correcta": false
+ },
+ {
+  "id": 3376,
+  "pregunta_id": 884,
+  "orden": 4,
+  "texto": "J02.9",
+  "es_correcta": false
+ },
+ {
+  "id": 3377,
+  "pregunta_id": 885,
+  "orden": 1,
+  "texto": "J02.9",
+  "es_correcta": true
+ },
+ {
+  "id": 3378,
+  "pregunta_id": 885,
+  "orden": 2,
+  "texto": "R07.0",
+  "es_correcta": false
+ },
+ {
+  "id": 3379,
+  "pregunta_id": 885,
+  "orden": 3,
+  "texto": "J00",
+  "es_correcta": false
+ },
+ {
+  "id": 3380,
+  "pregunta_id": 885,
+  "orden": 4,
+  "texto": "J03.90",
+  "es_correcta": false
+ },
+ {
+  "id": 3381,
+  "pregunta_id": 886,
+  "orden": 1,
+  "texto": "K29.20 + F10.20",
+  "es_correcta": true
+ },
+ {
+  "id": 3382,
+  "pregunta_id": 886,
+  "orden": 2,
+  "texto": "F10.20 + K29.20",
+  "es_correcta": false
+ },
+ {
+  "id": 3383,
+  "pregunta_id": 886,
+  "orden": 3,
+  "texto": "K29.00 + F10.20",
+  "es_correcta": false
+ },
+ {
+  "id": 3384,
+  "pregunta_id": 886,
+  "orden": 4,
+  "texto": "K29.20",
+  "es_correcta": false
+ },
+ {
+  "id": 3385,
+  "pregunta_id": 887,
+  "orden": 1,
+  "texto": "K29.41",
+  "es_correcta": true
+ },
+ {
+  "id": 3386,
+  "pregunta_id": 887,
+  "orden": 2,
+  "texto": "K29.40",
+  "es_correcta": false
+ },
+ {
+  "id": 3387,
+  "pregunta_id": 887,
+  "orden": 3,
+  "texto": "K29.51",
+  "es_correcta": false
+ },
+ {
+  "id": 3388,
+  "pregunta_id": 887,
+  "orden": 4,
+  "texto": "K29.71",
+  "es_correcta": false
+ },
+ {
+  "id": 3389,
+  "pregunta_id": 888,
+  "orden": 1,
+  "texto": "K29.60",
+  "es_correcta": true
+ },
+ {
+  "id": 3390,
+  "pregunta_id": 888,
+  "orden": 2,
+  "texto": "K29.50",
+  "es_correcta": false
+ },
+ {
+  "id": 3391,
+  "pregunta_id": 888,
+  "orden": 3,
+  "texto": "K29.70",
+  "es_correcta": false
+ },
+ {
+  "id": 3392,
+  "pregunta_id": 888,
+  "orden": 4,
+  "texto": "K31.89",
+  "es_correcta": false
+ },
+ {
+  "id": 3393,
+  "pregunta_id": 889,
+  "orden": 1,
+  "texto": "K30",
+  "es_correcta": true
+ },
+ {
+  "id": 3394,
+  "pregunta_id": 889,
+  "orden": 2,
+  "texto": "R10.13",
+  "es_correcta": false
+ },
+ {
+  "id": 3395,
+  "pregunta_id": 889,
+  "orden": 3,
+  "texto": "K21.9",
+  "es_correcta": false
+ },
+ {
+  "id": 3396,
+  "pregunta_id": 889,
+  "orden": 4,
+  "texto": "K29.70",
+  "es_correcta": false
+ },
+ {
+  "id": 3397,
+  "pregunta_id": 890,
+  "orden": 1,
+  "texto": "K29.81",
+  "es_correcta": true
+ },
+ {
+  "id": 3398,
+  "pregunta_id": 890,
+  "orden": 2,
+  "texto": "K29.80",
+  "es_correcta": false
+ },
+ {
+  "id": 3399,
+  "pregunta_id": 890,
+  "orden": 3,
+  "texto": "K26.4",
+  "es_correcta": false
+ },
+ {
+  "id": 3400,
+  "pregunta_id": 890,
+  "orden": 4,
+  "texto": "K92.2",
+  "es_correcta": false
+ },
+ {
+  "id": 3401,
+  "pregunta_id": 891,
+  "orden": 1,
+  "texto": "R12",
+  "es_correcta": true
+ },
+ {
+  "id": 3402,
+  "pregunta_id": 891,
+  "orden": 2,
+  "texto": "K21.9",
+  "es_correcta": false
+ },
+ {
+  "id": 3403,
+  "pregunta_id": 891,
+  "orden": 3,
+  "texto": "K30",
+  "es_correcta": false
+ },
+ {
+  "id": 3404,
+  "pregunta_id": 891,
+  "orden": 4,
+  "texto": "K29.70",
+  "es_correcta": false
+ },
+ {
+  "id": 3405,
+  "pregunta_id": 892,
+  "orden": 1,
+  "texto": "C43.31",
+  "es_correcta": true
+ },
+ {
+  "id": 3406,
+  "pregunta_id": 892,
+  "orden": 2,
+  "texto": "C43.39",
+  "es_correcta": false
+ },
+ {
+  "id": 3407,
+  "pregunta_id": 892,
+  "orden": 3,
+  "texto": "C43.30",
+  "es_correcta": false
+ },
+ {
+  "id": 3408,
+  "pregunta_id": 892,
+  "orden": 4,
+  "texto": "C43.4",
+  "es_correcta": false
+ },
+ {
+  "id": 3409,
+  "pregunta_id": 893,
+  "orden": 1,
+  "texto": "C43.62",
+  "es_correcta": true
+ },
+ {
+  "id": 3410,
+  "pregunta_id": 893,
+  "orden": 2,
+  "texto": "C43.61",
+  "es_correcta": false
+ },
+ {
+  "id": 3411,
+  "pregunta_id": 893,
+  "orden": 3,
+  "texto": "C43.60",
+  "es_correcta": false
+ },
+ {
+  "id": 3412,
+  "pregunta_id": 893,
+  "orden": 4,
+  "texto": "C43.59",
+  "es_correcta": false
+ },
+ {
+  "id": 3413,
+  "pregunta_id": 894,
+  "orden": 1,
+  "texto": "C43.71",
+  "es_correcta": true
+ },
+ {
+  "id": 3414,
+  "pregunta_id": 894,
+  "orden": 2,
+  "texto": "C43.72",
+  "es_correcta": false
+ },
+ {
+  "id": 3415,
+  "pregunta_id": 894,
+  "orden": 3,
+  "texto": "C43.70",
+  "es_correcta": false
+ },
+ {
+  "id": 3416,
+  "pregunta_id": 894,
+  "orden": 4,
+  "texto": "C43.9",
+  "es_correcta": false
+ },
+ {
+  "id": 3417,
+  "pregunta_id": 895,
+  "orden": 1,
+  "texto": "C63.2",
+  "es_correcta": true
+ },
+ {
+  "id": 3418,
+  "pregunta_id": 895,
+  "orden": 2,
+  "texto": "C43.59",
+  "es_correcta": false
+ },
+ {
+  "id": 3419,
+  "pregunta_id": 895,
+  "orden": 3,
+  "texto": "C44.99",
+  "es_correcta": false
+ },
+ {
+  "id": 3420,
+  "pregunta_id": 895,
+  "orden": 4,
+  "texto": "C63.9",
+  "es_correcta": false
+ },
+ {
+  "id": 3421,
+  "pregunta_id": 896,
+  "orden": 1,
+  "texto": "D03.59",
+  "es_correcta": true
+ },
+ {
+  "id": 3422,
+  "pregunta_id": 896,
+  "orden": 2,
+  "texto": "C43.59",
+  "es_correcta": false
+ },
+ {
+  "id": 3423,
+  "pregunta_id": 896,
+  "orden": 3,
+  "texto": "D04.5",
+  "es_correcta": false
+ },
+ {
+  "id": 3424,
+  "pregunta_id": 896,
+  "orden": 4,
+  "texto": "D22.5",
+  "es_correcta": false
+ },
+ {
+  "id": 3425,
+  "pregunta_id": 897,
+  "orden": 1,
+  "texto": "C4A.61",
+  "es_correcta": true
+ },
+ {
+  "id": 3426,
+  "pregunta_id": 897,
+  "orden": 2,
+  "texto": "C4A.60",
+  "es_correcta": false
+ },
+ {
+  "id": 3427,
+  "pregunta_id": 897,
+  "orden": 3,
+  "texto": "C4A.62",
+  "es_correcta": false
+ },
+ {
+  "id": 3428,
+  "pregunta_id": 897,
+  "orden": 4,
+  "texto": "C43.61",
+  "es_correcta": false
+ },
+ {
+  "id": 3429,
+  "pregunta_id": 898,
+  "orden": 1,
+  "texto": "C46.0",
+  "es_correcta": true
+ },
+ {
+  "id": 3430,
+  "pregunta_id": 898,
+  "orden": 2,
+  "texto": "C44.99",
+  "es_correcta": false
+ },
+ {
+  "id": 3431,
+  "pregunta_id": 898,
+  "orden": 3,
+  "texto": "C44.90",
+  "es_correcta": false
+ },
+ {
+  "id": 3432,
+  "pregunta_id": 898,
+  "orden": 4,
+  "texto": "C49.9",
+  "es_correcta": false
+ },
+ {
+  "id": 3433,
+  "pregunta_id": 899,
+  "orden": 1,
+  "texto": "C61 + R97.21",
+  "es_correcta": true
+ },
+ {
+  "id": 3434,
+  "pregunta_id": 899,
+  "orden": 2,
+  "texto": "R97.21 + C61",
+  "es_correcta": false
+ },
+ {
+  "id": 3435,
+  "pregunta_id": 899,
+  "orden": 3,
+  "texto": "C61 + R97.20",
+  "es_correcta": false
+ },
+ {
+  "id": 3436,
+  "pregunta_id": 899,
+  "orden": 4,
+  "texto": "Z85.46 + R97.21",
+  "es_correcta": false
+ },
+ {
+  "id": 3437,
+  "pregunta_id": 900,
+  "orden": 1,
+  "texto": "C61 + Z19.1",
+  "es_correcta": true
+ },
+ {
+  "id": 3438,
+  "pregunta_id": 900,
+  "orden": 2,
+  "texto": "C61 + Z19.2",
+  "es_correcta": false
+ },
+ {
+  "id": 3439,
+  "pregunta_id": 900,
+  "orden": 3,
+  "texto": "Z19.1 + C61",
+  "es_correcta": false
+ },
+ {
+  "id": 3440,
+  "pregunta_id": 900,
+  "orden": 4,
+  "texto": "C61",
+  "es_correcta": false
+ },
+ {
+  "id": 3441,
+  "pregunta_id": 901,
+  "orden": 1,
+  "texto": "C63.7",
+  "es_correcta": true
+ },
+ {
+  "id": 3442,
+  "pregunta_id": 901,
+  "orden": 2,
+  "texto": "C61",
+  "es_correcta": false
+ },
+ {
+  "id": 3443,
+  "pregunta_id": 901,
+  "orden": 3,
+  "texto": "C63.9",
+  "es_correcta": false
+ },
+ {
+  "id": 3444,
+  "pregunta_id": 901,
+  "orden": 4,
+  "texto": "C63.8",
+  "es_correcta": false
+ },
+ {
+  "id": 3445,
+  "pregunta_id": 902,
+  "orden": 1,
+  "texto": "C91.11",
+  "es_correcta": true
+ },
+ {
+  "id": 3446,
+  "pregunta_id": 902,
+  "orden": 2,
+  "texto": "C91.10",
+  "es_correcta": false
+ },
+ {
+  "id": 3447,
+  "pregunta_id": 902,
+  "orden": 3,
+  "texto": "C91.12",
+  "es_correcta": false
+ },
+ {
+  "id": 3448,
+  "pregunta_id": 902,
+  "orden": 4,
+  "texto": "C91.01",
+  "es_correcta": false
+ },
+ {
+  "id": 3449,
+  "pregunta_id": 903,
+  "orden": 1,
+  "texto": "C91.12",
+  "es_correcta": true
+ },
+ {
+  "id": 3450,
+  "pregunta_id": 903,
+  "orden": 2,
+  "texto": "C91.11",
+  "es_correcta": false
+ },
+ {
+  "id": 3451,
+  "pregunta_id": 903,
+  "orden": 3,
+  "texto": "C91.10",
+  "es_correcta": false
+ },
+ {
+  "id": 3452,
+  "pregunta_id": 903,
+  "orden": 4,
+  "texto": "C91.02",
+  "es_correcta": false
+ },
+ {
+  "id": 3453,
+  "pregunta_id": 904,
+  "orden": 1,
+  "texto": "C91.40",
+  "es_correcta": true
+ },
+ {
+  "id": 3454,
+  "pregunta_id": 904,
+  "orden": 2,
+  "texto": "C91.41",
+  "es_correcta": false
+ },
+ {
+  "id": 3455,
+  "pregunta_id": 904,
+  "orden": 3,
+  "texto": "C91.10",
+  "es_correcta": false
+ },
+ {
+  "id": 3456,
+  "pregunta_id": 904,
+  "orden": 4,
+  "texto": "C91.30",
+  "es_correcta": false
+ },
+ {
+  "id": 3457,
+  "pregunta_id": 905,
+  "orden": 1,
+  "texto": "C91.00",
+  "es_correcta": true
+ },
+ {
+  "id": 3458,
+  "pregunta_id": 905,
+  "orden": 2,
+  "texto": "C91.01",
+  "es_correcta": false
+ },
+ {
+  "id": 3459,
+  "pregunta_id": 905,
+  "orden": 3,
+  "texto": "C91.02",
+  "es_correcta": false
+ },
+ {
+  "id": 3460,
+  "pregunta_id": 905,
+  "orden": 4,
+  "texto": "C91.10",
+  "es_correcta": false
+ },
+ {
+  "id": 3461,
+  "pregunta_id": 906,
+  "orden": 1,
+  "texto": "Z85.6",
+  "es_correcta": true
+ },
+ {
+  "id": 3462,
+  "pregunta_id": 906,
+  "orden": 2,
+  "texto": "C91.11",
+  "es_correcta": false
+ },
+ {
+  "id": 3463,
+  "pregunta_id": 906,
+  "orden": 3,
+  "texto": "C91.01",
+  "es_correcta": false
+ },
+ {
+  "id": 3464,
+  "pregunta_id": 906,
+  "orden": 4,
+  "texto": "Z85.79",
+  "es_correcta": false
+ },
+ {
+  "id": 3465,
+  "pregunta_id": 907,
+  "orden": 1,
+  "texto": "Z85.71",
+  "es_correcta": true
+ },
+ {
+  "id": 3466,
+  "pregunta_id": 907,
+  "orden": 2,
+  "texto": "C81.90",
+  "es_correcta": false
+ },
+ {
+  "id": 3467,
+  "pregunta_id": 907,
+  "orden": 3,
+  "texto": "Z85.72",
+  "es_correcta": false
+ },
+ {
+  "id": 3468,
+  "pregunta_id": 907,
+  "orden": 4,
+  "texto": "Z85.79",
+  "es_correcta": false
+ },
+ {
+  "id": 3469,
+  "pregunta_id": 908,
+  "orden": 1,
+  "texto": "C79.52",
+  "es_correcta": true
+ },
+ {
+  "id": 3470,
+  "pregunta_id": 908,
+  "orden": 2,
+  "texto": "C79.51",
+  "es_correcta": false
+ },
+ {
+  "id": 3471,
+  "pregunta_id": 908,
+  "orden": 3,
+  "texto": "C90.00",
+  "es_correcta": false
+ },
+ {
+  "id": 3472,
+  "pregunta_id": 908,
+  "orden": 4,
+  "texto": "C77.9",
+  "es_correcta": false
+ },
+ {
+  "id": 3473,
+  "pregunta_id": 909,
+  "orden": 1,
+  "texto": "C92.10 + D61.818",
+  "es_correcta": true
+ },
+ {
+  "id": 3474,
+  "pregunta_id": 909,
+  "orden": 2,
+  "texto": "D61.818 + C92.10",
+  "es_correcta": false
+ },
+ {
+  "id": 3475,
+  "pregunta_id": 909,
+  "orden": 3,
+  "texto": "C92.10",
+  "es_correcta": false
+ },
+ {
+  "id": 3476,
+  "pregunta_id": 909,
+  "orden": 4,
+  "texto": "C92.10 + D61.9",
+  "es_correcta": false
+ },
+ {
+  "id": 3477,
+  "pregunta_id": 910,
+  "orden": 1,
+  "texto": "C50.412 + C77.3",
+  "es_correcta": true
+ },
+ {
+  "id": 3478,
+  "pregunta_id": 910,
+  "orden": 2,
+  "texto": "C77.3 + C50.412",
+  "es_correcta": false
+ },
+ {
+  "id": 3479,
+  "pregunta_id": 910,
+  "orden": 3,
+  "texto": "C50.412 + C77.9",
+  "es_correcta": false
+ },
+ {
+  "id": 3480,
+  "pregunta_id": 910,
+  "orden": 4,
+  "texto": "C50.412 + C79.89",
+  "es_correcta": false
+ },
+ {
+  "id": 3481,
+  "pregunta_id": 911,
+  "orden": 1,
+  "texto": "C80.0",
+  "es_correcta": true
+ },
+ {
+  "id": 3482,
+  "pregunta_id": 911,
+  "orden": 2,
+  "texto": "C80.1",
+  "es_correcta": false
+ },
+ {
+  "id": 3483,
+  "pregunta_id": 911,
+  "orden": 3,
+  "texto": "C79.9",
+  "es_correcta": false
+ },
+ {
+  "id": 3484,
+  "pregunta_id": 911,
+  "orden": 4,
+  "texto": "C79.89",
+  "es_correcta": false
+ },
+ {
+  "id": 3485,
+  "pregunta_id": 912,
+  "orden": 1,
+  "texto": "C78.01",
+  "es_correcta": true
+ },
+ {
+  "id": 3486,
+  "pregunta_id": 912,
+  "orden": 2,
+  "texto": "C78.00",
+  "es_correcta": false
+ },
+ {
+  "id": 3487,
+  "pregunta_id": 912,
+  "orden": 3,
+  "texto": "C78.02",
+  "es_correcta": false
+ },
+ {
+  "id": 3488,
+  "pregunta_id": 912,
+  "orden": 4,
+  "texto": "C34.91",
+  "es_correcta": false
+ },
+ {
+  "id": 3489,
+  "pregunta_id": 913,
+  "orden": 1,
+  "texto": "C18.9 + C79.63",
+  "es_correcta": true
+ },
+ {
+  "id": 3490,
+  "pregunta_id": 913,
+  "orden": 2,
+  "texto": "C18.9 + C79.60",
+  "es_correcta": false
+ },
+ {
+  "id": 3491,
+  "pregunta_id": 913,
+  "orden": 3,
+  "texto": "C18.9 + C79.61",
+  "es_correcta": false
+ },
+ {
+  "id": 3492,
+  "pregunta_id": 913,
+  "orden": 4,
+  "texto": "C79.63 + C18.9",
+  "es_correcta": false
+ },
+ {
+  "id": 3493,
+  "pregunta_id": 914,
+  "orden": 1,
+  "texto": "C79.32",
+  "es_correcta": true
+ },
+ {
+  "id": 3494,
+  "pregunta_id": 914,
+  "orden": 2,
+  "texto": "C79.31",
+  "es_correcta": false
+ },
+ {
+  "id": 3495,
+  "pregunta_id": 914,
+  "orden": 3,
+  "texto": "C79.49",
+  "es_correcta": false
+ },
+ {
+  "id": 3496,
+  "pregunta_id": 914,
+  "orden": 4,
+  "texto": "C79.40",
+  "es_correcta": false
+ },
+ {
+  "id": 3497,
+  "pregunta_id": 915,
+  "orden": 1,
+  "texto": "C79.2",
+  "es_correcta": true
+ },
+ {
+  "id": 3498,
+  "pregunta_id": 915,
+  "orden": 2,
+  "texto": "C43.9",
+  "es_correcta": false
+ },
+ {
+  "id": 3499,
+  "pregunta_id": 915,
+  "orden": 3,
+  "texto": "C44.90",
+  "es_correcta": false
+ },
+ {
+  "id": 3500,
+  "pregunta_id": 915,
+  "orden": 4,
+  "texto": "C79.89",
+  "es_correcta": false
+ },
+ {
+  "id": 3501,
+  "pregunta_id": 916,
+  "orden": 1,
+  "texto": "C34.90 + C79.72",
+  "es_correcta": true
+ },
+ {
+  "id": 3502,
+  "pregunta_id": 916,
+  "orden": 2,
+  "texto": "C34.90 + C79.71",
+  "es_correcta": false
+ },
+ {
+  "id": 3503,
+  "pregunta_id": 916,
+  "orden": 3,
+  "texto": "C79.72 + C34.90",
+  "es_correcta": false
+ },
+ {
+  "id": 3504,
+  "pregunta_id": 916,
+  "orden": 4,
+  "texto": "C34.90 + C79.70",
+  "es_correcta": false
+ },
+ {
+  "id": 3505,
+  "pregunta_id": 917,
+  "orden": 1,
+  "texto": "C32.9 + F10.20 + F17.210",
+  "es_correcta": true
+ },
+ {
+  "id": 3506,
+  "pregunta_id": 917,
+  "orden": 2,
+  "texto": "C32.9 + F10.20",
+  "es_correcta": false
+ },
+ {
+  "id": 3507,
+  "pregunta_id": 917,
+  "orden": 3,
+  "texto": "C32.9 + Z72.0 + F10.20",
+  "es_correcta": false
+ },
+ {
+  "id": 3508,
+  "pregunta_id": 917,
+  "orden": 4,
+  "texto": "F17.210 + C32.9 + F10.20",
+  "es_correcta": false
+ },
+ {
+  "id": 3509,
+  "pregunta_id": 918,
+  "orden": 1,
+  "texto": "C34.32 + Z87.891",
+  "es_correcta": true
+ },
+ {
+  "id": 3510,
+  "pregunta_id": 918,
+  "orden": 2,
+  "texto": "C34.31 + Z87.891",
+  "es_correcta": false
+ },
+ {
+  "id": 3511,
+  "pregunta_id": 918,
+  "orden": 3,
+  "texto": "C34.32 + Z72.0",
+  "es_correcta": false
+ },
+ {
+  "id": 3512,
+  "pregunta_id": 918,
+  "orden": 4,
+  "texto": "C34.92 + Z87.891",
+  "es_correcta": false
+ },
+ {
+  "id": 3513,
+  "pregunta_id": 919,
+  "orden": 1,
+  "texto": "C34.11 + Z77.22",
+  "es_correcta": true
+ },
+ {
+  "id": 3514,
+  "pregunta_id": 919,
+  "orden": 2,
+  "texto": "C34.11 + Z72.0",
+  "es_correcta": false
+ },
+ {
+  "id": 3515,
+  "pregunta_id": 919,
+  "orden": 3,
+  "texto": "C34.11 + Z57.31",
+  "es_correcta": false
+ },
+ {
+  "id": 3516,
+  "pregunta_id": 919,
+  "orden": 4,
+  "texto": "C34.11",
+  "es_correcta": false
+ },
+ {
+  "id": 3517,
+  "pregunta_id": 920,
+  "orden": 1,
+  "texto": "C45.0",
+  "es_correcta": true
+ },
+ {
+  "id": 3518,
+  "pregunta_id": 920,
+  "orden": 2,
+  "texto": "C38.4",
+  "es_correcta": false
+ },
+ {
+  "id": 3519,
+  "pregunta_id": 920,
+  "orden": 3,
+  "texto": "C34.90",
+  "es_correcta": false
+ },
+ {
+  "id": 3520,
+  "pregunta_id": 920,
+  "orden": 4,
+  "texto": "C78.2",
+  "es_correcta": false
+ },
+ {
+  "id": 3521,
+  "pregunta_id": 921,
+  "orden": 1,
+  "texto": "C7A.091",
+  "es_correcta": true
+ },
+ {
+  "id": 3522,
+  "pregunta_id": 921,
+  "orden": 2,
+  "texto": "C37",
+  "es_correcta": false
+ },
+ {
+  "id": 3523,
+  "pregunta_id": 921,
+  "orden": 3,
+  "texto": "D15.0",
+  "es_correcta": false
+ },
+ {
+  "id": 3524,
+  "pregunta_id": 921,
+  "orden": 4,
+  "texto": "C38.1",
+  "es_correcta": false
+ },
+ {
+  "id": 3525,
+  "pregunta_id": 922,
+  "orden": 1,
+  "texto": "D17.24",
+  "es_correcta": true
+ },
+ {
+  "id": 3526,
+  "pregunta_id": 922,
+  "orden": 2,
+  "texto": "D17.23",
+  "es_correcta": false
+ },
+ {
+  "id": 3527,
+  "pregunta_id": 922,
+  "orden": 3,
+  "texto": "D17.20",
+  "es_correcta": false
+ },
+ {
+  "id": 3528,
+  "pregunta_id": 922,
+  "orden": 4,
+  "texto": "D17.1",
+  "es_correcta": false
+ },
+ {
+  "id": 3529,
+  "pregunta_id": 923,
+  "orden": 1,
+  "texto": "D17.0",
+  "es_correcta": true
+ },
+ {
+  "id": 3530,
+  "pregunta_id": 923,
+  "orden": 2,
+  "texto": "D17.1",
+  "es_correcta": false
+ },
+ {
+  "id": 3531,
+  "pregunta_id": 923,
+  "orden": 3,
+  "texto": "D17.39",
+  "es_correcta": false
+ },
+ {
+  "id": 3532,
+  "pregunta_id": 923,
+  "orden": 4,
+  "texto": "D17.9",
+  "es_correcta": false
+ },
+ {
+  "id": 3533,
+  "pregunta_id": 924,
+  "orden": 1,
+  "texto": "D17.79",
+  "es_correcta": true
+ },
+ {
+  "id": 3534,
+  "pregunta_id": 924,
+  "orden": 2,
+  "texto": "D17.5",
+  "es_correcta": false
+ },
+ {
+  "id": 3535,
+  "pregunta_id": 924,
+  "orden": 3,
+  "texto": "D17.9",
+  "es_correcta": false
+ },
+ {
+  "id": 3536,
+  "pregunta_id": 924,
+  "orden": 4,
+  "texto": "D17.72",
+  "es_correcta": false
+ },
+ {
+  "id": 3537,
+  "pregunta_id": 925,
+  "orden": 1,
+  "texto": "D25.0",
+  "es_correcta": true
+ },
+ {
+  "id": 3538,
+  "pregunta_id": 925,
+  "orden": 2,
+  "texto": "D25.1",
+  "es_correcta": false
+ },
+ {
+  "id": 3539,
+  "pregunta_id": 925,
+  "orden": 3,
+  "texto": "D25.2",
+  "es_correcta": false
+ },
+ {
+  "id": 3540,
+  "pregunta_id": 925,
+  "orden": 4,
+  "texto": "D25.9",
+  "es_correcta": false
+ },
+ {
+  "id": 3541,
+  "pregunta_id": 926,
+  "orden": 1,
+  "texto": "D25.2",
+  "es_correcta": true
+ },
+ {
+  "id": 3542,
+  "pregunta_id": 926,
+  "orden": 2,
+  "texto": "D25.1",
+  "es_correcta": false
+ },
+ {
+  "id": 3543,
+  "pregunta_id": 926,
+  "orden": 3,
+  "texto": "D25.0",
+  "es_correcta": false
+ },
+ {
+  "id": 3544,
+  "pregunta_id": 926,
+  "orden": 4,
+  "texto": "D25.9",
+  "es_correcta": false
+ },
+ {
+  "id": 3545,
+  "pregunta_id": 927,
+  "orden": 1,
+  "texto": "Z08 + Z85.118 + Z87.891",
+  "es_correcta": true
+ },
+ {
+  "id": 3546,
+  "pregunta_id": 927,
+  "orden": 2,
+  "texto": "Z85.118 + Z08 + Z87.891",
+  "es_correcta": false
+ },
+ {
+  "id": 3547,
+  "pregunta_id": 927,
+  "orden": 3,
+  "texto": "Z08 + C34.90",
+  "es_correcta": false
+ },
+ {
+  "id": 3548,
+  "pregunta_id": 927,
+  "orden": 4,
+  "texto": "Z08 + Z85.118",
+  "es_correcta": false
+ },
+ {
+  "id": 3549,
+  "pregunta_id": 928,
+  "orden": 1,
+  "texto": "Z08 + Z85.46",
+  "es_correcta": true
+ },
+ {
+  "id": 3550,
+  "pregunta_id": 928,
+  "orden": 2,
+  "texto": "Z85.46 + Z08",
+  "es_correcta": false
+ },
+ {
+  "id": 3551,
+  "pregunta_id": 928,
+  "orden": 3,
+  "texto": "C61 + Z08",
+  "es_correcta": false
+ },
+ {
+  "id": 3552,
+  "pregunta_id": 928,
+  "orden": 4,
+  "texto": "Z08 + C61",
+  "es_correcta": false
+ },
+ {
+  "id": 3553,
+  "pregunta_id": 929,
+  "orden": 1,
+  "texto": "Z85.51",
+  "es_correcta": true
+ },
+ {
+  "id": 3554,
+  "pregunta_id": 929,
+  "orden": 2,
+  "texto": "C67.9",
+  "es_correcta": false
+ },
+ {
+  "id": 3555,
+  "pregunta_id": 929,
+  "orden": 3,
+  "texto": "Z86.008",
+  "es_correcta": false
+ },
+ {
+  "id": 3556,
+  "pregunta_id": 929,
+  "orden": 4,
+  "texto": "Z85.528",
+  "es_correcta": false
+ },
+ {
+  "id": 3557,
+  "pregunta_id": 930,
+  "orden": 1,
+  "texto": "Z86.001",
+  "es_correcta": true
+ },
+ {
+  "id": 3558,
+  "pregunta_id": 930,
+  "orden": 2,
+  "texto": "Z85.41",
+  "es_correcta": false
+ },
+ {
+  "id": 3559,
+  "pregunta_id": 930,
+  "orden": 3,
+  "texto": "D06.9",
+  "es_correcta": false
+ },
+ {
+  "id": 3560,
+  "pregunta_id": 930,
+  "orden": 4,
+  "texto": "Z86.008",
+  "es_correcta": false
+ },
+ {
+  "id": 3561,
+  "pregunta_id": 931,
+  "orden": 1,
+  "texto": "Z93.3",
+  "es_correcta": true
+ },
+ {
+  "id": 3562,
+  "pregunta_id": 931,
+  "orden": 2,
+  "texto": "Z43.3",
+  "es_correcta": false
+ },
+ {
+  "id": 3563,
+  "pregunta_id": 931,
+  "orden": 3,
+  "texto": "K94.09",
+  "es_correcta": false
+ },
+ {
+  "id": 3564,
+  "pregunta_id": 931,
+  "orden": 4,
+  "texto": "Z98.890",
+  "es_correcta": false
+ },
+ {
+  "id": 3565,
+  "pregunta_id": 932,
+  "orden": 1,
+  "texto": "K94.01",
+  "es_correcta": true
+ },
+ {
+  "id": 3566,
+  "pregunta_id": 932,
+  "orden": 2,
+  "texto": "Z93.3",
+  "es_correcta": false
+ },
+ {
+  "id": 3567,
+  "pregunta_id": 932,
+  "orden": 3,
+  "texto": "Z43.3",
+  "es_correcta": false
+ },
+ {
+  "id": 3568,
+  "pregunta_id": 932,
+  "orden": 4,
+  "texto": "K94.09",
+  "es_correcta": false
+ },
+ {
+  "id": 3569,
+  "pregunta_id": 933,
+  "orden": 1,
+  "texto": "Z94.0",
+  "es_correcta": true
+ },
+ {
+  "id": 3570,
+  "pregunta_id": 933,
+  "orden": 2,
+  "texto": "T86.10",
+  "es_correcta": false
+ },
+ {
+  "id": 3571,
+  "pregunta_id": 933,
+  "orden": 3,
+  "texto": "Z99.2",
+  "es_correcta": false
+ },
+ {
+  "id": 3572,
+  "pregunta_id": 933,
+  "orden": 4,
+  "texto": "Z48.22",
+  "es_correcta": false
+ },
+ {
+  "id": 3573,
+  "pregunta_id": 934,
+  "orden": 1,
+  "texto": "Z95.0",
+  "es_correcta": true
+ },
+ {
+  "id": 3574,
+  "pregunta_id": 934,
+  "orden": 2,
+  "texto": "Z95.810",
+  "es_correcta": false
+ },
+ {
+  "id": 3575,
+  "pregunta_id": 934,
+  "orden": 3,
+  "texto": "Z95.2",
+  "es_correcta": false
+ },
+ {
+  "id": 3576,
+  "pregunta_id": 934,
+  "orden": 4,
+  "texto": "Z95.5",
+  "es_correcta": false
+ },
+ {
+  "id": 3577,
+  "pregunta_id": 935,
+  "orden": 1,
+  "texto": "Z99.81",
+  "es_correcta": true
+ },
+ {
+  "id": 3578,
+  "pregunta_id": 935,
+  "orden": 2,
+  "texto": "Z99.11",
+  "es_correcta": false
+ },
+ {
+  "id": 3579,
+  "pregunta_id": 935,
+  "orden": 3,
+  "texto": "Z99.89",
+  "es_correcta": false
+ },
+ {
+  "id": 3580,
+  "pregunta_id": 935,
+  "orden": 4,
+  "texto": "Z99.3",
+  "es_correcta": false
+ },
+ {
+  "id": 3581,
+  "pregunta_id": 936,
+  "orden": 1,
+  "texto": "E11.22 + N18.32 + Z79.4",
+  "es_correcta": true
+ },
+ {
+  "id": 3582,
+  "pregunta_id": 936,
+  "orden": 2,
+  "texto": "N18.32 + E11.22 + Z79.4",
+  "es_correcta": false
+ },
+ {
+  "id": 3583,
+  "pregunta_id": 936,
+  "orden": 3,
+  "texto": "E11.21 + N18.32 + Z79.4",
+  "es_correcta": false
+ },
+ {
+  "id": 3584,
+  "pregunta_id": 936,
+  "orden": 4,
+  "texto": "E11.22 + Z79.4",
+  "es_correcta": false
+ },
+ {
+  "id": 3585,
+  "pregunta_id": 937,
+  "orden": 1,
+  "texto": "E11.21",
+  "es_correcta": true
+ },
+ {
+  "id": 3586,
+  "pregunta_id": 937,
+  "orden": 2,
+  "texto": "E11.22",
+  "es_correcta": false
+ },
+ {
+  "id": 3587,
+  "pregunta_id": 937,
+  "orden": 3,
+  "texto": "E11.29",
+  "es_correcta": false
+ },
+ {
+  "id": 3588,
+  "pregunta_id": 937,
+  "orden": 4,
+  "texto": "E11.65",
+  "es_correcta": false
+ },
+ {
+  "id": 3589,
+  "pregunta_id": 938,
+  "orden": 1,
+  "texto": "E11.29",
+  "es_correcta": true
+ },
+ {
+  "id": 3590,
+  "pregunta_id": 938,
+  "orden": 2,
+  "texto": "E11.21",
+  "es_correcta": false
+ },
+ {
+  "id": 3591,
+  "pregunta_id": 938,
+  "orden": 3,
+  "texto": "E11.22",
+  "es_correcta": false
+ },
+ {
+  "id": 3592,
+  "pregunta_id": 938,
+  "orden": 4,
+  "texto": "E11.69",
+  "es_correcta": false
+ },
+ {
+  "id": 3593,
+  "pregunta_id": 939,
+  "orden": 1,
+  "texto": "E11.3211",
+  "es_correcta": true
+ },
+ {
+  "id": 3594,
+  "pregunta_id": 939,
+  "orden": 2,
+  "texto": "E11.3212",
+  "es_correcta": false
+ },
+ {
+  "id": 3595,
+  "pregunta_id": 939,
+  "orden": 3,
+  "texto": "E11.3291",
+  "es_correcta": false
+ },
+ {
+  "id": 3596,
+  "pregunta_id": 939,
+  "orden": 4,
+  "texto": "E11.3311",
+  "es_correcta": false
+ },
+ {
+  "id": 3597,
+  "pregunta_id": 940,
+  "orden": 1,
+  "texto": "E11.3593",
+  "es_correcta": true
+ },
+ {
+  "id": 3598,
+  "pregunta_id": 940,
+  "orden": 2,
+  "texto": "E11.3592",
+  "es_correcta": false
+ },
+ {
+  "id": 3599,
+  "pregunta_id": 940,
+  "orden": 3,
+  "texto": "E11.3513",
+  "es_correcta": false
+ },
+ {
+  "id": 3600,
+  "pregunta_id": 940,
+  "orden": 4,
+  "texto": "E11.3599",
+  "es_correcta": false
+ },
+ {
+  "id": 3601,
+  "pregunta_id": 941,
+  "orden": 1,
+  "texto": "E11.3522",
+  "es_correcta": true
+ },
+ {
+  "id": 3602,
+  "pregunta_id": 941,
+  "orden": 2,
+  "texto": "E11.3521",
+  "es_correcta": false
+ },
+ {
+  "id": 3603,
+  "pregunta_id": 941,
+  "orden": 3,
+  "texto": "E11.3532",
+  "es_correcta": false
+ },
+ {
+  "id": 3604,
+  "pregunta_id": 941,
+  "orden": 4,
+  "texto": "E11.3542",
+  "es_correcta": false
+ },
+ {
+  "id": 3605,
+  "pregunta_id": 942,
+  "orden": 1,
+  "texto": "E11.3399",
+  "es_correcta": true
+ },
+ {
+  "id": 3606,
+  "pregunta_id": 942,
+  "orden": 2,
+  "texto": "E11.3391",
+  "es_correcta": false
+ },
+ {
+  "id": 3607,
+  "pregunta_id": 942,
+  "orden": 3,
+  "texto": "E11.3299",
+  "es_correcta": false
+ },
+ {
+  "id": 3608,
+  "pregunta_id": 942,
+  "orden": 4,
+  "texto": "E11.3499",
+  "es_correcta": false
+ },
+ {
+  "id": 3609,
+  "pregunta_id": 943,
+  "orden": 1,
+  "texto": "E11.3413",
+  "es_correcta": true
+ },
+ {
+  "id": 3610,
+  "pregunta_id": 943,
+  "orden": 2,
+  "texto": "E11.3411",
+  "es_correcta": false
+ },
+ {
+  "id": 3611,
+  "pregunta_id": 943,
+  "orden": 3,
+  "texto": "E11.3419",
+  "es_correcta": false
+ },
+ {
+  "id": 3612,
+  "pregunta_id": 943,
+  "orden": 4,
+  "texto": "E11.3313",
+  "es_correcta": false
+ },
+ {
+  "id": 3613,
+  "pregunta_id": 944,
+  "orden": 1,
+  "texto": "E11.37X2",
+  "es_correcta": true
+ },
+ {
+  "id": 3614,
+  "pregunta_id": 944,
+  "orden": 2,
+  "texto": "E11.37X1",
+  "es_correcta": false
+ },
+ {
+  "id": 3615,
+  "pregunta_id": 944,
+  "orden": 3,
+  "texto": "E11.37X3",
+  "es_correcta": false
+ },
+ {
+  "id": 3616,
+  "pregunta_id": 944,
+  "orden": 4,
+  "texto": "E11.311",
+  "es_correcta": false
+ },
+ {
+  "id": 3617,
+  "pregunta_id": 945,
+  "orden": 1,
+  "texto": "E11.311",
+  "es_correcta": true
+ },
+ {
+  "id": 3618,
+  "pregunta_id": 945,
+  "orden": 2,
+  "texto": "E11.319",
+  "es_correcta": false
+ },
+ {
+  "id": 3619,
+  "pregunta_id": 945,
+  "orden": 3,
+  "texto": "E11.3211",
+  "es_correcta": false
+ },
+ {
+  "id": 3620,
+  "pregunta_id": 945,
+  "orden": 4,
+  "texto": "E11.39",
+  "es_correcta": false
+ },
+ {
+  "id": 3621,
+  "pregunta_id": 946,
+  "orden": 1,
+  "texto": "E11.40",
+  "es_correcta": true
+ },
+ {
+  "id": 3622,
+  "pregunta_id": 946,
+  "orden": 2,
+  "texto": "E11.42",
+  "es_correcta": false
+ },
+ {
+  "id": 3623,
+  "pregunta_id": 946,
+  "orden": 3,
+  "texto": "E11.49",
+  "es_correcta": false
+ },
+ {
+  "id": 3624,
+  "pregunta_id": 946,
+  "orden": 4,
+  "texto": "E11.9",
+  "es_correcta": false
+ },
+ {
+  "id": 3625,
+  "pregunta_id": 947,
+  "orden": 1,
+  "texto": "E11.43",
+  "es_correcta": true
+ },
+ {
+  "id": 3626,
+  "pregunta_id": 947,
+  "orden": 2,
+  "texto": "E11.40",
+  "es_correcta": false
+ },
+ {
+  "id": 3627,
+  "pregunta_id": 947,
+  "orden": 3,
+  "texto": "E11.42",
+  "es_correcta": false
+ },
+ {
+  "id": 3628,
+  "pregunta_id": 947,
+  "orden": 4,
+  "texto": "E11.49",
+  "es_correcta": false
+ },
+ {
+  "id": 3629,
+  "pregunta_id": 948,
+  "orden": 1,
+  "texto": "E11.44",
+  "es_correcta": true
+ },
+ {
+  "id": 3630,
+  "pregunta_id": 948,
+  "orden": 2,
+  "texto": "E11.42",
+  "es_correcta": false
+ },
+ {
+  "id": 3631,
+  "pregunta_id": 948,
+  "orden": 3,
+  "texto": "E11.49",
+  "es_correcta": false
+ },
+ {
+  "id": 3632,
+  "pregunta_id": 948,
+  "orden": 4,
+  "texto": "E11.41",
+  "es_correcta": false
+ },
+ {
+  "id": 3633,
+  "pregunta_id": 949,
+  "orden": 1,
+  "texto": "E11.52",
+  "es_correcta": true
+ },
+ {
+  "id": 3634,
+  "pregunta_id": 949,
+  "orden": 2,
+  "texto": "E11.51",
+  "es_correcta": false
+ },
+ {
+  "id": 3635,
+  "pregunta_id": 949,
+  "orden": 3,
+  "texto": "E11.59",
+  "es_correcta": false
+ },
+ {
+  "id": 3636,
+  "pregunta_id": 949,
+  "orden": 4,
+  "texto": "E11.69",
+  "es_correcta": false
+ },
+ {
+  "id": 3637,
+  "pregunta_id": 950,
+  "orden": 1,
+  "texto": "E11.610",
+  "es_correcta": true
+ },
+ {
+  "id": 3638,
+  "pregunta_id": 950,
+  "orden": 2,
+  "texto": "E11.618",
+  "es_correcta": false
+ },
+ {
+  "id": 3639,
+  "pregunta_id": 950,
+  "orden": 3,
+  "texto": "E11.69",
+  "es_correcta": false
+ },
+ {
+  "id": 3640,
+  "pregunta_id": 950,
+  "orden": 4,
+  "texto": "E11.49",
+  "es_correcta": false
+ },
+ {
+  "id": 3641,
+  "pregunta_id": 951,
+  "orden": 1,
+  "texto": "E11.620",
+  "es_correcta": true
+ },
+ {
+  "id": 3642,
+  "pregunta_id": 951,
+  "orden": 2,
+  "texto": "E11.621",
+  "es_correcta": false
+ },
+ {
+  "id": 3643,
+  "pregunta_id": 951,
+  "orden": 3,
+  "texto": "E11.622",
+  "es_correcta": false
+ },
+ {
+  "id": 3644,
+  "pregunta_id": 951,
+  "orden": 4,
+  "texto": "E11.628",
+  "es_correcta": false
+ },
+ {
+  "id": 3645,
+  "pregunta_id": 952,
+  "orden": 1,
+  "texto": "E11.621 + L97.411",
+  "es_correcta": true
+ },
+ {
+  "id": 3646,
+  "pregunta_id": 952,
+  "orden": 2,
+  "texto": "L97.411 + E11.621",
+  "es_correcta": false
+ },
+ {
+  "id": 3647,
+  "pregunta_id": 952,
+  "orden": 3,
+  "texto": "E11.622 + L97.411",
+  "es_correcta": false
+ },
+ {
+  "id": 3648,
+  "pregunta_id": 952,
+  "orden": 4,
+  "texto": "E11.621 + L97.511",
+  "es_correcta": false
+ },
+ {
+  "id": 3649,
+  "pregunta_id": 953,
+  "orden": 1,
+  "texto": "E11.630",
+  "es_correcta": true
+ },
+ {
+  "id": 3650,
+  "pregunta_id": 953,
+  "orden": 2,
+  "texto": "E11.638",
+  "es_correcta": false
+ },
+ {
+  "id": 3651,
+  "pregunta_id": 953,
+  "orden": 3,
+  "texto": "E11.69",
+  "es_correcta": false
+ },
+ {
+  "id": 3652,
+  "pregunta_id": 953,
+  "orden": 4,
+  "texto": "K05.30",
+  "es_correcta": false
+ },
+ {
+  "id": 3653,
+  "pregunta_id": 954,
+  "orden": 1,
+  "texto": "E11.649 + E16.A2",
+  "es_correcta": true
+ },
+ {
+  "id": 3654,
+  "pregunta_id": 954,
+  "orden": 2,
+  "texto": "E11.649 + E16.A1",
+  "es_correcta": false
+ },
+ {
+  "id": 3655,
+  "pregunta_id": 954,
+  "orden": 3,
+  "texto": "E11.641 + E16.A2",
+  "es_correcta": false
+ },
+ {
+  "id": 3656,
+  "pregunta_id": 954,
+  "orden": 4,
+  "texto": "E16.A2 + E11.649",
+  "es_correcta": false
+ },
+ {
+  "id": 3657,
+  "pregunta_id": 955,
+  "orden": 1,
+  "texto": "E11.01",
+  "es_correcta": true
+ },
+ {
+  "id": 3658,
+  "pregunta_id": 955,
+  "orden": 2,
+  "texto": "E11.00",
+  "es_correcta": false
+ },
+ {
+  "id": 3659,
+  "pregunta_id": 955,
+  "orden": 3,
+  "texto": "E11.11",
+  "es_correcta": false
+ },
+ {
+  "id": 3660,
+  "pregunta_id": 955,
+  "orden": 4,
+  "texto": "E11.65",
+  "es_correcta": false
+ },
+ {
+  "id": 3661,
+  "pregunta_id": 956,
+  "orden": 1,
+  "texto": "E11.10",
+  "es_correcta": true
+ },
+ {
+  "id": 3662,
+  "pregunta_id": 956,
+  "orden": 2,
+  "texto": "E11.11",
+  "es_correcta": false
+ },
+ {
+  "id": 3663,
+  "pregunta_id": 956,
+  "orden": 3,
+  "texto": "E10.10",
+  "es_correcta": false
+ },
+ {
+  "id": 3664,
+  "pregunta_id": 956,
+  "orden": 4,
+  "texto": "E11.65",
+  "es_correcta": false
+ },
+ {
+  "id": 3665,
+  "pregunta_id": 957,
+  "orden": 1,
+  "texto": "E11.8",
+  "es_correcta": true
+ },
+ {
+  "id": 3666,
+  "pregunta_id": 957,
+  "orden": 2,
+  "texto": "E11.9",
+  "es_correcta": false
+ },
+ {
+  "id": 3667,
+  "pregunta_id": 957,
+  "orden": 3,
+  "texto": "E11.69",
+  "es_correcta": false
+ },
+ {
+  "id": 3668,
+  "pregunta_id": 957,
+  "orden": 4,
+  "texto": "E11.59",
+  "es_correcta": false
+ },
+ {
+  "id": 3669,
+  "pregunta_id": 958,
+  "orden": 1,
+  "texto": "E11.69 + N52.1",
+  "es_correcta": true
+ },
+ {
+  "id": 3670,
+  "pregunta_id": 958,
+  "orden": 2,
+  "texto": "N52.1 + E11.69",
+  "es_correcta": false
+ },
+ {
+  "id": 3671,
+  "pregunta_id": 958,
+  "orden": 3,
+  "texto": "E11.9 + N52.1",
+  "es_correcta": false
+ },
+ {
+  "id": 3672,
+  "pregunta_id": 958,
+  "orden": 4,
+  "texto": "E11.65 + N52.1",
+  "es_correcta": false
+ },
+ {
+  "id": 3673,
+  "pregunta_id": 959,
+  "orden": 1,
+  "texto": "E11.9 + Z79.84",
+  "es_correcta": true
+ },
+ {
+  "id": 3674,
+  "pregunta_id": 959,
+  "orden": 2,
+  "texto": "E11.9 + Z79.4",
+  "es_correcta": false
+ },
+ {
+  "id": 3675,
+  "pregunta_id": 959,
+  "orden": 3,
+  "texto": "Z79.84 + E11.9",
+  "es_correcta": false
+ },
+ {
+  "id": 3676,
+  "pregunta_id": 959,
+  "orden": 4,
+  "texto": "E10.9 + Z79.84",
+  "es_correcta": false
+ },
+ {
+  "id": 3677,
+  "pregunta_id": 960,
+  "orden": 1,
+  "texto": "E11.9 + Z79.85",
+  "es_correcta": true
+ },
+ {
+  "id": 3678,
+  "pregunta_id": 960,
+  "orden": 2,
+  "texto": "E11.9 + Z79.4",
+  "es_correcta": false
+ },
+ {
+  "id": 3679,
+  "pregunta_id": 960,
+  "orden": 3,
+  "texto": "E11.9 + Z79.84",
+  "es_correcta": false
+ },
+ {
+  "id": 3680,
+  "pregunta_id": 960,
+  "orden": 4,
+  "texto": "E11.9",
+  "es_correcta": false
+ },
+ {
+  "id": 3681,
+  "pregunta_id": 961,
+  "orden": 1,
+  "texto": "E11.9 + Z79.4 + Z79.84",
+  "es_correcta": true
+ },
+ {
+  "id": 3682,
+  "pregunta_id": 961,
+  "orden": 2,
+  "texto": "E11.9 + Z79.4",
+  "es_correcta": false
+ },
+ {
+  "id": 3683,
+  "pregunta_id": 961,
+  "orden": 3,
+  "texto": "E11.9 + Z79.84",
+  "es_correcta": false
+ },
+ {
+  "id": 3684,
+  "pregunta_id": 961,
+  "orden": 4,
+  "texto": "E11.9 + Z79.85",
+  "es_correcta": false
+ },
+ {
+  "id": 3685,
+  "pregunta_id": 962,
+  "orden": 1,
+  "texto": "O24.410",
+  "es_correcta": true
+ },
+ {
+  "id": 3686,
+  "pregunta_id": 962,
+  "orden": 2,
+  "texto": "E11.9",
+  "es_correcta": false
+ },
+ {
+  "id": 3687,
+  "pregunta_id": 962,
+  "orden": 3,
+  "texto": "E13.9",
+  "es_correcta": false
+ },
+ {
+  "id": 3688,
+  "pregunta_id": 962,
+  "orden": 4,
+  "texto": "O24.419",
+  "es_correcta": false
+ },
+ {
+  "id": 3689,
+  "pregunta_id": 963,
+  "orden": 1,
+  "texto": "P70.2",
+  "es_correcta": true
+ },
+ {
+  "id": 3690,
+  "pregunta_id": 963,
+  "orden": 2,
+  "texto": "E10.9",
+  "es_correcta": false
+ },
+ {
+  "id": 3691,
+  "pregunta_id": 963,
+  "orden": 3,
+  "texto": "E13.9",
+  "es_correcta": false
+ },
+ {
+  "id": 3692,
+  "pregunta_id": 963,
+  "orden": 4,
+  "texto": "E11.9",
+  "es_correcta": false
+ },
+ {
+  "id": 3693,
+  "pregunta_id": 964,
+  "orden": 1,
+  "texto": "E09.65 + T38.0X5A",
+  "es_correcta": true
+ },
+ {
+  "id": 3694,
+  "pregunta_id": 964,
+  "orden": 2,
+  "texto": "T38.0X5A + E09.65",
+  "es_correcta": false
+ },
+ {
+  "id": 3695,
+  "pregunta_id": 964,
+  "orden": 3,
+  "texto": "E11.65 + T38.0X5A",
+  "es_correcta": false
+ },
+ {
+  "id": 3696,
+  "pregunta_id": 964,
+  "orden": 4,
+  "texto": "E09.65",
+  "es_correcta": false
+ },
+ {
+  "id": 3697,
+  "pregunta_id": 965,
+  "orden": 1,
+  "texto": "E13.9 + Z79.4",
+  "es_correcta": true
+ },
+ {
+  "id": 3698,
+  "pregunta_id": 965,
+  "orden": 2,
+  "texto": "E11.9 + Z79.4",
+  "es_correcta": false
+ },
+ {
+  "id": 3699,
+  "pregunta_id": 965,
+  "orden": 3,
+  "texto": "E10.9 + Z79.4",
+  "es_correcta": false
+ },
+ {
+  "id": 3700,
+  "pregunta_id": 965,
+  "orden": 4,
+  "texto": "E13.9",
+  "es_correcta": false
+ },
+ {
+  "id": 3701,
+  "pregunta_id": 966,
+  "orden": 1,
+  "texto": "E84.9 + E08.9",
+  "es_correcta": true
+ },
+ {
+  "id": 3702,
+  "pregunta_id": 966,
+  "orden": 2,
+  "texto": "E08.9 + E84.9",
+  "es_correcta": false
+ },
+ {
+  "id": 3703,
+  "pregunta_id": 966,
+  "orden": 3,
+  "texto": "E84.9 + E13.9",
+  "es_correcta": false
+ },
+ {
+  "id": 3704,
+  "pregunta_id": 966,
+  "orden": 4,
+  "texto": "E84.9 + E11.9",
+  "es_correcta": false
+ },
+ {
+  "id": 3705,
+  "pregunta_id": 967,
+  "orden": 1,
+  "texto": "E24.9 + E08.9",
+  "es_correcta": true
+ },
+ {
+  "id": 3706,
+  "pregunta_id": 967,
+  "orden": 2,
+  "texto": "E08.9 + E24.9",
+  "es_correcta": false
+ },
+ {
+  "id": 3707,
+  "pregunta_id": 967,
+  "orden": 3,
+  "texto": "E24.9 + E11.9",
+  "es_correcta": false
+ },
+ {
+  "id": 3708,
+  "pregunta_id": 967,
+  "orden": 4,
+  "texto": "E24.9 + E13.9",
+  "es_correcta": false
+ },
+ {
+  "id": 3709,
+  "pregunta_id": 968,
+  "orden": 1,
+  "texto": "Z79.01",
+  "es_correcta": true
+ },
+ {
+  "id": 3710,
+  "pregunta_id": 968,
+  "orden": 2,
+  "texto": "Z79.02",
+  "es_correcta": false
+ },
+ {
+  "id": 3711,
+  "pregunta_id": 968,
+  "orden": 3,
+  "texto": "Z79.82",
+  "es_correcta": false
+ },
+ {
+  "id": 3712,
+  "pregunta_id": 968,
+  "orden": 4,
+  "texto": "Z79.899",
+  "es_correcta": false
+ },
+ {
+  "id": 3713,
+  "pregunta_id": 969,
+  "orden": 1,
+  "texto": "Z79.82",
+  "es_correcta": true
+ },
+ {
+  "id": 3714,
+  "pregunta_id": 969,
+  "orden": 2,
+  "texto": "Z79.01",
+  "es_correcta": false
+ },
+ {
+  "id": 3715,
+  "pregunta_id": 969,
+  "orden": 3,
+  "texto": "Z79.02",
+  "es_correcta": false
+ },
+ {
+  "id": 3716,
+  "pregunta_id": 969,
+  "orden": 4,
+  "texto": "Z79.899",
+  "es_correcta": false
+ },
+ {
+  "id": 3717,
+  "pregunta_id": 970,
+  "orden": 1,
+  "texto": "Z79.52",
+  "es_correcta": true
+ },
+ {
+  "id": 3718,
+  "pregunta_id": 970,
+  "orden": 2,
+  "texto": "Z79.51",
+  "es_correcta": false
+ },
+ {
+  "id": 3719,
+  "pregunta_id": 970,
+  "orden": 3,
+  "texto": "Z79.899",
+  "es_correcta": false
+ },
+ {
+  "id": 3720,
+  "pregunta_id": 970,
+  "orden": 4,
+  "texto": "T38.0X5A",
+  "es_correcta": false
+ },
+ {
+  "id": 3721,
+  "pregunta_id": 971,
+  "orden": 1,
+  "texto": "Z80.3",
+  "es_correcta": true
+ },
+ {
+  "id": 3722,
+  "pregunta_id": 971,
+  "orden": 2,
+  "texto": "Z85.3",
+  "es_correcta": false
+ },
+ {
+  "id": 3723,
+  "pregunta_id": 971,
+  "orden": 3,
+  "texto": "Z80.8",
+  "es_correcta": false
+ },
+ {
+  "id": 3724,
+  "pregunta_id": 971,
+  "orden": 4,
+  "texto": "Z80.9",
+  "es_correcta": false
+ },
+ {
+  "id": 3725,
+  "pregunta_id": 972,
+  "orden": 1,
+  "texto": "Z80.0",
+  "es_correcta": true
+ },
+ {
+  "id": 3726,
+  "pregunta_id": 972,
+  "orden": 2,
+  "texto": "Z85.038",
+  "es_correcta": false
+ },
+ {
+  "id": 3727,
+  "pregunta_id": 972,
+  "orden": 3,
+  "texto": "Z80.8",
+  "es_correcta": false
+ },
+ {
+  "id": 3728,
+  "pregunta_id": 972,
+  "orden": 4,
+  "texto": "Z80.9",
+  "es_correcta": false
+ },
+ {
+  "id": 3729,
+  "pregunta_id": 973,
+  "orden": 1,
+  "texto": "Z83.3",
+  "es_correcta": true
+ },
+ {
+  "id": 3730,
+  "pregunta_id": 973,
+  "orden": 2,
+  "texto": "Z83.49",
+  "es_correcta": false
+ },
+ {
+  "id": 3731,
+  "pregunta_id": 973,
+  "orden": 3,
+  "texto": "Z82.49",
+  "es_correcta": false
+ },
+ {
+  "id": 3732,
+  "pregunta_id": 973,
+  "orden": 4,
+  "texto": "E11.9",
+  "es_correcta": false
+ },
+ {
+  "id": 3733,
+  "pregunta_id": 974,
+  "orden": 1,
+  "texto": "Z82.49",
+  "es_correcta": true
+ },
+ {
+  "id": 3734,
+  "pregunta_id": 974,
+  "orden": 2,
+  "texto": "Z82.3",
+  "es_correcta": false
+ },
+ {
+  "id": 3735,
+  "pregunta_id": 974,
+  "orden": 3,
+  "texto": "Z86.79",
+  "es_correcta": false
+ },
+ {
+  "id": 3736,
+  "pregunta_id": 974,
+  "orden": 4,
+  "texto": "Z80.9",
+  "es_correcta": false
+ },
+ {
+  "id": 3737,
+  "pregunta_id": 975,
+  "orden": 1,
+  "texto": "Z88.0",
+  "es_correcta": true
+ },
+ {
+  "id": 3738,
+  "pregunta_id": 975,
+  "orden": 2,
+  "texto": "Z88.1",
+  "es_correcta": false
+ },
+ {
+  "id": 3739,
+  "pregunta_id": 975,
+  "orden": 3,
+  "texto": "Z88.2",
+  "es_correcta": false
+ },
+ {
+  "id": 3740,
+  "pregunta_id": 975,
+  "orden": 4,
+  "texto": "T36.0X5A",
+  "es_correcta": false
+ },
+ {
+  "id": 3741,
+  "pregunta_id": 976,
+  "orden": 1,
+  "texto": "Z89.611",
+  "es_correcta": true
+ },
+ {
+  "id": 3742,
+  "pregunta_id": 976,
+  "orden": 2,
+  "texto": "Z89.511",
+  "es_correcta": false
+ },
+ {
+  "id": 3743,
+  "pregunta_id": 976,
+  "orden": 3,
+  "texto": "Z89.612",
+  "es_correcta": false
+ },
+ {
+  "id": 3744,
+  "pregunta_id": 976,
+  "orden": 4,
+  "texto": "Z89.619",
+  "es_correcta": false
+ },
+ {
+  "id": 3745,
+  "pregunta_id": 977,
+  "orden": 1,
+  "texto": "Z90.81",
+  "es_correcta": true
+ },
+ {
+  "id": 3746,
+  "pregunta_id": 977,
+  "orden": 2,
+  "texto": "Z90.89",
+  "es_correcta": false
+ },
+ {
+  "id": 3747,
+  "pregunta_id": 977,
+  "orden": 3,
+  "texto": "Z87.440",
+  "es_correcta": false
+ },
+ {
+  "id": 3748,
+  "pregunta_id": 977,
+  "orden": 4,
+  "texto": "Z90.79",
+  "es_correcta": false
+ },
+ {
+  "id": 3749,
+  "pregunta_id": 978,
+  "orden": 1,
+  "texto": "Z90.11",
+  "es_correcta": true
+ },
+ {
+  "id": 3750,
+  "pregunta_id": 978,
+  "orden": 2,
+  "texto": "Z90.12",
+  "es_correcta": false
+ },
+ {
+  "id": 3751,
+  "pregunta_id": 978,
+  "orden": 3,
+  "texto": "Z90.10",
+  "es_correcta": false
+ },
+ {
+  "id": 3752,
+  "pregunta_id": 978,
+  "orden": 4,
+  "texto": "Z85.3",
+  "es_correcta": false
+ },
+ {
+  "id": 3753,
+  "pregunta_id": 979,
+  "orden": 1,
+  "texto": "Z90.710",
+  "es_correcta": true
+ },
+ {
+  "id": 3754,
+  "pregunta_id": 979,
+  "orden": 2,
+  "texto": "Z90.711",
+  "es_correcta": false
+ },
+ {
+  "id": 3755,
+  "pregunta_id": 979,
+  "orden": 3,
+  "texto": "Z90.79",
+  "es_correcta": false
+ },
+ {
+  "id": 3756,
+  "pregunta_id": 979,
+  "orden": 4,
+  "texto": "Z78.9",
+  "es_correcta": false
+ },
+ {
+  "id": 3757,
+  "pregunta_id": 980,
+  "orden": 1,
+  "texto": "Z78.0",
+  "es_correcta": true
+ },
+ {
+  "id": 3758,
+  "pregunta_id": 980,
+  "orden": 2,
+  "texto": "N95.1",
+  "es_correcta": false
+ },
+ {
+  "id": 3759,
+  "pregunta_id": 980,
+  "orden": 3,
+  "texto": "Z78.9",
+  "es_correcta": false
+ },
+ {
+  "id": 3760,
+  "pregunta_id": 980,
+  "orden": 4,
+  "texto": "Z90.710",
+  "es_correcta": false
+ },
+ {
+  "id": 3761,
+  "pregunta_id": 981,
+  "orden": 1,
+  "texto": "Z09 + Z87.440",
+  "es_correcta": true
+ },
+ {
+  "id": 3762,
+  "pregunta_id": 981,
+  "orden": 2,
+  "texto": "Z87.440 + Z09",
+  "es_correcta": false
+ },
+ {
+  "id": 3763,
+  "pregunta_id": 981,
+  "orden": 3,
+  "texto": "N39.0 + Z09",
+  "es_correcta": false
+ },
+ {
+  "id": 3764,
+  "pregunta_id": 981,
+  "orden": 4,
+  "texto": "Z09 + N39.0",
+  "es_correcta": false
+ },
+ {
+  "id": 3765,
+  "pregunta_id": 982,
+  "orden": 1,
+  "texto": "Z86.711",
+  "es_correcta": true
+ },
+ {
+  "id": 3766,
+  "pregunta_id": 982,
+  "orden": 2,
+  "texto": "I26.99",
+  "es_correcta": false
+ },
+ {
+  "id": 3767,
+  "pregunta_id": 982,
+  "orden": 3,
+  "texto": "Z86.718",
+  "es_correcta": false
+ },
+ {
+  "id": 3768,
+  "pregunta_id": 982,
+  "orden": 4,
+  "texto": "Z86.79",
+  "es_correcta": false
+ },
+ {
+  "id": 3769,
+  "pregunta_id": 983,
+  "orden": 1,
+  "texto": "Z92.21",
+  "es_correcta": true
+ },
+ {
+  "id": 3770,
+  "pregunta_id": 983,
+  "orden": 2,
+  "texto": "Z92.3",
+  "es_correcta": false
+ },
+ {
+  "id": 3771,
+  "pregunta_id": 983,
+  "orden": 3,
+  "texto": "Z51.11",
+  "es_correcta": false
+ },
+ {
+  "id": 3772,
+  "pregunta_id": 983,
+  "orden": 4,
+  "texto": "Z79.899",
   "es_correcta": false
  }
 ]

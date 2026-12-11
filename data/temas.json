@@ -373,5 +373,50 @@
   "id": 75,
   "fuente_id": "PX",
   "nombre": "Casos prácticos tipo examen · capturas eCIE-Maps"
+ },
+ {
+  "id": 76,
+  "fuente_id": "PX",
+  "nombre": "Casos clínicos · T2 · Infecciosas"
+ },
+ {
+  "id": 77,
+  "fuente_id": "PX",
+  "nombre": "Casos clínicos · T3 · Neoplasias"
+ },
+ {
+  "id": 78,
+  "fuente_id": "PX",
+  "nombre": "Casos clínicos · T4 · Enfermedades sistémicas y trastornos mentales"
+ },
+ {
+  "id": 79,
+  "fuente_id": "PX",
+  "nombre": "Casos clínicos · T5 · Aparato circulatorio"
+ },
+ {
+  "id": 80,
+  "fuente_id": "PX",
+  "nombre": "Casos clínicos · T6 · Aparato respiratorio"
+ },
+ {
+  "id": 81,
+  "fuente_id": "PX",
+  "nombre": "Casos clínicos · T7 · Aparato digestivo"
+ },
+ {
+  "id": 82,
+  "fuente_id": "PX",
+  "nombre": "Casos clínicos · capturas eCIE-Maps (J81, A02, A20-A28, B25-B49, B95-B97, J00-J06, K26-K31, N30-N39)"
+ },
+ {
+  "id": 83,
+  "fuente_id": "PX",
+  "nombre": "Casos clínicos · capturas eCIE-Maps (neoplasias C30-C96, D17, D25 y códigos Z85, Z93-Z99)"
+ },
+ {
+  "id": 84,
+  "fuente_id": "PX",
+  "nombre": "Casos clínicos · capturas eCIE-Maps (diabetes E08-E13 y códigos Z77-Z99)"
  }
 ]

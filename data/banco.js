@@ -456,6 +456,51 @@ window.BANCO={
       "id": 75,
       "fuente_id": "PX",
       "nombre": "Casos prácticos tipo examen · capturas eCIE-Maps"
+    },
+    {
+      "id": 76,
+      "fuente_id": "PX",
+      "nombre": "Casos clínicos · T2 · Infecciosas"
+    },
+    {
+      "id": 77,
+      "fuente_id": "PX",
+      "nombre": "Casos clínicos · T3 · Neoplasias"
+    },
+    {
+      "id": 78,
+      "fuente_id": "PX",
+      "nombre": "Casos clínicos · T4 · Enfermedades sistémicas y trastornos mentales"
+    },
+    {
+      "id": 79,
+      "fuente_id": "PX",
+      "nombre": "Casos clínicos · T5 · Aparato circulatorio"
+    },
+    {
+      "id": 80,
+      "fuente_id": "PX",
+      "nombre": "Casos clínicos · T6 · Aparato respiratorio"
+    },
+    {
+      "id": 81,
+      "fuente_id": "PX",
+      "nombre": "Casos clínicos · T7 · Aparato digestivo"
+    },
+    {
+      "id": 82,
+      "fuente_id": "PX",
+      "nombre": "Casos clínicos · capturas eCIE-Maps (J81, A02, A20-A28, B25-B49, B95-B97, J00-J06, K26-K31, N30-N39)"
+    },
+    {
+      "id": 83,
+      "fuente_id": "PX",
+      "nombre": "Casos clínicos · capturas eCIE-Maps (neoplasias C30-C96, D17, D25 y códigos Z85, Z93-Z99)"
+    },
+    {
+      "id": 84,
+      "fuente_id": "PX",
+      "nombre": "Casos clínicos · capturas eCIE-Maps (diabetes E08-E13 y códigos Z77-Z99)"
     }
   ],
   "preguntas": [
@@ -3531,7 +3576,7 @@ window.BANCO={
       "tipo": "code",
       "dificultad": 3,
       "enunciado": "Caso práctico 3: M. P., de 71 años, es diagnosticado de linfoma de células B pequeñas localizado en los ganglios linfáticos del cuello y la cabeza. Indica la localización (DP) y la morfología (DS; el sexto dígito de inmunofenotipo es opcional). (En modo test, marca la opción más correcta.)",
-      "explicacion": "El enunciado sitúa el linfoma en ganglios de cuello y cabeza → C83.01. Morfología M9670/3. Según el profesor, el sexto dígito de inmunofenotipo (/36 = células B) no es obligatorio aunque se diga que son células B (depende de la comunidad autónoma y los informes completos ya precisan el tipo celular); se acepta M9670/36 como válida.",
+      "explicacion": "El enunciado sitúa el linfoma en ganglios de cuello y cabeza → C83.01. Morfología M9670/3. Según el profesor, el sexto dígito de inmunofenotipo (/36 = células B) no es obligatorio aunque se diga que son células B (depende de la comunidad autónoma y los informes completos ya precisan el tipo celular); se acepta M9670/36 como válida. ▸ Nota de revisión: M9670/3 es el criterio de la CIE-O-3.1 (manual UF3, p. 37). En la CIE-O-3.2, vigente desde el 1-ene-2026, el 9670/3 se eliminó y pasó a 9823/3 (Ministerio de Sanidad, «Principales cambios de la CIE-O-3.2», pp. 5 y 10); la versión actualizada es la pregunta 788.",
       "referencia": "ejercios_unidad_3.docx · Caso práctico 3 · pág. 21 (solución pág. 37)",
       "pistas": [
         "La localización viene dada en el enunciado: ganglios del cuello y la cabeza.",
@@ -3599,7 +3644,7 @@ window.BANCO={
       "tipo": "mc",
       "dificultad": 3,
       "enunciado": "En la CIE-O-3, el código M9670/36 lleva un sexto dígito de inmunofenotipo. ¿Qué dígito corresponde a las células B?",
-      "explicacion": "En la CIE-O-3 el dígito de inmunofenotipo es 5 para células T, 6 para células B, 7 para células nulas y 8 para células NK. Por eso el linfoma de células B es M9670/36. Recuerda: añadir este sexto dígito es opcional (no obligatorio) según el profesor.",
+      "explicacion": "En la CIE-O-3 el dígito de inmunofenotipo es 5 para células T, 6 para células B, 7 para células nulas y 8 para células NK. Por eso el linfoma de células B es M9670/36. Recuerda: añadir este sexto dígito es opcional (no obligatorio) según el profesor. ▸ Nota de revisión: en la CIE-O-3.2 (vigente desde el 1-ene-2026) el código 9670 se eliminó y pasó a 9823/3; el equivalente con sexto dígito es M9823/36. El sexto dígito sigue siendo opcional según el profesor.",
       "referencia": "Unidad 3 · Ampliación basada en las pistas del cuestionario UF3",
       "pistas": [
         "Es el dígito que se añade tras el comportamiento (/3).",
@@ -3607,7 +3652,7 @@ window.BANCO={
         "Repasa «Solucionario casos prácticos» en el manual UF3 (pág. 37)."
       ],
       "media": [],
-      "version": 1,
+      "version": 2,
       "estado": "publicada"
     },
     {
@@ -3803,7 +3848,7 @@ window.BANCO={
       "tipo": "code",
       "dificultad": 3,
       "enunciado": "Ejercicio 2: paciente diagnosticado de linfoma linfocítico de células B pequeñas que presenta dolor cervical y cefalea. El enunciado no indica la localización de los ganglios afectados. Indica el linfoma (DP) y, en DS, su morfología y los dos síntomas. (En modo test, marca la opción más correcta.)",
-      "explicacion": "El dolor cervical y la cefalea no implican afectación ganglionar de cabeza, cara y cuello: la localización no se deduce de los síntomas ni se añade información que el enunciado no da. Sin localización → C83.00 (linfoma de células B pequeñas, sitio no especificado), no C83.01. Morfología M9670/3 (sexto dígito opcional). Síntomas: cefalea (R51.9) y dolor cervical (M54.2). Aclaración del profesor (25-oct-2026): en clase él concreta los enunciados; los de los PDF están menos especificados.",
+      "explicacion": "El dolor cervical y la cefalea no implican afectación ganglionar de cabeza, cara y cuello: la localización no se deduce de los síntomas ni se añade información que el enunciado no da. Sin localización → C83.00 (linfoma de células B pequeñas, sitio no especificado), no C83.01. Morfología M9670/3 (sexto dígito opcional). Síntomas: cefalea (R51.9) y dolor cervical (M54.2). Aclaración del profesor (25-oct-2026): en clase él concreta los enunciados; los de los PDF están menos especificados. ▸ Nota de revisión: M9670/3 es el criterio de la CIE-O-3.1 (manual UF3, p. 37). En la CIE-O-3.2, vigente desde el 1-ene-2026, el 9670/3 se eliminó y pasó a 9823/3 (Ministerio de Sanidad, «Principales cambios de la CIE-O-3.2», pp. 5 y 10); la versión actualizada es la pregunta 789.",
       "referencia": "SESION_3_formato_uniforme.docx · Ejercicio 2(inmunofenotipos) y(solución caso práctico 3)",
       "pistas": [
         "Distingue la localización de los síntomas de la localización anatómica del linfoma.",
@@ -7611,7 +7656,7 @@ window.BANCO={
       "tipo": "mc",
       "dificultad": 3,
       "enunciado": "Según el manual UF3, ¿qué código de morfología se asocia generalmente a la \"anemia refractaria\" (sin más especificaciones)?",
-      "explicacion": "El manual UF3 indica que la anemia refractaria SAI se codifica con D64.9 y la morfología M-9980/3. (M-9983/3 se reserva para anemia refractaria con exceso de blastos).",
+      "explicacion": "El manual UF3 indica que la anemia refractaria SAI se codifica con D64.9 y la morfología M-9980/3. (M-9983/3 se reserva para anemia refractaria con exceso de blastos). ▸ Nota de revisión: en la CIE-O-3.2 y en la CIE-10-ES 2026 la sigla SAI se sustituye por NEOM. Los descriptores oficiales de 9980/3 y 9983/3 son «Síndrome mielodisplásico con displasia de linaje único» y «con exceso de blastos»; comprueba en el Índice alfabético de eCIE-Maps que «anemia refractaria» siga como término incluido. Esta pregunta es casi idéntica a la 429.",
       "referencia": "",
       "pistas": [
         "La anemia refractaria es un síndrome mielodisplásico.",
@@ -7619,7 +7664,7 @@ window.BANCO={
         "La forma sin otra especificación (SAI) tiene un código de morfología específico que termina en /3."
       ],
       "media": [],
-      "version": 1,
+      "version": 2,
       "estado": "publicada"
     },
     {
@@ -7764,7 +7809,7 @@ window.BANCO={
       "tipo": "mc",
       "dificultad": 4,
       "enunciado": "Según el manual UF3, ¿qué código de morfología se asocia generalmente a la \"anemia refractaria\" sin más especificaciones (SAI)?",
-      "explicacion": "El manual UF3 indica que la anemia refractaria SAI se codifica con D64.9 y la morfología M-9980/3. (M-9983/3 se reserva para anemia refractaria con exceso de blastos).",
+      "explicacion": "El manual UF3 indica que la anemia refractaria SAI se codifica con D64.9 y la morfología M-9980/3. (M-9983/3 se reserva para anemia refractaria con exceso de blastos). ▸ Nota de revisión: en la CIE-O-3.2 y en la CIE-10-ES 2026 la sigla SAI se sustituye por NEOM. Los descriptores oficiales de 9980/3 y 9983/3 son «Síndrome mielodisplásico con displasia de linaje único» y «con exceso de blastos»; comprueba en el Índice alfabético de eCIE-Maps que «anemia refractaria» siga como término incluido. Esta pregunta es casi idéntica a la 420.",
       "referencia": "",
       "pistas": [
         "La anemia refractaria es un síndrome mielodisplásico.",
@@ -7772,7 +7817,7 @@ window.BANCO={
         "La forma sin otra especificación (SAI) tiene un código de morfología específico que termina en /3."
       ],
       "media": [],
-      "version": 1,
+      "version": 2,
       "estado": "publicada"
     },
     {
@@ -8087,7 +8132,7 @@ window.BANCO={
       "tipo": "mc",
       "dificultad": 2,
       "enunciado": "Según las reglas de complicaciones de la neoplasia en el manual UF3, ¿cómo se codifica una fractura patológica si el ingreso es específicamente para tratarla?",
-      "explicacion": "Si el ingreso es para tratar la fractura patológica, se codifica M84.5- (fractura patológica en enfermedad neoplásica, con 6.º y 7.º carácter, p. ej. M84.50XA) como diagnóstico principal y la neoplasia como secundaria. M84.5X no es un código válido. La lista tabular indica «codifique además neoplasia subyacente».",
+      "explicacion": "Si el ingreso es para tratar la fractura patológica, se codifica M84.5- (fractura patológica en enfermedad neoplásica, con 6.º y 7.º carácter, p. ej. M84.50XA) como diagnóstico principal y la neoplasia como secundaria. M84.5X no es un código válido. La lista tabular indica «codifique además neoplasia subyacente». ▸ Nota de revisión: M84.5X no es un código válido: en la CIE-10-ES es M84.5- con 6.º y 7.º carácter (p. ej. M84.50XA). Redacción anterior de la opción: «M84.5X como principal y la neoplasia como secundaria».",
       "referencia": "",
       "pistas": [
         "La regla general es que si el motivo del ingreso es la complicación, esa es el diagnóstico principal.",
@@ -10326,12 +10371,12 @@ window.BANCO={
       "tipo": "mc",
       "dificultad": 3,
       "enunciado": "¿Cómo se clasifica un episodio agudo y potencialmente mortal de Tirotoxicosis o Tormenta Tiroidea?",
-      "explicacion": "Sesión 4 (S4): Hipertiroidismo y tirotoxicosis. Corregida: E05.5 (crisis tirotóxica) es un código de la CIE-10 de la OMS y no existe en la CIE-10-ES. En la lista tabular CIE-10-ES 2026 la crisis o tormenta tiroidea se codifica con 5.º carácter 1 (E05.01, E05.11, E05.21, E05.31, E05.41, E05.81, E05.91). Sin más datos de etiología (hipertiroidismo NEOM) corresponde E05.91. E05.9 ya no es código final: se divide en E05.90 (sin crisis) y E05.91 (con crisis).",
+      "explicacion": "Sesión 4 (S4): Hipertiroidismo y tirotoxicosis. ▸ Nota de revisión: verificada en la lista tabular CIE-10-ES 2026: E05.5 no existe en la CIE-10-ES; la crisis o tormenta tiroidea se codifica con 5.º carácter 1 (E05.01, E05.11… E05.91; sin causa especificada, E05.91). Se mantiene la respuesta del profesor; la versión verificada está en la pregunta 795.",
       "referencia": "No verificable: PDF no cargado.",
       "pistas": [
         "Es una complicación grave del hipertiroidismo.",
-        "El término médico es «crisis» o «tormenta».",
-        "En la CIE-10-ES la crisis o tormenta tiroidea se indica en el 5.º carácter: 0 = sin crisis, 1 = con crisis."
+        "El término médico es \"crisis\" o \"tormenta\".",
+        "Tiene un código específico dentro de la subcategoría E05."
       ],
       "media": [],
       "version": 2,
@@ -10344,7 +10389,7 @@ window.BANCO={
       "coincidencia_texto": "NO COINCIDE. Grupo_1 y examen original dan la misma respuesta (o casi), pero mi comprobación discrepa o duda.",
       "resp_grupo1": "A) E05.5 (Crisis tirotóxica).",
       "resp_original": "E05.5 (Crisis tirotóxica).",
-      "comprobacion": "Verificada en la lista tabular CIE-10-ES 2026 (eCIE-Maps): E05.5 no existe; la crisis o tormenta tiroidea va en E05.x1 y, sin etiología especificada, E05.91. La clave se corrige a E05.91; la clave original del docente (E05.5) se conserva en «Respuesta original».",
+      "comprobacion": "Dudosa. E05.5 es un código de la CIE-10 de la OMS; en la CIE-10-ES la crisis o tormenta tiroidea va en E05.x1 (por ejemplo E05.91). Comprobar en eCIEMaps.",
       "donde": "UAX225_UF4_01PDF_Otraspatolog (3).pdf · UF4 · Título: Patología tiroidea · Pág: 15.",
       "nota_sesion": "Sesión 4 (S4): Hipertiroidismo y tirotoxicosis."
     },
@@ -10409,13 +10454,13 @@ window.BANCO={
       "tema_id": 56,
       "tipo": "mc",
       "dificultad": 3,
-      "enunciado": "Un paciente acude a urgencias por una intoxicación aguda por alcohol sin ninguna manifestación mental o conductual. No consta abuso ni dependencia del alcohol. En la CIE-10-ES, ¿qué código corresponde a «intoxicación aguda sin complicaciones»?",
-      "explicacion": "Sesión 4 (S4): Codificación de intoxicaciones agudas. Corregida: F10.00 y el resto de F10.0x son códigos de la CIE-10 de la OMS y no existen en la CIE-10-ES. Aquí la intoxicación se codifica según el patrón de consumo: abuso F10.12-, dependencia F10.22-, consumo no especificado F10.92-. Sin abuso ni dependencia documentados y sin complicaciones: F10.920.",
+      "enunciado": "Un paciente acude a urgencias por una intoxicación aguda por alcohol sin ninguna manifestación mental o conductual. El código F10.0x se utiliza para clasificar la intoxicación aguda. ¿Qué debe ir en el 4º carácter si el diagnóstico es 'Intoxicación aguda sin otras especificaciones'?",
+      "explicacion": "Sesión 4 (S4): Codificación de intoxicaciones agudas. ▸ Nota de revisión: verificada en la lista tabular CIE-10-ES 2026: F10.00 y el resto de F10.0x no existen; la intoxicación aguda sin complicaciones se codifica F10.120 (abuso), F10.220 (dependencia) o F10.920 (consumo no especificado, sin abuso ni dependencia). Se mantiene la respuesta del profesor; la versión verificada está en la pregunta 796.",
       "referencia": "No verificable: PDF no cargado.",
       "pistas": [
-        "El enunciado habla de intoxicación aguda sin manifestaciones mentales ni conductuales: sin complicaciones.",
-        "En la CIE-10-ES la intoxicación va en F10.12- (abuso), F10.22- (dependencia) o F10.92- (consumo no especificado): el patrón de consumo decide la rama.",
-        "No hay abuso ni dependencia documentados: rama F10.92-; el 6.º carácter 0 significa sin complicaciones."
+        "El enunciado especifica \"sin otras especificaciones\" o complicaciones.",
+        "El cuarto carácter \"0\" suele denotar \"sin complicaciones\" en esta categoría.",
+        "No hay dependencia ni uso perjudicial documentado en este episodio agudo."
       ],
       "media": [],
       "version": 2,
@@ -10428,7 +10473,7 @@ window.BANCO={
       "coincidencia_texto": "NO COINCIDE. Grupo_1 y examen original dan la misma respuesta (o casi), pero mi comprobación discrepa o duda.",
       "resp_grupo1": "A) F10.00 (Intoxicación aguda sin complicaciones).",
       "resp_original": "F10.00 (Intoxicación aguda sin complicaciones).",
-      "comprobacion": "Verificada en la lista tabular CIE-10-ES 2026 (eCIE-Maps): F10.0- no existe; sin abuso ni dependencia documentados la intoxicación aguda sin complicaciones es F10.920. La clave se corrige; la original del docente (F10.00) se conserva en «Respuesta original».",
+      "comprobacion": "Dudosa. F10.0- es de la CIE-10 de la OMS; en la CIE-10-ES la intoxicación se codifica en F10.12, F10.22 o F10.92 según abuso, dependencia o uso. Comprobar en eCIEMaps.",
       "donde": "UAX225_UF4_01PDF_Otraspatolog (3).pdf · UF4 · Título: Trastornos por consumo de psicotrópicos · Pág: 19-20.",
       "nota_sesion": "Sesión 4 (S4): Codificación de intoxicaciones agudas."
     },
@@ -10606,7 +10651,7 @@ window.BANCO={
       "tipo": "mc",
       "dificultad": 3,
       "enunciado": "¿Cuál de las siguientes opciones describe el código E04.1?",
-      "explicacion": "Sesión 4 (S4): Clasificación de bocios y trastornos tiroideos. En la CIE-10-ES 2026, E04.1 es «Nódulo tiroideo único no tóxico» (E04.0 bocio difuso no tóxico; E04.2 bocio multinodular no tóxico).",
+      "explicacion": "Sesión 4 (S4): Clasificación de bocios y trastornos tiroideos. ▸ Nota de revisión: en la CIE-10-ES 2026 el código E04.1 se denomina «Nódulo tiroideo único no tóxico» (E04.0 bocio difuso no tóxico, E04.2 bocio multinodular no tóxico). Se mantiene la respuesta del profesor.",
       "referencia": "No verificable: PDF no cargado.",
       "pistas": [
         "Pertenece a la categoría E04 (Otros bocios no tóxicos).",
@@ -10624,7 +10669,7 @@ window.BANCO={
       "coincidencia_texto": "COINCIDE, con matiz. Misma respuesta en las tres; mi comprobación añade un matiz.",
       "resp_grupo1": "B) Bocio simple no tóxico (Nódulo tiroideo).",
       "resp_original": "Bocio simple no tóxico.",
-      "comprobacion": "Verificada en la lista tabular CIE-10-ES 2026: E04.1 = Nódulo tiroideo único no tóxico. La opción correcta se actualiza a la denominación oficial (antes «Bocio simple no tóxico (Nódulo tiroideo)»).",
+      "comprobacion": "Cercana. E04.1 es el nódulo tiroideo único no tóxico (bocio uninodular); el título exacto no es «bocio simple».",
       "donde": "UAX225_UF4_01PDF_Otraspatolog (3).pdf · UF4 · Título: Patología tiroidea · Pág: 14.",
       "nota_sesion": "Sesión 4 (S4): Clasificación de bocios y trastornos tiroideos."
     },
@@ -12438,7 +12483,7 @@ window.BANCO={
       "tipo": "code",
       "dificultad": 4,
       "enunciado": "Fiebre alta, colangitis ascendente causada por Escherichia coli y deshidratación moderada por vómitos. Indica DP y secundarios.",
-      "explicacion": "Colangitis ascendente: K83.09 (Otras colangitis; «colangitis ascendente» figura como término incluido). K83.0 no es código final: se divide en K83.01 (colangitis esclerosante primaria) y K83.09. E. coli como causa, del capítulo de infecciosas (B96.20, siempre código adicional); deshidratación E86.0. Verificado en la lista tabular CIE-10-ES 2026.",
+      "explicacion": "Colangitis ascendente: K83.09 (Otras colangitis; «colangitis ascendente» figura como término incluido). K83.0 no es código final: se divide en K83.01 (colangitis esclerosante primaria) y K83.09. E. coli como causa, del capítulo de infecciosas (B96.20, siempre código adicional); deshidratación E86.0. Verificado en la lista tabular CIE-10-ES 2026. ▸ Nota de revisión: la versión anterior usaba K83.0 como diagnóstico principal (K80.01 / K83.0 + B96.20 + E86.0); K83.0 no es código final: se divide en K83.01 (colangitis esclerosante primaria) y K83.09 (otras colangitis) y «colangitis ascendente» figura bajo K83.09.",
       "referencia": "Apuntes Sesión 8 · 10 Casos prácticos · Caso 5",
       "pistas": [
         "Repasa «8 Vesícula y vías biliares → K80–K81» en la guía.",
@@ -12846,7 +12891,7 @@ window.BANCO={
       "tipo": "mc",
       "dificultad": 2,
       "enunciado": "En el código morfológico 8913/3, el «3» indica…",
-      "explicacion": "/3 = maligno, localización primaria; /6 sería metástasis.",
+      "explicacion": "/3 = maligno, localización primaria; /6 sería metástasis. ▸ Nota de revisión: 8913/3 es el ejemplo del profesor, pero no figura en la tabla de referencia CIE-O-3.2 (en ese grupo solo existen 8910 y 8912). La respuesta no cambia: /3 = maligno, localización primaria.",
       "referencia": "Guía de estudio · Autoevaluación · pregunta 9 (T3)",
       "pistas": [
         "Repasa «Tema 3» en la guía.",
@@ -12854,7 +12899,7 @@ window.BANCO={
         "Tampoco es: «in situ»."
       ],
       "media": [],
-      "version": 1,
+      "version": 2,
       "estado": "publicada"
     },
     {
@@ -15130,6 +15175,3219 @@ window.BANCO={
         "Busca el término en el índice alfabético y no elijas el primer resultado del buscador.",
         "La categoría K83.0- tiene una nota Excluye 2 que remite a otra categoría.",
         "«Colangitis biliar primaria» se clasifica junto a la cirrosis biliar primaria."
+      ],
+      "media": [],
+      "version": 1,
+      "estado": "publicada"
+    },
+    {
+      "id": 795,
+      "tema_id": 75,
+      "tipo": "mc",
+      "dificultad": 3,
+      "enunciado": "Versión verificada (CIE-10-ES 2026) de la pregunta 548: ¿cómo se clasifica un episodio agudo y potencialmente mortal de tirotoxicosis o tormenta tiroidea sin causa especificada?",
+      "explicacion": "En la CIE-10-ES 2026 la crisis o tormenta tiroidea es el 5.º carácter 1. Sin causa especificada (hipertiroidismo NEOM): E05.91. E05.90 sería sin crisis; E05.5 no existe. Es la versión verificada de la pregunta 548, que se conserva con la respuesta del profesor.",
+      "referencia": "Adaptada de la pregunta 548 · lista tabular CIE-10-ES 2026 · E05",
+      "pistas": [
+        "Es una complicación grave del hipertiroidismo.",
+        "La crisis o tormenta se indica en el 5.º carácter: 0 = sin crisis, 1 = con crisis.",
+        "Sin causa especificada se usa la subcategoría E05.9-."
+      ],
+      "media": [],
+      "version": 1,
+      "estado": "publicada"
+    },
+    {
+      "id": 796,
+      "tema_id": 75,
+      "tipo": "mc",
+      "dificultad": 3,
+      "enunciado": "Versión verificada (CIE-10-ES 2026) de la pregunta 551: un paciente acude a urgencias por una intoxicación aguda por alcohol sin ninguna manifestación mental o conductual. No consta abuso ni dependencia. ¿Qué código corresponde a «intoxicación aguda sin complicaciones»?",
+      "explicacion": "Sin abuso ni dependencia documentados, la intoxicación aguda sin complicaciones es F10.920 (consumo no especificado). F10.120 sería abuso; F10.220, dependencia; F10.929, intoxicación no especificada. F10.00 no existe en la CIE-10-ES. Es la versión verificada de la pregunta 551, que se conserva con la respuesta del profesor.",
+      "referencia": "Adaptada de la pregunta 551 · lista tabular CIE-10-ES 2026 · F10",
+      "pistas": [
+        "El enunciado habla de intoxicación sin complicaciones.",
+        "La intoxicación va en F10.12- (abuso), F10.22- (dependencia) o F10.92- (consumo no especificado).",
+        "Sin abuso ni dependencia documentados: F10.92-; el 6.º carácter 0 es sin complicaciones."
+      ],
+      "media": [],
+      "version": 1,
+      "estado": "publicada"
+    },
+    {
+      "id": 797,
+      "tema_id": 76,
+      "tipo": "code",
+      "dificultad": 3,
+      "enunciado": "Caso clínico: Mujer de 78 años que ingresa con fiebre de 39 °C e hipotensión leve. Hemocultivos y urocultivo positivos a Escherichia coli. Diagnóstico: sepsis de origen urinario por E. coli, sin disfunción orgánica. Indica el diagnóstico principal (DP) y los secundarios (DS) en el orden correcto. (En modo test, marca la opción más correcta.)",
+      "explicacion": "Correcta: Sepsis por Escherichia coli [E. coli] (A41.51) + Infección de tracto urinario, localización no especificada (N39.0). Si coexisten sepsis y foco local, se codifica primero la sepsis (A41.51, que ya identifica el microorganismo) y después la infección urinaria (N39.0). A41.9 se reserva para microorganismo no especificado y N30.00 sería una cistitis, que no consta.",
+      "referencia": "Caso tipo examen · tabla de referencia CIE-10-ES 2026 · T2 · Infecciosas",
+      "pistas": [
+        "La sepsis va antes que la infección local que la origina.",
+        "El microorganismo está identificado: busca la sepsis por E. coli.",
+        "La infección urinaria sin más datos usa el código de localización no especificada."
+      ],
+      "media": [],
+      "version": 1,
+      "estado": "publicada"
+    },
+    {
+      "id": 798,
+      "tema_id": 76,
+      "tipo": "code",
+      "dificultad": 3,
+      "enunciado": "Caso clínico: Varón de 54 años con fiebre, tos y disnea. La PCR confirma SARS-CoV-2 y la radiografía muestra neumonía vírica por COVID-19. Indica el diagnóstico principal (DP) y los secundarios (DS) en el orden correcto. (En modo test, marca la opción más correcta.)",
+      "explicacion": "Correcta: Covid-19 (U07.1) + Neumonía por enfermedad de coronavirus 2019 (J12.82). COVID-19 (U07.1) se codifica en primer lugar y la neumonía por enfermedad de coronavirus 2019 (J12.82) como secundario. J12.89 y J18.9 son neumonías de otras causas.",
+      "referencia": "Caso tipo examen · tabla de referencia CIE-10-ES 2026 · T2 · Infecciosas",
+      "pistas": [
+        "Hay dos códigos: la enfermedad y su manifestación pulmonar.",
+        "COVID-19 confirmada va primero.",
+        "La neumonía por COVID tiene código propio."
+      ],
+      "media": [],
+      "version": 1,
+      "estado": "publicada"
+    },
+    {
+      "id": 799,
+      "tema_id": 76,
+      "tipo": "code",
+      "dificultad": 3,
+      "enunciado": "Caso clínico: Varón de 32 años con serología VIH positiva confirmada. No ha tenido infecciones oportunistas ni enfermedades definitorias de sida y está asintomático. Indica el código más apropiado. (En modo test, marca la opción más correcta.)",
+      "explicacion": "Correcta: Estado de infección asintomática por virus de inmunodeficiencia humana [VIH] (Z21). Infección por VIH confirmada y sin síntomas ni enfermedad definitoria: Z21 (estado de infección asintomática por VIH). B20 solo cuando hay enfermedad por VIH; R75, resultado no concluyente; Z20.6, contacto o exposición.",
+      "referencia": "Caso tipo examen · tabla de referencia CIE-10-ES 2026 · T2 · Infecciosas",
+      "pistas": [
+        "¿Hay enfermedad por VIH o solo infección asintomática?",
+        "R75 es una prueba no concluyente y Z20.6 una exposición.",
+        "El estado asintomático tiene su propio código Z."
+      ],
+      "media": [],
+      "version": 1,
+      "estado": "publicada"
+    },
+    {
+      "id": 800,
+      "tema_id": 76,
+      "tipo": "code",
+      "dificultad": 3,
+      "enunciado": "Caso clínico: Varón de 41 años con infección por VIH ya diagnosticada y sintomática que ingresa por candidiasis oral extensa (muguet). Indica el diagnóstico principal (DP) y los secundarios (DS) en el orden correcto. (En modo test, marca la opción más correcta.)",
+      "explicacion": "Correcta: Enfermedad por virus de la inmunodeficiencia humana [VIH] (B20) + Estomatitis candidiásica (B37.0). En un paciente con VIH sintomático, B20 va primero y las manifestaciones o infecciones oportunistas (B37.0, estomatitis candidiásica) después. Z21 solo se usa en VIH asintomático.",
+      "referencia": "Caso tipo examen · tabla de referencia CIE-10-ES 2026 · T2 · Infecciosas",
+      "pistas": [
+        "Con VIH sintomático, ¿qué código va primero?",
+        "La candidiasis oral es la manifestación.",
+        "Z21 solo sirve para VIH asintomático."
+      ],
+      "media": [],
+      "version": 1,
+      "estado": "publicada"
+    },
+    {
+      "id": 801,
+      "tema_id": 76,
+      "tipo": "code",
+      "dificultad": 3,
+      "enunciado": "Caso clínico: Varón de 49 años con tos de 6 semanas, hemoptisis y pérdida de peso. El cultivo de esputo es positivo para Mycobacterium tuberculosis y la radiografía muestra cavitación en el lóbulo superior derecho. Indica el código más apropiado. (En modo test, marca la opción más correcta.)",
+      "explicacion": "Correcta: Tuberculosis del pulmón (A15.0). Tuberculosis activa de localización pulmonar con confirmación bacteriológica: A15.0 (tuberculosis del pulmón). A15.9 es respiratoria no especificada, A19.9 miliar y B90.9 una secuela.",
+      "referencia": "Caso tipo examen · tabla de referencia CIE-10-ES 2026 · T2 · Infecciosas",
+      "pistas": [
+        "Es una tuberculosis activa, no una secuela.",
+        "La localización es el pulmón.",
+        "Hay confirmación bacteriológica."
+      ],
+      "media": [],
+      "version": 1,
+      "estado": "publicada"
+    },
+    {
+      "id": 802,
+      "tema_id": 76,
+      "tipo": "code",
+      "dificultad": 3,
+      "enunciado": "Caso clínico: Varón de 70 años que desarrolla diarrea acuosa tras un ciclo de antibióticos. La toxina de Clostridioides difficile es positiva. Es el segundo episodio en dos meses. Indica el código más apropiado. (En modo test, marca la opción más correcta.)",
+      "explicacion": "Correcta: Enterocolitis debida a Clostridium difficile, recurrente (A04.71). Enterocolitis por Clostridium difficile recurrente: A04.71. A04.72 sería «no especificada como recurrente»; A09 y K52.9 no recogen el microorganismo.",
+      "referencia": "Caso tipo examen · tabla de referencia CIE-10-ES 2026 · T2 · Infecciosas",
+      "pistas": [
+        "El enunciado indica recurrencia.",
+        "La causa infecciosa está identificada.",
+        "Mira la subcategoría A04.7-."
+      ],
+      "media": [],
+      "version": 1,
+      "estado": "publicada"
+    },
+    {
+      "id": 803,
+      "tema_id": 76,
+      "tipo": "code",
+      "dificultad": 3,
+      "enunciado": "Caso clínico: Mujer de 67 años con neumonía y cultivo de esputo positivo a Staphylococcus aureus resistente a meticilina (SARM). Indica el código más apropiado. (En modo test, marca la opción más correcta.)",
+      "explicacion": "Correcta: Neumonía debida a Staphylococcus aureus resistente a meticilina (J15.212). Neumonía debida a Staphylococcus aureus resistente a meticilina: J15.212. J15.211 es la sensible, J15.20 estafilococo no especificado y J15.8 otras bacterias.",
+      "referencia": "Caso tipo examen · tabla de referencia CIE-10-ES 2026 · T2 · Infecciosas",
+      "pistas": [
+        "La neumonía es estafilocócica.",
+        "El antibiograma indica resistencia.",
+        "Compara «sensible» y «resistente» a meticilina."
+      ],
+      "media": [],
+      "version": 1,
+      "estado": "publicada"
+    },
+    {
+      "id": 804,
+      "tema_id": 76,
+      "tipo": "code",
+      "dificultad": 3,
+      "enunciado": "Caso clínico: Lactante de 10 meses con diarrea acuosa y vómitos. El test de antígeno en heces es positivo para rotavirus. Indica el código más apropiado. (En modo test, marca la opción más correcta.)",
+      "explicacion": "Correcta: Enteritis debida a rotavirus (A08.0). Gastroenteritis con agente identificado: A08.0 (enteritis debida a rotavirus). A09 y K52.9 son inespecíficas y A08.4, una infección vírica no especificada.",
+      "referencia": "Caso tipo examen · tabla de referencia CIE-10-ES 2026 · T2 · Infecciosas",
+      "pistas": [
+        "El agente está identificado.",
+        "Busca en enfermedades infecciosas intestinales.",
+        "No uses un código inespecífico si hay etiología."
+      ],
+      "media": [],
+      "version": 1,
+      "estado": "publicada"
+    },
+    {
+      "id": 805,
+      "tema_id": 77,
+      "tipo": "code",
+      "dificultad": 3,
+      "enunciado": "Caso clínico: Mujer de 52 años con carcinoma ductal infiltrante confirmado por biopsia en el cuadrante superoexterno de la mama izquierda. Indica el código más apropiado. (En modo test, marca la opción más correcta.)",
+      "explicacion": "Correcta: Neoplasia maligna de cuadrante superior externo de mama femenina izquierda (C50.412). Neoplasia maligna de cuadrante superior externo de mama femenina izquierda: C50.412. C50.411 es la derecha, C50.912 localización no especificada y D05.12 carcinoma in situ.",
+      "referencia": "Caso tipo examen · tabla de referencia CIE-10-ES 2026 · T3 · Neoplasias",
+      "pistas": [
+        "Fíjate en el lado y el cuadrante.",
+        "Es infiltrante, no in situ.",
+        "La localización exacta tiene 6 caracteres."
+      ],
+      "media": [],
+      "version": 1,
+      "estado": "publicada"
+    },
+    {
+      "id": 806,
+      "tema_id": 77,
+      "tipo": "code",
+      "dificultad": 3,
+      "enunciado": "Caso clínico: Varón de 63 años con adenocarcinoma de colon sigmoide y metástasis hepáticas múltiples. Ingresa para la resección del tumor primario. Indica el diagnóstico principal (DP) y los secundarios (DS) en el orden correcto. (En modo test, marca la opción más correcta.)",
+      "explicacion": "Correcta: Neoplasia maligna de colon sigmoide (C18.7) + Neoplasia maligna secundaria de hígado y vías biliares intrahepáticas (C78.7). El motivo del ingreso es el primario (C18.7, colon sigmoide) y la metástasis hepática (C78.7) va como secundario. C22.0 sería un carcinoma hepatocelular primario.",
+      "referencia": "Caso tipo examen · tabla de referencia CIE-10-ES 2026 · T3 · Neoplasias",
+      "pistas": [
+        "El ingreso es para tratar el tumor primario.",
+        "Las metástasis hepáticas son secundarias.",
+        "El hígado como localización secundaria no es C22."
+      ],
+      "media": [],
+      "version": 1,
+      "estado": "publicada"
+    },
+    {
+      "id": 807,
+      "tema_id": 77,
+      "tipo": "code",
+      "dificultad": 3,
+      "enunciado": "Caso clínico: Mujer de 60 años con carcinoma de pulmón de células no pequeñas del lóbulo superior derecho que ingresa para una sesión de quimioterapia. Indica el diagnóstico principal (DP) y los secundarios (DS) en el orden correcto. (En modo test, marca la opción más correcta.)",
+      "explicacion": "Correcta: Contacto para quimioterapia antineoplásica (Z51.11) + Neoplasia maligna de lóbulo superior, bronquio o pulmón derecho (C34.11). Cuando el ingreso es para quimioterapia, Z51.11 va primero y la neoplasia (C34.11, lóbulo superior del pulmón derecho) después. Z51.0 es radioterapia y C34.91 no especifica el lóbulo.",
+      "referencia": "Caso tipo examen · tabla de referencia CIE-10-ES 2026 · T3 · Neoplasias",
+      "pistas": [
+        "El motivo del contacto es la quimioterapia.",
+        "Z51.0 es radioterapia.",
+        "La localización es el lóbulo superior derecho."
+      ],
+      "media": [],
+      "version": 1,
+      "estado": "publicada"
+    },
+    {
+      "id": 808,
+      "tema_id": 77,
+      "tipo": "code",
+      "dificultad": 3,
+      "enunciado": "Caso clínico: La biopsia de cuello uterino de una mujer de 38 años informa «carcinoma in situ de cuello uterino». Indica el código más apropiado. (En modo test, marca la opción más correcta.)",
+      "explicacion": "Correcta: Carcinoma in situ de cuello uterino, no especificado (D06.9). Carcinoma in situ de cuello uterino, no especificado: D06.9. C53.9 sería maligno invasivo, D26.0 benigno y D39.0 de comportamiento incierto (útero).",
+      "referencia": "Caso tipo examen · tabla de referencia CIE-10-ES 2026 · T3 · Neoplasias",
+      "pistas": [
+        "In situ no es invasivo.",
+        "Busca en D00-D09.",
+        "C53 es maligno invasivo."
+      ],
+      "media": [],
+      "version": 1,
+      "estado": "publicada"
+    },
+    {
+      "id": 809,
+      "tema_id": 77,
+      "tipo": "code",
+      "dificultad": 3,
+      "enunciado": "Caso clínico: Mujer de 45 años a la que se le extirpa un tumor del ovario derecho. La anatomía patológica informa «neoplasia de comportamiento incierto». Indica el código más apropiado. (En modo test, marca la opción más correcta.)",
+      "explicacion": "Correcta: Neoplasia de comportamiento incierto de ovario derecho (D39.11). Neoplasia de comportamiento incierto de ovario derecho: D39.11. D27.0 es benigna, C56.1 maligna y D39.10 no especifica el lado.",
+      "referencia": "Caso tipo examen · tabla de referencia CIE-10-ES 2026 · T3 · Neoplasias",
+      "pistas": [
+        "El comportamiento es incierto, ni benigno ni maligno.",
+        "El lado es derecho.",
+        "D39.10 no indica lateralidad."
+      ],
+      "media": [],
+      "version": 1,
+      "estado": "publicada"
+    },
+    {
+      "id": 810,
+      "tema_id": 77,
+      "tipo": "code",
+      "dificultad": 3,
+      "enunciado": "Caso clínico: Varón de 68 años con dolor crónico intenso por metástasis óseas de un cáncer de próstata. Ingresa solo para control del dolor. Indica el diagnóstico principal (DP) y los secundarios (DS) en el orden correcto. (En modo test, marca la opción más correcta.)",
+      "explicacion": "Correcta: Dolor (agudo) (crónico) relacionado con neoplasia (G89.3) + Neoplasia maligna secundaria de hueso (C79.51). Con ingreso para control del dolor oncológico, G89.3 (dolor relacionado con neoplasia) va como principal y la metástasis ósea (C79.51) como secundario. G89.29 y R52 no recogen la relación con la neoplasia.",
+      "referencia": "Caso tipo examen · tabla de referencia CIE-10-ES 2026 · T3 · Neoplasias",
+      "pistas": [
+        "Si el ingreso es por el dolor, el código del dolor va primero.",
+        "Existe un código de dolor relacionado con neoplasia.",
+        "La metástasis ósea se codifica además."
+      ],
+      "media": [],
+      "version": 1,
+      "estado": "publicada"
+    },
+    {
+      "id": 811,
+      "tema_id": 77,
+      "tipo": "code",
+      "dificultad": 3,
+      "enunciado": "Caso clínico: Varón de 66 años con cirrosis y una lesión hepática. La biopsia confirma carcinoma hepatocelular. Indica el código más apropiado. (En modo test, marca la opción más correcta.)",
+      "explicacion": "Correcta: Carcinoma de células hepáticas (C22.0). Carcinoma de células hepáticas: C22.0. C22.9 es hígado no especificado, C78.7 sería una metástasis hepática y K76.89 una enfermedad hepática no neoplásica.",
+      "referencia": "Caso tipo examen · tabla de referencia CIE-10-ES 2026 · T3 · Neoplasias",
+      "pistas": [
+        "La histología es hepatocelular.",
+        "Es un tumor primario.",
+        "Existe un código específico para el carcinoma de células hepáticas."
+      ],
+      "media": [],
+      "version": 1,
+      "estado": "publicada"
+    },
+    {
+      "id": 812,
+      "tema_id": 78,
+      "tipo": "code",
+      "dificultad": 3,
+      "enunciado": "Caso clínico: Varón de 68 años con diabetes mellitus tipo 2 y catarata diabética que ingresa para cirugía. Indica el código más apropiado. (En modo test, marca la opción más correcta.)",
+      "explicacion": "Correcta: Diabetes mellitus tipo 2 con catarata diabética (E11.36). Diabetes mellitus tipo 2 con catarata diabética: E11.36. E10.36 es tipo 1, E11.9 sin complicaciones y E11.8 con complicaciones no especificadas.",
+      "referencia": "Caso tipo examen · tabla de referencia CIE-10-ES 2026 · T4 · Enfermedades sistémicas y trastornos mentales",
+      "pistas": [
+        "Primero el tipo de diabetes.",
+        "La catarata es la complicación.",
+        "Hay código combinado."
+      ],
+      "media": [],
+      "version": 1,
+      "estado": "publicada"
+    },
+    {
+      "id": 813,
+      "tema_id": 78,
+      "tipo": "code",
+      "dificultad": 3,
+      "enunciado": "Caso clínico: Mujer de 59 años con diabetes mellitus tipo 2 que acude con glucemia de 420 mg/dl, sin cetoacidosis. Se documenta «diabetes tipo 2 con hiperglucemia». Indica el código más apropiado. (En modo test, marca la opción más correcta.)",
+      "explicacion": "Correcta: Diabetes mellitus tipo 2 con hiperglucemia (E11.65). Diabetes mellitus tipo 2 con hiperglucemia: E11.65. E11.9 es sin complicaciones, E11.69 con otra complicación especificada y R73.9 una hiperglucemia aislada.",
+      "referencia": "Caso tipo examen · tabla de referencia CIE-10-ES 2026 · T4 · Enfermedades sistémicas y trastornos mentales",
+      "pistas": [
+        "La hiperglucemia es parte de la diabetes.",
+        "No uses R73.9 si ya hay diabetes.",
+        "Busca «con hiperglucemia»."
+      ],
+      "media": [],
+      "version": 1,
+      "estado": "publicada"
+    },
+    {
+      "id": 814,
+      "tema_id": 78,
+      "tipo": "code",
+      "dificultad": 3,
+      "enunciado": "Caso clínico: Adolescente de 16 años con diabetes mellitus tipo 1 que ingresa con cetoacidosis, sin alteración de la conciencia. Indica el código más apropiado. (En modo test, marca la opción más correcta.)",
+      "explicacion": "Correcta: Diabetes mellitus tipo 1 con cetoacidosis sin coma (E10.10). Diabetes mellitus tipo 1 con cetoacidosis sin coma: E10.10. E10.11 sería con coma; E10.641 y E10.649 son hipoglucemia.",
+      "referencia": "Caso tipo examen · tabla de referencia CIE-10-ES 2026 · T4 · Enfermedades sistémicas y trastornos mentales",
+      "pistas": [
+        "Sin coma.",
+        "Cetoacidosis es la complicación.",
+        "Mira la subcategoría E10.1-."
+      ],
+      "media": [],
+      "version": 1,
+      "estado": "publicada"
+    },
+    {
+      "id": 815,
+      "tema_id": 78,
+      "tipo": "code",
+      "dificultad": 3,
+      "enunciado": "Caso clínico: Mujer de 35 años con diabetes mellitus tipo 1 hallada inconsciente en su domicilio. Glucemia capilar de 22 mg/dl; recupera la conciencia tras glucosa intravenosa. Diagnóstico: hipoglucemia con coma. Indica el código más apropiado. (En modo test, marca la opción más correcta.)",
+      "explicacion": "Correcta: Diabetes mellitus tipo 1 con hipoglucemia con coma (E10.641). Diabetes mellitus tipo 1 con hipoglucemia con coma: E10.641. E10.649 sería sin coma, E16.2 una hipoglucemia no especificada y E11.641 la diabetes tipo 2.",
+      "referencia": "Caso tipo examen · tabla de referencia CIE-10-ES 2026 · T4 · Enfermedades sistémicas y trastornos mentales",
+      "pistas": [
+        "Tipo 1 y con coma.",
+        "La hipoglucemia diabética tiene código combinado.",
+        "E16.2 no recoge la diabetes."
+      ],
+      "media": [],
+      "version": 1,
+      "estado": "publicada"
+    },
+    {
+      "id": 816,
+      "tema_id": 78,
+      "tipo": "code",
+      "dificultad": 3,
+      "enunciado": "Caso clínico: Mujer de 44 años con bocio, anticuerpos antiperoxidasa positivos y diagnóstico de tiroiditis de Hashimoto. Indica el código más apropiado. (En modo test, marca la opción más correcta.)",
+      "explicacion": "Correcta: Tiroiditis autoinmune (E06.3). Tiroiditis autoinmune (Hashimoto): E06.3. E03.9 y E03.8 son hipotiroidismo y E05.00 una tirotoxicosis.",
+      "referencia": "Caso tipo examen · tabla de referencia CIE-10-ES 2026 · T4 · Enfermedades sistémicas y trastornos mentales",
+      "pistas": [
+        "Hashimoto es una tiroiditis autoinmune.",
+        "No es solo hipotiroidismo.",
+        "Busca en E06."
+      ],
+      "media": [],
+      "version": 1,
+      "estado": "publicada"
+    },
+    {
+      "id": 817,
+      "tema_id": 78,
+      "tipo": "code",
+      "dificultad": 3,
+      "enunciado": "Caso clínico: Varón de 47 años con obesidad clase 2 documentada por el médico. Peso 112 kg, talla 1,73 m, IMC 37,4 kg/m². Indica el diagnóstico principal (DP) y los secundarios (DS) en el orden correcto. (En modo test, marca la opción más correcta.)",
+      "explicacion": "Correcta: Obesidad, clase 2 (E66.812) + Índice de masa corporal [IMC] 37.0-37.9, adulto (Z68.37). Obesidad clase 2 (E66.812) más el IMC de 37,0-37,9 (Z68.37). E66.811 es clase 1, E66.9 no especificada y Z68.36 corresponde a IMC 36,0-36,9.",
+      "referencia": "Caso tipo examen · tabla de referencia CIE-10-ES 2026 · T4 · Enfermedades sistémicas y trastornos mentales",
+      "pistas": [
+        "La clase de obesidad está documentada.",
+        "El IMC se añade con un código Z68.",
+        "Comprueba el intervalo de IMC."
+      ],
+      "media": [],
+      "version": 1,
+      "estado": "publicada"
+    },
+    {
+      "id": 818,
+      "tema_id": 78,
+      "tipo": "code",
+      "dificultad": 3,
+      "enunciado": "Caso clínico: Mujer de 41 años con tristeza persistente, anhedonia y alteración del sueño durante 5 semanas. Primer episodio. Diagnóstico: trastorno depresivo mayor, episodio único, moderado. Indica el código más apropiado. (En modo test, marca la opción más correcta.)",
+      "explicacion": "Correcta: Trastorno depresivo mayor, episodio único, moderado (F32.1). Trastorno depresivo mayor, episodio único, moderado: F32.1. F32.2 es grave, F32.9 no especificado y F33.1 recurrente moderado.",
+      "referencia": "Caso tipo examen · tabla de referencia CIE-10-ES 2026 · T4 · Enfermedades sistémicas y trastornos mentales",
+      "pistas": [
+        "Es el primer episodio.",
+        "La gravedad es moderada.",
+        "F33 es recurrente."
+      ],
+      "media": [],
+      "version": 1,
+      "estado": "publicada"
+    },
+    {
+      "id": 819,
+      "tema_id": 78,
+      "tipo": "code",
+      "dificultad": 3,
+      "enunciado": "Caso clínico: Varón de 29 años con ideas delirantes de persecución y alucinaciones auditivas durante más de 6 meses. Diagnóstico: esquizofrenia paranoide. Indica el código más apropiado. (En modo test, marca la opción más correcta.)",
+      "explicacion": "Correcta: Esquizofrenia paranoide (F20.0). Esquizofrenia paranoide: F20.0. F20.9 es no especificada, F20.5 residual y F22 trastornos delirantes.",
+      "referencia": "Caso tipo examen · tabla de referencia CIE-10-ES 2026 · T4 · Enfermedades sistémicas y trastornos mentales",
+      "pistas": [
+        "El subtipo está documentado.",
+        "F20.9 es no especificada.",
+        "F22 son trastornos delirantes, no esquizofrenia."
+      ],
+      "media": [],
+      "version": 1,
+      "estado": "publicada"
+    },
+    {
+      "id": 820,
+      "tema_id": 78,
+      "tipo": "code",
+      "dificultad": 3,
+      "enunciado": "Caso clínico: Mujer de 19 años con anorexia nerviosa de tipo restrictivo y un IMC de 15,4 kg/m². Se documenta gravedad grave. Indica el código más apropiado. (En modo test, marca la opción más correcta.)",
+      "explicacion": "Correcta: Anorexia nerviosa, tipo restrictivo, grave (F50.012). Anorexia nerviosa, tipo restrictivo, grave: F50.012 (IMC 15,0-15,99 según la adenda FY2025). F50.011 es moderada, F50.013 extrema y F50.019 no especificada.",
+      "referencia": "Caso tipo examen · tabla de referencia CIE-10-ES 2026 · T4 · Enfermedades sistémicas y trastornos mentales",
+      "pistas": [
+        "La gravedad depende del IMC.",
+        "IMC 15,0-15,99 corresponde a grave.",
+        "Mira F50.01-."
+      ],
+      "media": [],
+      "version": 1,
+      "estado": "publicada"
+    },
+    {
+      "id": 821,
+      "tema_id": 78,
+      "tipo": "code",
+      "dificultad": 3,
+      "enunciado": "Caso clínico: Varón de 52 años con dependencia del alcohol conocida. A las 24 horas de dejar de beber presenta temblor, sudoración y ansiedad, sin delirio ni alucinaciones. Indica el código más apropiado. (En modo test, marca la opción más correcta.)",
+      "explicacion": "Correcta: Dependencia de alcohol con abstinencia, sin complicaciones (F10.230). Dependencia de alcohol con abstinencia sin complicaciones: F10.230. F10.239 es no especificada, F10.231 con delirio y F10.130 corresponde a abuso.",
+      "referencia": "Caso tipo examen · tabla de referencia CIE-10-ES 2026 · T4 · Enfermedades sistémicas y trastornos mentales",
+      "pistas": [
+        "Dependencia, no abuso.",
+        "Abstinencia sin complicaciones.",
+        "Sin delirio ni alteración de la percepción."
+      ],
+      "media": [],
+      "version": 1,
+      "estado": "publicada"
+    },
+    {
+      "id": 822,
+      "tema_id": 78,
+      "tipo": "code",
+      "dificultad": 3,
+      "enunciado": "Caso clínico: Varón de 58 años con alcoholismo crónico que, a los 3 días de ingresar por una fractura, presenta desorientación, alucinaciones visuales, fiebre y temblor. Diagnóstico: delirium tremens. Indica el código más apropiado. (En modo test, marca la opción más correcta.)",
+      "explicacion": "Correcta: Dependencia de alcohol con delirio por abstinencia (F10.231). Dependencia de alcohol con delirio por abstinencia (delirium tremens): F10.231. F10.232 es con alteración de la percepción, F10.230 sin complicaciones y F10.221 intoxicación con delirio.",
+      "referencia": "Caso tipo examen · tabla de referencia CIE-10-ES 2026 · T4 · Enfermedades sistémicas y trastornos mentales",
+      "pistas": [
+        "Delirium tremens es abstinencia con delirio.",
+        "No es una intoxicación.",
+        "Mira F10.23-."
+      ],
+      "media": [],
+      "version": 1,
+      "estado": "publicada"
+    },
+    {
+      "id": 823,
+      "tema_id": 78,
+      "tipo": "code",
+      "dificultad": 3,
+      "enunciado": "Caso clínico: Mujer de 79 años con enfermedad de Alzheimer de comienzo tardío y demencia, sin alteración del comportamiento. Indica el diagnóstico principal (DP) y los secundarios (DS) en el orden correcto. (En modo test, marca la opción más correcta.)",
+      "explicacion": "Correcta: Enfermedad de Alzheimer de comienzo tardío (G30.1) + Demencia en otras enfermedades clasificadas bajo otro concepto, gravedad no especificada, sin alteración del comportamiento, alteración psicótica, alteración del estado de ánimo ni ansiedad (F02.80). Primero la enfermedad subyacente, Alzheimer de comienzo tardío (G30.1), y después la demencia en enfermedad clasificada bajo otro concepto (F02.80). G30.9 es no especificada y F03.90 demencia no especificada.",
+      "referencia": "Caso tipo examen · tabla de referencia CIE-10-ES 2026 · T4 · Enfermedades sistémicas y trastornos mentales",
+      "pistas": [
+        "La enfermedad de base va primero.",
+        "La demencia es una manifestación.",
+        "El Alzheimer de comienzo tardío tiene código propio."
+      ],
+      "media": [],
+      "version": 1,
+      "estado": "publicada"
+    },
+    {
+      "id": 824,
+      "tema_id": 78,
+      "tipo": "code",
+      "dificultad": 3,
+      "enunciado": "Caso clínico: Mujer de 55 años con artritis reumatoide seropositiva (factor reumatoide positivo) con afectación de manos y rodillas, sin afectación de órganos ni sistemas. Indica el código más apropiado. (En modo test, marca la opción más correcta.)",
+      "explicacion": "Correcta: Artritis reumatoide con factor reumatoide sin afectación de órganos ni sistemas, localizaciones múltiples (M05.79). Artritis reumatoide con factor reumatoide, sin afectación de órganos ni sistemas, localizaciones múltiples: M05.79. M06.9 no especificada, M05.9 no especificada con factor reumatoide y M06.09 sin factor reumatoide.",
+      "referencia": "Caso tipo examen · tabla de referencia CIE-10-ES 2026 · T4 · Enfermedades sistémicas y trastornos mentales",
+      "pistas": [
+        "Es seropositiva y de localizaciones múltiples.",
+        "No hay afectación de órganos.",
+        "Compara M05 y M06."
+      ],
+      "media": [],
+      "version": 1,
+      "estado": "publicada"
+    },
+    {
+      "id": 825,
+      "tema_id": 79,
+      "tipo": "code",
+      "dificultad": 3,
+      "enunciado": "Caso clínico: Varón de 61 años con dolor torácico opresivo de 2 horas. Troponina elevada y ECG sin elevación del segmento ST. Diagnóstico: infarto agudo de miocardio sin elevación del ST. Indica el código más apropiado. (En modo test, marca la opción más correcta.)",
+      "explicacion": "Correcta: Infarto agudo de miocardio sin elevación de ST (IAMSEST) (IMNEST) (NSTEMI) (I21.4). Infarto agudo de miocardio sin elevación del ST (IAMSEST): I21.4. I21.3 es IAMCEST de localización no especificada, I21.A1 infarto tipo 2 e I20.0 angina inestable.",
+      "referencia": "Caso tipo examen · tabla de referencia CIE-10-ES 2026 · T5 · Aparato circulatorio",
+      "pistas": [
+        "Sin elevación del ST.",
+        "Es un infarto, no una angina.",
+        "I21.3 es con elevación del ST."
+      ],
+      "media": [],
+      "version": 1,
+      "estado": "publicada"
+    },
+    {
+      "id": 826,
+      "tema_id": 79,
+      "tipo": "code",
+      "dificultad": 3,
+      "enunciado": "Caso clínico: Mujer de 66 años con palpitaciones recurrentes. El ECG muestra fibrilación auricular que revierte espontáneamente en menos de 7 días. Diagnóstico: fibrilación auricular paroxística. Indica el código más apropiado. (En modo test, marca la opción más correcta.)",
+      "explicacion": "Correcta: Fibrilación paroxística auricular (I48.0). Fibrilación auricular paroxística: I48.0. I48.91 es no especificada, I48.19 otra persistente e I48.21 permanente.",
+      "referencia": "Caso tipo examen · tabla de referencia CIE-10-ES 2026 · T5 · Aparato circulatorio",
+      "pistas": [
+        "El tipo de FA está documentado.",
+        "Paroxística revierte sola.",
+        "Persistente y permanente son otros códigos."
+      ],
+      "media": [],
+      "version": 1,
+      "estado": "publicada"
+    },
+    {
+      "id": 827,
+      "tema_id": 79,
+      "tipo": "code",
+      "dificultad": 3,
+      "enunciado": "Caso clínico: Varón de 72 años, hipertenso de larga evolución, que ingresa por insuficiencia cardiaca descompensada. No se especifica otra causa de la insuficiencia. Indica el diagnóstico principal (DP) y los secundarios (DS) en el orden correcto. (En modo test, marca la opción más correcta.)",
+      "explicacion": "Correcta: Enfermedad cardíaca hipertensiva con insuficiencia cardiaca (I11.0) + Insuficiencia cardiaca, no especificada (I50.9). Hipertensión con insuficiencia cardiaca: se asigna I11.0 (enfermedad cardiaca hipertensiva con insuficiencia cardiaca) y después I50.9 para especificar la insuficiencia. I10 no recoge la afectación cardiaca e I11.9 es la cardiopatía sin insuficiencia.",
+      "referencia": "Caso tipo examen · tabla de referencia CIE-10-ES 2026 · T5 · Aparato circulatorio",
+      "pistas": [
+        "Hipertensión con insuficiencia cardiaca se presume relacionada.",
+        "Hay código combinado de cardiopatía hipertensiva con insuficiencia cardiaca.",
+        "El código del tipo de insuficiencia cardiaca se añade después."
+      ],
+      "media": [],
+      "version": 1,
+      "estado": "publicada"
+    },
+    {
+      "id": 828,
+      "tema_id": 79,
+      "tipo": "code",
+      "dificultad": 3,
+      "enunciado": "Caso clínico: Mujer de 74 años con hemiparesia derecha súbita. La TC cerebral confirma un infarto isquémico, sin más especificación de arteria ni mecanismo. Indica el código más apropiado. (En modo test, marca la opción más correcta.)",
+      "explicacion": "Correcta: Infarto cerebral, no especificado (I63.9). Infarto cerebral, no especificado: I63.9. I61.9 e I62.9 son hemorragias y G45.9 un accidente isquémico transitorio.",
+      "referencia": "Caso tipo examen · tabla de referencia CIE-10-ES 2026 · T5 · Aparato circulatorio",
+      "pistas": [
+        "Es isquémico, no hemorrágico.",
+        "La TC confirma infarto establecido.",
+        "El accidente isquémico transitorio no deja lesión."
+      ],
+      "media": [],
+      "version": 1,
+      "estado": "publicada"
+    },
+    {
+      "id": 829,
+      "tema_id": 79,
+      "tipo": "code",
+      "dificultad": 3,
+      "enunciado": "Caso clínico: Varón de 58 años con dolor y edema en la pierna izquierda. La ecografía Doppler confirma trombosis venosa profunda aguda de la vena femoral izquierda. Indica el código más apropiado. (En modo test, marca la opción más correcta.)",
+      "explicacion": "Correcta: Embolia y trombosis agudas de vena femoral izquierda (I82.412). Embolia y trombosis agudas de vena femoral izquierda: I82.412. I82.411 es la derecha, I82.402 y I82.409 son venas profundas no especificadas.",
+      "referencia": "Caso tipo examen · tabla de referencia CIE-10-ES 2026 · T5 · Aparato circulatorio",
+      "pistas": [
+        "Mira el lado y la vena.",
+        "La vena está identificada: femoral.",
+        "Las venas «no especificadas» son otros códigos."
+      ],
+      "media": [],
+      "version": 1,
+      "estado": "publicada"
+    },
+    {
+      "id": 830,
+      "tema_id": 79,
+      "tipo": "code",
+      "dificultad": 3,
+      "enunciado": "Caso clínico: Mujer de 63 años con dolor torácico en reposo de reciente aparición, cada vez más frecuente. Troponinas normales y ECG sin cambios. Diagnóstico: angina inestable. Indica el código más apropiado. (En modo test, marca la opción más correcta.)",
+      "explicacion": "Correcta: Angina inestable (I20.0). Angina inestable: I20.0. I20.9 es no especificada, I21.4 un infarto y I25.10 enfermedad coronaria sin angina.",
+      "referencia": "Caso tipo examen · tabla de referencia CIE-10-ES 2026 · T5 · Aparato circulatorio",
+      "pistas": [
+        "No hay necrosis miocárdica.",
+        "La angina es inestable.",
+        "Evita los códigos no especificados."
+      ],
+      "media": [],
+      "version": 1,
+      "estado": "publicada"
+    },
+    {
+      "id": 831,
+      "tema_id": 80,
+      "tipo": "code",
+      "dificultad": 3,
+      "enunciado": "Caso clínico: Varón de 72 años con fiebre, tos y condensación lobar. El cultivo de esputo es positivo a Streptococcus pneumoniae. Indica el código más apropiado. (En modo test, marca la opción más correcta.)",
+      "explicacion": "Correcta: Neumonía por Streptococcus pneumoniae (J13). Neumonía por Streptococcus pneumoniae: J13. J18.9, J15.9 y J12.9 no especifican el agente o son de otro tipo.",
+      "referencia": "Caso tipo examen · tabla de referencia CIE-10-ES 2026 · T6 · Aparato respiratorio",
+      "pistas": [
+        "El microorganismo está identificado.",
+        "Busca por el agente, no por «neumonía lobar».",
+        "J18.9 es sin microorganismo."
+      ],
+      "media": [],
+      "version": 1,
+      "estado": "publicada"
+    },
+    {
+      "id": 832,
+      "tema_id": 80,
+      "tipo": "code",
+      "dificultad": 3,
+      "enunciado": "Caso clínico: Varón de 69 años con EPOC conocida que acude por aumento de la disnea y de la expectoración, sin datos de infección. Diagnóstico: reagudización de EPOC. Indica el código más apropiado. (En modo test, marca la opción más correcta.)",
+      "explicacion": "Correcta: Enfermedad pulmonar obstructiva crónica con exacerbación (aguda) (J44.1). EPOC con exacerbación (aguda): J44.1. J44.0 exige infección aguda de vías respiratorias inferiores, J44.9 es sin complicación y J45.901 es asma.",
+      "referencia": "Caso tipo examen · tabla de referencia CIE-10-ES 2026 · T6 · Aparato respiratorio",
+      "pistas": [
+        "Exacerbación no es lo mismo que infección.",
+        "J44.0 es con infección aguda.",
+        "Mira J44."
+      ],
+      "media": [],
+      "version": 1,
+      "estado": "publicada"
+    },
+    {
+      "id": 833,
+      "tema_id": 80,
+      "tipo": "code",
+      "dificultad": 3,
+      "enunciado": "Caso clínico: Niña de 9 años con asma persistente moderada que acude a urgencias con crisis de disnea y sibilancias. Diagnóstico: exacerbación aguda del asma. Indica el código más apropiado. (En modo test, marca la opción más correcta.)",
+      "explicacion": "Correcta: Asma persistente moderada con exacerbación (aguda) (J45.41). Asma persistente moderada con exacerbación (aguda): J45.41. J45.40 sin complicaciones, J45.901 asma no especificada con exacerbación y J45.51 persistente grave.",
+      "referencia": "Caso tipo examen · tabla de referencia CIE-10-ES 2026 · T6 · Aparato respiratorio",
+      "pistas": [
+        "Es persistente moderada.",
+        "Hay exacerbación.",
+        "Compara la gravedad: moderada frente a grave."
+      ],
+      "media": [],
+      "version": 1,
+      "estado": "publicada"
+    },
+    {
+      "id": 834,
+      "tema_id": 80,
+      "tipo": "code",
+      "dificultad": 3,
+      "enunciado": "Caso clínico: Varón de 19 años, alto y delgado, previamente sano, con dolor pleurítico súbito. La radiografía muestra neumotórax. No hay traumatismo ni enfermedad pulmonar previa. Indica el código más apropiado. (En modo test, marca la opción más correcta.)",
+      "explicacion": "Correcta: Neumotórax espontáneo primario (J93.11). Neumotórax espontáneo primario: J93.11. J93.12 sería secundario a una enfermedad pulmonar, J93.83 otro neumotórax y J93.9 no especificado.",
+      "referencia": "Caso tipo examen · tabla de referencia CIE-10-ES 2026 · T6 · Aparato respiratorio",
+      "pistas": [
+        "No hay traumatismo.",
+        "No hay enfermedad pulmonar de base: es primario.",
+        "J93.12 es secundario."
+      ],
+      "media": [],
+      "version": 1,
+      "estado": "publicada"
+    },
+    {
+      "id": 835,
+      "tema_id": 80,
+      "tipo": "code",
+      "dificultad": 3,
+      "enunciado": "Caso clínico: Varón de 75 años con neumonía grave. La gasometría muestra PaO2 de 52 mmHg y PaCO2 normal. Diagnóstico: insuficiencia respiratoria aguda hipoxémica. Indica el código más apropiado. (En modo test, marca la opción más correcta.)",
+      "explicacion": "Correcta: Insuficiencia respiratoria aguda con hipoxia (J96.01). Insuficiencia respiratoria aguda con hipoxia: J96.01. J96.00 no especifica hipoxia ni hipercapnia, J96.11 es crónica con hipoxia y J96.21 aguda y crónica.",
+      "referencia": "Caso tipo examen · tabla de referencia CIE-10-ES 2026 · T6 · Aparato respiratorio",
+      "pistas": [
+        "Es aguda y con hipoxia.",
+        "La hipercapnia no está presente.",
+        "Crónica es otra subcategoría."
+      ],
+      "media": [],
+      "version": 1,
+      "estado": "publicada"
+    },
+    {
+      "id": 836,
+      "tema_id": 80,
+      "tipo": "code",
+      "dificultad": 3,
+      "enunciado": "Caso clínico: Mujer de 48 años con disnea súbita. El angio-TC muestra un émbolo en silla de montar en la bifurcación de la arteria pulmonar, sin signos de cor pulmonale agudo. Indica el código más apropiado. (En modo test, marca la opción más correcta.)",
+      "explicacion": "Correcta: Émbolo en silla de montar de arteria pulmonar sin cor pulmonale agudo (I26.92). Émbolo en silla de montar de arteria pulmonar sin cor pulmonale agudo: I26.92. I26.02 sería con cor pulmonale agudo, I26.99 otra embolia y I26.94 émbolos subsegmentarios múltiples.",
+      "referencia": "Caso tipo examen · tabla de referencia CIE-10-ES 2026 · T6 · Aparato respiratorio",
+      "pistas": [
+        "El émbolo en silla de montar tiene código propio.",
+        "No hay cor pulmonale agudo.",
+        "Mira I26.9-."
+      ],
+      "media": [],
+      "version": 1,
+      "estado": "publicada"
+    },
+    {
+      "id": 837,
+      "tema_id": 80,
+      "tipo": "code",
+      "dificultad": 3,
+      "enunciado": "Caso clínico: Mujer de 60 años con disnea progresiva. La radiografía muestra un derrame pleural derecho sin etiología filiada. Indica el código más apropiado. (En modo test, marca la opción más correcta.)",
+      "explicacion": "Correcta: Derrame pleural, no clasificable bajo otro concepto (J90). Derrame pleural, no clasificable bajo otro concepto: J90. J91.0 es maligno, J94.2 hemotórax y J86.9 piotórax sin fístula.",
+      "referencia": "Caso tipo examen · tabla de referencia CIE-10-ES 2026 · T6 · Aparato respiratorio",
+      "pistas": [
+        "No consta causa ni malignidad.",
+        "Hemotórax es sangre; piotórax es pus.",
+        "Busca derrame pleural NEOM."
+      ],
+      "media": [],
+      "version": 1,
+      "estado": "publicada"
+    },
+    {
+      "id": 838,
+      "tema_id": 80,
+      "tipo": "code",
+      "dificultad": 3,
+      "enunciado": "Caso clínico: Lactante de 4 meses con rinorrea, taquipnea y sibilancias. La PCR nasofaríngea es positiva a virus respiratorio sincitial. Diagnóstico: bronquiolitis aguda. Indica el código más apropiado. (En modo test, marca la opción más correcta.)",
+      "explicacion": "Correcta: Bronquiolitis aguda por virus sincitial respiratorio (J21.0). Bronquiolitis aguda por virus sincitial respiratorio: J21.0. J20.5 es bronquitis, J21.9 bronquiolitis no especificada y J12.1 neumonía por VRS.",
+      "referencia": "Caso tipo examen · tabla de referencia CIE-10-ES 2026 · T6 · Aparato respiratorio",
+      "pistas": [
+        "Es bronquiolitis, no bronquitis ni neumonía.",
+        "El virus está identificado.",
+        "J21.9 no especifica el agente."
+      ],
+      "media": [],
+      "version": 1,
+      "estado": "publicada"
+    },
+    {
+      "id": 839,
+      "tema_id": 81,
+      "tipo": "code",
+      "dificultad": 3,
+      "enunciado": "Caso clínico: Mujer de 26 años con dolor en fosa ilíaca derecha. En la cirugía se observa apendicitis aguda con peritonitis generalizada, sin perforación ni absceso. Indica el código más apropiado. (En modo test, marca la opción más correcta.)",
+      "explicacion": "Correcta: Apendicitis aguda con peritonitis generalizada, sin perforación ni absceso (K35.200). Apendicitis aguda con peritonitis generalizada, sin perforación ni absceso: K35.200. K35.30 es peritonitis localizada, K35.80 no especificada y K35.201 con perforación.",
+      "referencia": "Caso tipo examen · tabla de referencia CIE-10-ES 2026 · T7 · Aparato digestivo",
+      "pistas": [
+        "Mira si la peritonitis es generalizada o localizada.",
+        "No hay perforación ni absceso.",
+        "K35.2- necesita 6.º carácter."
+      ],
+      "media": [],
+      "version": 1,
+      "estado": "publicada"
+    },
+    {
+      "id": 840,
+      "tema_id": 81,
+      "tipo": "code",
+      "dificultad": 3,
+      "enunciado": "Caso clínico: Varón de 55 años con tumoración inguinal derecha reductible. Diagnóstico: hernia inguinal unilateral sin obstrucción ni gangrena, primera vez. Indica el código más apropiado. (En modo test, marca la opción más correcta.)",
+      "explicacion": "Correcta: Hernia inguinal unilateral, sin obstrucción ni gangrena, no especificada como recidivada (K40.90). Hernia inguinal unilateral sin obstrucción ni gangrena, no especificada como recidivada: K40.90. K40.30 es con obstrucción, K40.20 bilateral y K41.90 femoral.",
+      "referencia": "Caso tipo examen · tabla de referencia CIE-10-ES 2026 · T7 · Aparato digestivo",
+      "pistas": [
+        "Es unilateral y no complicada.",
+        "No es recidivada.",
+        "Inguinal, no femoral."
+      ],
+      "media": [],
+      "version": 1,
+      "estado": "publicada"
+    },
+    {
+      "id": 841,
+      "tema_id": 81,
+      "tipo": "code",
+      "dificultad": 3,
+      "enunciado": "Caso clínico: Mujer de 48 años con dolor en hipocondrio derecho y fiebre. La ecografía muestra colelitiasis con colecistitis aguda, sin obstrucción del conducto cístico. Indica el código más apropiado. (En modo test, marca la opción más correcta.)",
+      "explicacion": "Correcta: Cálculo de vesícula biliar con colecistitis aguda sin obstrucción (K80.00). Cálculo de vesícula biliar con colecistitis aguda sin obstrucción: K80.00. K80.01 sería con obstrucción, K81.0 colecistitis sin cálculo y K80.20 cálculo sin colecistitis.",
+      "referencia": "Caso tipo examen · tabla de referencia CIE-10-ES 2026 · T7 · Aparato digestivo",
+      "pistas": [
+        "Hay cálculo y colecistitis aguda a la vez.",
+        "No hay obstrucción.",
+        "Existe código combinado."
+      ],
+      "media": [],
+      "version": 1,
+      "estado": "publicada"
+    },
+    {
+      "id": 842,
+      "tema_id": 81,
+      "tipo": "code",
+      "dificultad": 3,
+      "enunciado": "Caso clínico: Varón de 28 años con diarrea crónica y dolor abdominal. La colonoscopia y la histología confirman enfermedad de Crohn de intestino delgado, sin complicaciones. Indica el código más apropiado. (En modo test, marca la opción más correcta.)",
+      "explicacion": "Correcta: Enfermedad de Crohn de intestino delgado sin complicaciones (K50.00). Enfermedad de Crohn de intestino delgado sin complicaciones: K50.00. K50.10 es intestino grueso, K50.80 ambos y K51.90 colitis ulcerosa.",
+      "referencia": "Caso tipo examen · tabla de referencia CIE-10-ES 2026 · T7 · Aparato digestivo",
+      "pistas": [
+        "Crohn, no colitis ulcerosa.",
+        "Localización: intestino delgado.",
+        "Sin complicaciones."
+      ],
+      "media": [],
+      "version": 1,
+      "estado": "publicada"
+    },
+    {
+      "id": 843,
+      "tema_id": 81,
+      "tipo": "code",
+      "dificultad": 3,
+      "enunciado": "Caso clínico: Mujer de 35 años con diarrea sanguinolenta. La colonoscopia muestra colitis ulcerosa limitada al colon izquierdo (distal), sin complicaciones. Indica el código más apropiado. (En modo test, marca la opción más correcta.)",
+      "explicacion": "Correcta: Colitis del lado izquierdo sin complicaciones (K51.50). Colitis ulcerosa del lado izquierdo sin complicaciones: K51.50. K51.20 es proctitis, K51.80 otros tipos y K51.90 no especificada.",
+      "referencia": "Caso tipo examen · tabla de referencia CIE-10-ES 2026 · T7 · Aparato digestivo",
+      "pistas": [
+        "La extensión está documentada.",
+        "No es solo proctitis.",
+        "Busca «del lado izquierdo»."
+      ],
+      "media": [],
+      "version": 1,
+      "estado": "publicada"
+    },
+    {
+      "id": 844,
+      "tema_id": 81,
+      "tipo": "code",
+      "dificultad": 3,
+      "enunciado": "Caso clínico: Varón de 60 años con melenas. La endoscopia muestra una úlcera duodenal aguda con sangrado activo. Indica el código más apropiado. (En modo test, marca la opción más correcta.)",
+      "explicacion": "Correcta: Úlcera duodenal aguda con hemorragia (K26.0). Úlcera duodenal aguda con hemorragia: K26.0. K26.4 es crónica o no especificada con hemorragia, K26.9 sin hemorragia ni perforación y K92.2 hemorragia gastrointestinal no especificada.",
+      "referencia": "Caso tipo examen · tabla de referencia CIE-10-ES 2026 · T7 · Aparato digestivo",
+      "pistas": [
+        "La úlcera es aguda.",
+        "Hay hemorragia.",
+        "K92.2 es una hemorragia inespecífica."
+      ],
+      "media": [],
+      "version": 1,
+      "estado": "publicada"
+    },
+    {
+      "id": 845,
+      "tema_id": 81,
+      "tipo": "code",
+      "dificultad": 3,
+      "enunciado": "Caso clínico: Mujer de 50 años con dolor epigástrico irradiado a la espalda y lipasa elevada. La ecografía muestra litiasis biliar. Diagnóstico: pancreatitis aguda biliar sin necrosis ni infección. Indica el código más apropiado. (En modo test, marca la opción más correcta.)",
+      "explicacion": "Correcta: Pancreatitis aguda biliar sin necrosis ni infección (K85.10). Pancreatitis aguda biliar sin necrosis ni infección: K85.10. K85.00 es idiopática, K85.20 inducida por alcohol y K85.90 no especificada.",
+      "referencia": "Caso tipo examen · tabla de referencia CIE-10-ES 2026 · T7 · Aparato digestivo",
+      "pistas": [
+        "La causa es biliar.",
+        "Sin necrosis ni infección.",
+        "Mira K85.1-."
+      ],
+      "media": [],
+      "version": 1,
+      "estado": "publicada"
+    },
+    {
+      "id": 846,
+      "tema_id": 81,
+      "tipo": "code",
+      "dificultad": 3,
+      "enunciado": "Caso clínico: Varón de 57 años con alcoholismo crónico, ictericia y ascitis. Diagnóstico: cirrosis alcohólica con ascitis. Indica el código más apropiado. (En modo test, marca la opción más correcta.)",
+      "explicacion": "Correcta: Cirrosis alcohólica de hígado con ascitis (K70.31). Cirrosis alcohólica de hígado con ascitis: K70.31. K70.30 sería sin ascitis, K74.60 cirrosis no especificada y K70.0 hígado graso alcohólico.",
+      "referencia": "Caso tipo examen · tabla de referencia CIE-10-ES 2026 · T7 · Aparato digestivo",
+      "pistas": [
+        "La causa es alcohólica.",
+        "Hay ascitis.",
+        "K70.0 es hígado graso."
+      ],
+      "media": [],
+      "version": 1,
+      "estado": "publicada"
+    },
+    {
+      "id": 847,
+      "tema_id": 81,
+      "tipo": "code",
+      "dificultad": 3,
+      "enunciado": "Caso clínico: Mujer de 68 años con dolor en fosa ilíaca izquierda y fiebre. La TC confirma diverticulitis aguda del colon sin perforación, absceso ni hemorragia. Indica el código más apropiado. (En modo test, marca la opción más correcta.)",
+      "explicacion": "Correcta: Diverticulitis de colon sin perforación ni absceso, sin hemorragia (K57.32). Diverticulitis de colon sin perforación ni absceso, sin hemorragia: K57.32. K57.30 es diverticulosis, K57.20 diverticulitis con perforación y absceso y K57.92 intestino no especificado.",
+      "referencia": "Caso tipo examen · tabla de referencia CIE-10-ES 2026 · T7 · Aparato digestivo",
+      "pistas": [
+        "Es diverticulitis, no diverticulosis.",
+        "Sin perforación ni absceso.",
+        "La localización es el colon."
+      ],
+      "media": [],
+      "version": 1,
+      "estado": "publicada"
+    },
+    {
+      "id": 848,
+      "tema_id": 81,
+      "tipo": "code",
+      "dificultad": 3,
+      "enunciado": "Caso clínico: Varón de 45 años con pirosis crónica. La endoscopia muestra esofagitis péptica por reflujo, sin hemorragia. Indica el código más apropiado. (En modo test, marca la opción más correcta.)",
+      "explicacion": "Correcta: Enfermedad por reflujo gastroesofágico con esofagitis, sin hemorragia (K21.00). Enfermedad por reflujo gastroesofágico con esofagitis, sin hemorragia: K21.00. K21.9 es sin esofagitis, K20.90 esofagitis no especificada sin hemorragia y K22.10 úlcera de esófago.",
+      "referencia": "Caso tipo examen · tabla de referencia CIE-10-ES 2026 · T7 · Aparato digestivo",
+      "pistas": [
+        "Hay esofagitis.",
+        "Es por reflujo.",
+        "Sin hemorragia."
+      ],
+      "media": [],
+      "version": 1,
+      "estado": "publicada"
+    },
+    {
+      "id": 849,
+      "tema_id": 82,
+      "tipo": "code",
+      "dificultad": 3,
+      "enunciado": "Caso clínico: Varón de 63 años, fumador activo con dependencia de nicotina (cigarrillos), que ingresa por edema agudo de pulmón no cardiogénico. Indica el diagnóstico principal (DP) y los secundarios (DS) en el orden correcto. (En modo test, marca la opción más correcta.)",
+      "explicacion": "Correcta: Edema agudo de pulmón (J81.0) + Dependencia de nicotina, cigarrillos, sin complicaciones (F17.210). La nota de J81 indica «utilice código adicional» para identificar la dependencia del tabaco (F17.-): primero el edema agudo de pulmón (J81.0) y después la dependencia de nicotina. J81.1 es crónico y J68.1 químico.",
+      "referencia": "Caso a partir de las capturas de eCIE-Maps (lista tabular CIE-10-ES 2026) · J81 · J80-J84",
+      "pistas": [
+        "La categoría J81 pide un código adicional para el tabaco.",
+        "El edema es agudo, no crónico.",
+        "No hay inhalación de sustancias químicas."
+      ],
+      "media": [],
+      "version": 1,
+      "estado": "publicada"
+    },
+    {
+      "id": 850,
+      "tema_id": 82,
+      "tipo": "code",
+      "dificultad": 3,
+      "enunciado": "Caso clínico: Varón de 74 años con edema agudo de pulmón por insuficiencia ventricular izquierda. Indica el código más apropiado. (En modo test, marca la opción más correcta.)",
+      "explicacion": "Correcta: Insuficiencia ventricular izquierda, no especificada (I50.1). J81 tiene un Excluye 1 para el edema pulmonar con insuficiencia cardiaca o enfermedad cardiaca (I50.1): se codifica como insuficiencia ventricular izquierda, no como J81.",
+      "referencia": "Caso a partir de las capturas de eCIE-Maps (lista tabular CIE-10-ES 2026) · J81 · J80-J84",
+      "pistas": [
+        "Mira los Excluye 1 de J81.",
+        "El edema tiene causa cardiaca.",
+        "La insuficiencia ventricular izquierda tiene su propio código."
+      ],
+      "media": [],
+      "version": 1,
+      "estado": "publicada"
+    },
+    {
+      "id": 851,
+      "tema_id": 82,
+      "tipo": "code",
+      "dificultad": 3,
+      "enunciado": "Caso clínico: Trabajador de una piscina con disnea tras inhalar vapores de cloro; diagnóstico: edema pulmonar químico. Indica el código más apropiado. (En modo test, marca la opción más correcta.)",
+      "explicacion": "Correcta: Edema pulmonar debido a productos químicos, gases, humos y vapores (J68.1). J81 excluye el edema pulmonar (agudo) químico, que se codifica en J68.1 (edema pulmonar debido a productos químicos, gases, humos y vapores).",
+      "referencia": "Caso a partir de las capturas de eCIE-Maps (lista tabular CIE-10-ES 2026) · J81 · J80-J84",
+      "pistas": [
+        "El agente externo es una sustancia química.",
+        "J81 excluye el edema pulmonar químico.",
+        "Busca en enfermedades por agentes externos (J60-J70)."
+      ],
+      "media": [],
+      "version": 1,
+      "estado": "publicada"
+    },
+    {
+      "id": 852,
+      "tema_id": 82,
+      "tipo": "code",
+      "dificultad": 3,
+      "enunciado": "Caso clínico: Anciana encamada con crepitantes bibasales y condensación en zonas declives; diagnóstico: neumonía hipostática. Indica el código más apropiado. (En modo test, marca la opción más correcta.)",
+      "explicacion": "Correcta: Neumonía hipostática, microorganismo no especificado (J18.2). J81 excluye la neumonía hipostática y la pasiva, que van en J18.2. J18.9 sería neumonía sin especificar y J18.1 lobar.",
+      "referencia": "Caso a partir de las capturas de eCIE-Maps (lista tabular CIE-10-ES 2026) · J81 · J80-J84",
+      "pistas": [
+        "Excluye 1 de J81: neumonía hipostática o pasiva.",
+        "Es una neumonía, no un edema.",
+        "Tiene código propio."
+      ],
+      "media": [],
+      "version": 1,
+      "estado": "publicada"
+    },
+    {
+      "id": 853,
+      "tema_id": 82,
+      "tipo": "code",
+      "dificultad": 3,
+      "enunciado": "Caso clínico: Varón de 55 años que desarrolla un síndrome de distrés respiratorio agudo del adulto tras una neumonía grave. Indica el código más apropiado. (En modo test, marca la opción más correcta.)",
+      "explicacion": "Correcta: Síndrome de dificultad respiratoria [distrés respiratorio] (J80). Síndrome de dificultad respiratoria [distrés respiratorio] del adulto: J80. J80 excluye el distrés del recién nacido (P22.0).",
+      "referencia": "Caso a partir de las capturas de eCIE-Maps (lista tabular CIE-10-ES 2026) · J81 · J80-J84",
+      "pistas": [
+        "No es un recién nacido.",
+        "Existe código específico para el distrés respiratorio.",
+        "J81 es edema pulmonar."
+      ],
+      "media": [],
+      "version": 1,
+      "estado": "publicada"
+    },
+    {
+      "id": 854,
+      "tema_id": 82,
+      "tipo": "code",
+      "dificultad": 3,
+      "enunciado": "Caso clínico: Mujer de 30 años con diarrea y vómitos tras una comida en grupo. El coprocultivo es positivo a Salmonella enteritidis. Indica el código más apropiado. (En modo test, marca la opción más correcta.)",
+      "explicacion": "Correcta: Enteritis debida a Salmonella (A02.0). Enteritis (salmonelosis) debida a Salmonella: A02.0. A02.9 es infección no especificada, A02.1 sepsis y A09 gastroenteritis infecciosa sin agente.",
+      "referencia": "Caso a partir de las capturas de eCIE-Maps (lista tabular CIE-10-ES 2026) · A02 · Salmonella",
+      "pistas": [
+        "La infección es intestinal.",
+        "El agente está identificado.",
+        "Sepsis o infección localizada serían otros códigos."
+      ],
+      "media": [],
+      "version": 1,
+      "estado": "publicada"
+    },
+    {
+      "id": 855,
+      "tema_id": 82,
+      "tipo": "code",
+      "dificultad": 3,
+      "enunciado": "Caso clínico: Varón de 68 años con fiebre alta y shock; los hemocultivos aíslan Salmonella (no typhi). Indica el código más apropiado. (En modo test, marca la opción más correcta.)",
+      "explicacion": "Correcta: Sepsis debida a Salmonella (A02.1). Sepsis debida a Salmonella: A02.1. A02.0 es la enteritis, A02.29 otra infección localizada y A41.9 sepsis sin agente.",
+      "referencia": "Caso a partir de las capturas de eCIE-Maps (lista tabular CIE-10-ES 2026) · A02 · Salmonella",
+      "pistas": [
+        "Hay bacteriemia con repercusión sistémica.",
+        "El agente está identificado: Salmonella.",
+        "No uses A41.9 si hay agente."
+      ],
+      "media": [],
+      "version": 1,
+      "estado": "publicada"
+    },
+    {
+      "id": 856,
+      "tema_id": 82,
+      "tipo": "code",
+      "dificultad": 3,
+      "enunciado": "Caso clínico: Niño de 7 años con anemia falciforme que presenta dolor y fiebre; el cultivo óseo aísla Salmonella. Diagnóstico: osteomielitis por Salmonella. Indica el código más apropiado. (En modo test, marca la opción más correcta.)",
+      "explicacion": "Correcta: Osteomielitis por Salmonella (A02.24). Infecciones localizadas debidas a Salmonella (A02.2-): osteomielitis por Salmonella, A02.24. A02.20 es localizada no especificada y A02.29 con otra infección localizada.",
+      "referencia": "Caso a partir de las capturas de eCIE-Maps (lista tabular CIE-10-ES 2026) · A02 · Salmonella",
+      "pistas": [
+        "La infección es localizada.",
+        "Busca la localización: hueso.",
+        "A02.2- se divide por órgano."
+      ],
+      "media": [],
+      "version": 1,
+      "estado": "publicada"
+    },
+    {
+      "id": 857,
+      "tema_id": 82,
+      "tipo": "code",
+      "dificultad": 3,
+      "enunciado": "Caso clínico: Lactante de 3 meses con fiebre y rigidez de nuca; el LCR crece Salmonella. Diagnóstico: meningitis por Salmonella. Indica el código más apropiado. (En modo test, marca la opción más correcta.)",
+      "explicacion": "Correcta: Meningitis por Salmonella (A02.21). Meningitis por Salmonella: A02.21. A02.20 sería localizada no especificada, A02.29 otra localización y A02.1 sepsis.",
+      "referencia": "Caso a partir de las capturas de eCIE-Maps (lista tabular CIE-10-ES 2026) · A02 · Salmonella",
+      "pistas": [
+        "La localización es el sistema nervioso.",
+        "No es sepsis.",
+        "Mira A02.2-."
+      ],
+      "media": [],
+      "version": 1,
+      "estado": "publicada"
+    },
+    {
+      "id": 858,
+      "tema_id": 82,
+      "tipo": "code",
+      "dificultad": 3,
+      "enunciado": "Caso clínico: Ganadero con fiebre ondulante, sudoración nocturna y artralgias. Serología positiva a Brucella melitensis. Indica el código más apropiado. (En modo test, marca la opción más correcta.)",
+      "explicacion": "Correcta: Brucelosis debida a Brucella melitensis (A23.0). Brucelosis debida a Brucella melitensis: A23.0 (la fiebre de Malta, mediterránea u ondulante se incluyen en A23). A23.9 es no especificada y A23.1 por B. abortus.",
+      "referencia": "Caso a partir de las capturas de eCIE-Maps (lista tabular CIE-10-ES 2026) · A20-A28 · Zoonosis",
+      "pistas": [
+        "La fiebre ondulante es brucelosis.",
+        "La especie está identificada.",
+        "Compara A23.0 con A23.1."
+      ],
+      "media": [],
+      "version": 1,
+      "estado": "publicada"
+    },
+    {
+      "id": 859,
+      "tema_id": 82,
+      "tipo": "code",
+      "dificultad": 3,
+      "enunciado": "Caso clínico: Veterinario con ictericia, fiebre, hemorragias y fallo renal tras contacto con aguas contaminadas. Diagnóstico: leptospirosis icterohemorrágica (enfermedad de Weil). Indica el código más apropiado. (En modo test, marca la opción más correcta.)",
+      "explicacion": "Correcta: Leptospirosis icterohemorrágica (A27.0). Leptospirosis icterohemorrágica: A27.0. A27.9 es no especificada, A27.89 otras formas y A28.9 zoonosis bacteriana no especificada.",
+      "referencia": "Caso a partir de las capturas de eCIE-Maps (lista tabular CIE-10-ES 2026) · A20-A28 · Zoonosis",
+      "pistas": [
+        "La forma clínica está documentada.",
+        "No uses la forma no especificada.",
+        "Mira A27."
+      ],
+      "media": [],
+      "version": 1,
+      "estado": "publicada"
+    },
+    {
+      "id": 860,
+      "tema_id": 82,
+      "tipo": "code",
+      "dificultad": 3,
+      "enunciado": "Caso clínico: Mujer de 40 años con celulitis en la mano a las pocas horas de una mordedura de gato; el cultivo aísla Pasteurella multocida (pasteurelosis). Indica el código más apropiado. (En modo test, marca la opción más correcta.)",
+      "explicacion": "Correcta: Pasteurelosis (A28.0). Pasteurelosis: A28.0. A28.8 es otra zoonosis especificada, A28.9 no especificada y A27.9 leptospirosis.",
+      "referencia": "Caso a partir de las capturas de eCIE-Maps (lista tabular CIE-10-ES 2026) · A20-A28 · Zoonosis",
+      "pistas": [
+        "La enfermedad tiene nombre propio.",
+        "Está en otras zoonosis bacterianas.",
+        "No uses «no especificada»."
+      ],
+      "media": [],
+      "version": 1,
+      "estado": "publicada"
+    },
+    {
+      "id": 861,
+      "tema_id": 82,
+      "tipo": "code",
+      "dificultad": 3,
+      "enunciado": "Caso clínico: Joven de 22 años con fiebre, adenopatías y faringitis por citomegalovirus que presenta además meningitis. Indica el código más apropiado. (En modo test, marca la opción más correcta.)",
+      "explicacion": "Correcta: Mononucleosis por citomegalovirus con meningitis (B27.12). B25 (enfermedad por citomegalovirus) tiene un Excluye 1 para la mononucleosis por CMV (B27.1-): mononucleosis por citomegalovirus con meningitis, B27.12. B27.02 es por gammaherpesvirus y B27.92 no especificada.",
+      "referencia": "Caso a partir de las capturas de eCIE-Maps (lista tabular CIE-10-ES 2026) · B25-B34 · Virus",
+      "pistas": [
+        "El cuadro es mononucleósico.",
+        "B25 excluye la mononucleosis por CMV.",
+        "Hay una complicación concreta: meningitis."
+      ],
+      "media": [],
+      "version": 1,
+      "estado": "publicada"
+    },
+    {
+      "id": 862,
+      "tema_id": 82,
+      "tipo": "code",
+      "dificultad": 3,
+      "enunciado": "Caso clínico: Adolescente con mononucleosis por virus de Epstein-Barr que desarrolla debilidad y parestesias en ambas piernas; se diagnostica polineuropatía asociada. Indica el código más apropiado. (En modo test, marca la opción más correcta.)",
+      "explicacion": "Correcta: Mononucleosis por gammaherpesvirus con polineuropatía (B27.01). Mononucleosis por gammaherpesvirus (Epstein-Barr) con polineuropatía: B27.01. B27.11 es por CMV, B27.81 otra mononucleosis y B27.91 no especificada.",
+      "referencia": "Caso a partir de las capturas de eCIE-Maps (lista tabular CIE-10-ES 2026) · B25-B34 · Virus",
+      "pistas": [
+        "El virus es de Epstein-Barr (gammaherpesvirus).",
+        "Hay polineuropatía.",
+        "Mira B27.0-."
+      ],
+      "media": [],
+      "version": 1,
+      "estado": "publicada"
+    },
+    {
+      "id": 863,
+      "tema_id": 82,
+      "tipo": "code",
+      "dificultad": 3,
+      "enunciado": "Caso clínico: Niño de 9 años con parotiditis epidémica (paperas) que desarrolla orquitis. Indica el código más apropiado. (En modo test, marca la opción más correcta.)",
+      "explicacion": "Correcta: Orquitis por paperas (B26.0). Orquitis por paperas: B26.0. B26.9 es parotiditis sin complicaciones, B26.89 otras complicaciones y B26.1 meningitis.",
+      "referencia": "Caso a partir de las capturas de eCIE-Maps (lista tabular CIE-10-ES 2026) · B25-B34 · Virus",
+      "pistas": [
+        "La complicación es testicular.",
+        "Sin complicación sería B26.9.",
+        "Mira B26.-."
+      ],
+      "media": [],
+      "version": 1,
+      "estado": "publicada"
+    },
+    {
+      "id": 864,
+      "tema_id": 82,
+      "tipo": "code",
+      "dificultad": 3,
+      "enunciado": "Caso clínico: Niña de 6 años con conjuntivitis folicular aguda por adenovirus confirmada por PCR. Indica el código más apropiado. (En modo test, marca la opción más correcta.)",
+      "explicacion": "Correcta: Conjuntivitis por adenovirus (B30.1). Conjuntivitis por adenovirus: B30.1. B30.9 es no especificada, B30.2 faringoconjuntivitis y H10.9 conjuntivitis sin etiología.",
+      "referencia": "Caso a partir de las capturas de eCIE-Maps (lista tabular CIE-10-ES 2026) · B25-B34 · Virus",
+      "pistas": [
+        "El agente está identificado.",
+        "B30 es conjuntivitis viral.",
+        "No uses el código no especificado."
+      ],
+      "media": [],
+      "version": 1,
+      "estado": "publicada"
+    },
+    {
+      "id": 865,
+      "tema_id": 82,
+      "tipo": "code",
+      "dificultad": 3,
+      "enunciado": "Caso clínico: Paciente con síndrome febril de 3 días de etiología vírica sin filiar y sin localización. Indica el código más apropiado. (En modo test, marca la opción más correcta.)",
+      "explicacion": "Correcta: Infección viral, no especificada (B34.9). Infección viral de localización no especificada: B34.9. B97.89 solo se usa como código adicional para identificar el agente.",
+      "referencia": "Caso a partir de las capturas de eCIE-Maps (lista tabular CIE-10-ES 2026) · B25-B34 · Virus",
+      "pistas": [
+        "No hay localización ni virus identificado.",
+        "B97 es un código adicional.",
+        "Busca «infección viral, no especificada»."
+      ],
+      "media": [],
+      "version": 1,
+      "estado": "publicada"
+    },
+    {
+      "id": 866,
+      "tema_id": 82,
+      "tipo": "code",
+      "dificultad": 3,
+      "enunciado": "Caso clínico: Joven con faringitis aguda intensa en el contexto de una mononucleosis por virus de Epstein-Barr sin complicaciones. Indica el código más apropiado. (En modo test, marca la opción más correcta.)",
+      "explicacion": "Correcta: Mononucleosis por gammaherpesvirus sin complicaciones (B27.00). J02.8 excluye la faringitis aguda debida a mononucleosis infecciosa (B27.-), y los Excluye 1 no se codifican juntos: solo B27.00.",
+      "referencia": "Caso a partir de las capturas de eCIE-Maps (lista tabular CIE-10-ES 2026) · B25-B34 · Virus",
+      "pistas": [
+        "J02.8 tiene un Excluye 1 para mononucleosis.",
+        "La faringitis es parte de la mononucleosis.",
+        "No hay estreptococo."
+      ],
+      "media": [],
+      "version": 1,
+      "estado": "publicada"
+    },
+    {
+      "id": 867,
+      "tema_id": 82,
+      "tipo": "code",
+      "dificultad": 3,
+      "enunciado": "Caso clínico: Mujer de 31 años con cuarto episodio en un año de vulvovaginitis por Candida. Indica el código más apropiado. (En modo test, marca la opción más correcta.)",
+      "explicacion": "Correcta: Candidiasis crónica de vulva y vagina (B37.32). Candidiasis crónica (recurrente) de vulva y vagina: B37.32. B37.31 es la aguda, B37.9 no especificada y B37.89 otras localizaciones.",
+      "referencia": "Caso a partir de las capturas de eCIE-Maps (lista tabular CIE-10-ES 2026) · B35-B49 · Micosis",
+      "pistas": [
+        "Es recurrente.",
+        "La localización es vulva y vagina.",
+        "Distingue aguda de crónica."
+      ],
+      "media": [],
+      "version": 1,
+      "estado": "publicada"
+    },
+    {
+      "id": 868,
+      "tema_id": 82,
+      "tipo": "code",
+      "dificultad": 3,
+      "enunciado": "Caso clínico: Varón diabético de 50 años con balanitis por Candida. Indica el código más apropiado. (En modo test, marca la opción más correcta.)",
+      "explicacion": "Correcta: Balanitis por cándidas (B37.42). Balanitis por cándidas: B37.42. N48.1 es balanitis sin agente, B37.49 otra candidiasis urogenital y B37.9 candidiasis no especificada.",
+      "referencia": "Caso a partir de las capturas de eCIE-Maps (lista tabular CIE-10-ES 2026) · B35-B49 · Micosis",
+      "pistas": [
+        "La localización es el pene.",
+        "Existe código combinado para la balanitis candidiásica.",
+        "N48.1 no recoge el agente."
+      ],
+      "media": [],
+      "version": 1,
+      "estado": "publicada"
+    },
+    {
+      "id": 869,
+      "tema_id": 82,
+      "tipo": "code",
+      "dificultad": 3,
+      "enunciado": "Caso clínico: Mujer de 70 años con sonda vesical y cistitis por Candida confirmada en el urocultivo. Indica el código más apropiado. (En modo test, marca la opción más correcta.)",
+      "explicacion": "Correcta: Cistitis y uretritis por cándidas (B37.41). Cistitis y uretritis por cándidas: B37.41 (N33 la excluye: «cistitis candidiásica (B37.41)»). N30.0- no recogería el agente.",
+      "referencia": "Caso a partir de las capturas de eCIE-Maps (lista tabular CIE-10-ES 2026) · B35-B49 · Micosis",
+      "pistas": [
+        "El agente es una levadura.",
+        "N30 y N33 excluyen la cistitis candidiásica.",
+        "Hay un código combinado."
+      ],
+      "media": [],
+      "version": 1,
+      "estado": "publicada"
+    },
+    {
+      "id": 870,
+      "tema_id": 82,
+      "tipo": "code",
+      "dificultad": 3,
+      "enunciado": "Caso clínico: Paciente con catéter venoso central, fiebre y hemocultivos positivos a Candida albicans; diagnóstico: sepsis por Candida. Indica el código más apropiado. (En modo test, marca la opción más correcta.)",
+      "explicacion": "Correcta: Sepsis por cándidas (B37.7). Sepsis por cándidas (candidiasis diseminada o sistémica): B37.7. B37.6 es endocarditis, B37.1 pulmonar y B37.9 no especificada.",
+      "referencia": "Caso a partir de las capturas de eCIE-Maps (lista tabular CIE-10-ES 2026) · B35-B49 · Micosis",
+      "pistas": [
+        "Hay candidemia con sepsis.",
+        "No es endocarditis ni pulmonar.",
+        "Busca candidiasis diseminada o sistémica."
+      ],
+      "media": [],
+      "version": 1,
+      "estado": "publicada"
+    },
+    {
+      "id": 871,
+      "tema_id": 82,
+      "tipo": "code",
+      "dificultad": 3,
+      "enunciado": "Caso clínico: Varón con SIDA que ingresa por histoplasmosis diseminada. Indica el diagnóstico principal (DP) y los secundarios (DS) en el orden correcto. (En modo test, marca la opción más correcta.)",
+      "explicacion": "Correcta: Enfermedad por virus de la inmunodeficiencia humana [VIH] (B20) + Infección diseminada debida a Histoplasma capsulatum (B39.3). B39 indica «codifique primero el SIDA asociado (B20)»: B20 y después infección diseminada por Histoplasma capsulatum (B39.3). B39.9 y B39.4 son no especificadas.",
+      "referencia": "Caso a partir de las capturas de eCIE-Maps (lista tabular CIE-10-ES 2026) · B35-B49 · Micosis",
+      "pistas": [
+        "B39 pide codificar primero el SIDA asociado.",
+        "Es diseminada.",
+        "No uses «no especificada»."
+      ],
+      "media": [],
+      "version": 1,
+      "estado": "publicada"
+    },
+    {
+      "id": 872,
+      "tema_id": 82,
+      "tipo": "code",
+      "dificultad": 3,
+      "enunciado": "Caso clínico: Futbolista de 24 años con descamación e intenso picor entre los dedos de los pies; el cultivo confirma dermatofito. Indica el código más apropiado. (En modo test, marca la opción más correcta.)",
+      "explicacion": "Correcta: Tiña del pie [Tinea pedis] (B35.3). Tiña del pie [Tinea pedis]: B35.3. B35.9 es dermatofitosis no especificada, B35.1 tiña de las uñas y B49 micosis no especificada.",
+      "referencia": "Caso a partir de las capturas de eCIE-Maps (lista tabular CIE-10-ES 2026) · B35-B49 · Micosis",
+      "pistas": [
+        "El dermatofito afecta al pie.",
+        "Tiña de los pies = Tinea pedis.",
+        "B35.9 es no especificada."
+      ],
+      "media": [],
+      "version": 1,
+      "estado": "publicada"
+    },
+    {
+      "id": 873,
+      "tema_id": 82,
+      "tipo": "code",
+      "dificultad": 3,
+      "enunciado": "Caso clínico: Mujer de 45 años con cistitis aguda con hematuria; el urocultivo aísla Proteus mirabilis. Indica el diagnóstico principal (DP) y los secundarios (DS) en el orden correcto. (En modo test, marca la opción más correcta.)",
+      "explicacion": "Correcta: Cistitis aguda con hematuria (N30.01) + Proteus (mirabilis) (morganii) como causa de enfermedades clasificadas bajo otro concepto (B96.4). N30 indica «utilice código adicional para identificar el microorganismo (B95-B97)»: cistitis aguda con hematuria (N30.01) y Proteus (B96.4). N30.00 sería sin hematuria y B96.20 es E. coli.",
+      "referencia": "Caso a partir de las capturas de eCIE-Maps (lista tabular CIE-10-ES 2026) · N30-N39 · Vejiga y uretra",
+      "pistas": [
+        "N30 pide código adicional para el microorganismo.",
+        "Hay hematuria.",
+        "Proteus tiene código propio en B96."
+      ],
+      "media": [],
+      "version": 1,
+      "estado": "publicada"
+    },
+    {
+      "id": 874,
+      "tema_id": 82,
+      "tipo": "code",
+      "dificultad": 3,
+      "enunciado": "Caso clínico: Varón de 58 años con dolor suprapúbico, fiebre y disuria; diagnóstico de prostatocistitis. Indica el código más apropiado. (En modo test, marca la opción más correcta.)",
+      "explicacion": "Correcta: Prostatocistitis (N41.3). N30 excluye la prostatocistitis, que se codifica N41.3.",
+      "referencia": "Caso a partir de las capturas de eCIE-Maps (lista tabular CIE-10-ES 2026) · N30-N39 · Vejiga y uretra",
+      "pistas": [
+        "N30 excluye un diagnóstico de próstata.",
+        "Es la combinación de prostatitis y cistitis.",
+        "Existe código propio."
+      ],
+      "media": [],
+      "version": 1,
+      "estado": "publicada"
+    },
+    {
+      "id": 875,
+      "tema_id": 82,
+      "tipo": "code",
+      "dificultad": 3,
+      "enunciado": "Caso clínico: Varón parapléjico tras una lesión medular traumática con vejiga neurógena. Indica el código más apropiado. (En modo test, marca la opción más correcta.)",
+      "explicacion": "Correcta: Otras enfermedades especificadas de médula espinal (G95.89). N31 excluye la disfunción neuromuscular de la vejiga debida a lesión de médula espinal, que se codifica G95.89 (otras enfermedades especificadas de médula espinal).",
+      "referencia": "Caso a partir de las capturas de eCIE-Maps (lista tabular CIE-10-ES 2026) · N30-N39 · Vejiga y uretra",
+      "pistas": [
+        "Mira los Excluye 1 de N31.",
+        "La causa es la lesión de la médula espinal.",
+        "G83.4 es síndrome de cauda equina."
+      ],
+      "media": [],
+      "version": 1,
+      "estado": "publicada"
+    },
+    {
+      "id": 876,
+      "tema_id": 82,
+      "tipo": "code",
+      "dificultad": 3,
+      "enunciado": "Caso clínico: Varón de 35 años con uretritis inespecífica y cultivo positivo a Escherichia coli. Indica el diagnóstico principal (DP) y los secundarios (DS) en el orden correcto. (En modo test, marca la opción más correcta.)",
+      "explicacion": "Correcta: Uretritis inespecífica (N34.1) + Escherichia coli [E. coli] no especificado como causa de enfermedades clasificadas bajo otro concepto (B96.20). N34 indica «utilice código adicional para identificar agente infeccioso (B95-B97)»: uretritis inespecífica (N34.1) y E. coli (B96.20). N34.2 son otras uretritis.",
+      "referencia": "Caso a partir de las capturas de eCIE-Maps (lista tabular CIE-10-ES 2026) · N30-N39 · Vejiga y uretra",
+      "pistas": [
+        "N34 pide código adicional para el agente.",
+        "Es inespecífica, no una ITS.",
+        "Escherichia coli no especificado: B96.20."
+      ],
+      "media": [],
+      "version": 1,
+      "estado": "publicada"
+    },
+    {
+      "id": 877,
+      "tema_id": 82,
+      "tipo": "code",
+      "dificultad": 3,
+      "enunciado": "Caso clínico: Mujer de 72 años con infección urinaria cuyo urocultivo aísla Klebsiella pneumoniae. Indica el diagnóstico principal (DP) y los secundarios (DS) en el orden correcto. (En modo test, marca la opción más correcta.)",
+      "explicacion": "Correcta: Infección de tracto urinario, localización no especificada (N39.0) + Klebsiella pneumoniae [K. pneumoniae] como causa de enfermedades clasificadas bajo otro concepto (B96.1). La nota de B95-B97 indica que se usan como códigos adicionales para identificar el agente: primero la infección urinaria (N39.0) y después Klebsiella pneumoniae (B96.1).",
+      "referencia": "Caso a partir de las capturas de eCIE-Maps (lista tabular CIE-10-ES 2026) · B95-B97 · Agente infeccioso",
+      "pistas": [
+        "B95-B97 son códigos adicionales.",
+        "La infección va primero.",
+        "Klebsiella tiene código propio."
+      ],
+      "media": [],
+      "version": 1,
+      "estado": "publicada"
+    },
+    {
+      "id": 878,
+      "tema_id": 82,
+      "tipo": "code",
+      "dificultad": 3,
+      "enunciado": "Caso clínico: Varón de 66 años ingresado en UCI con infección urinaria por Acinetobacter baumannii. Indica el diagnóstico principal (DP) y los secundarios (DS) en el orden correcto. (En modo test, marca la opción más correcta.)",
+      "explicacion": "Correcta: Infección de tracto urinario, localización no especificada (N39.0) + Acinetobacter baumannii como causa de enfermedades clasificadas bajo otro concepto (B96.83). Infección urinaria (N39.0) y, como código adicional, Acinetobacter baumannii (B96.83), código nuevo en la edición 2026. B96.89 es otros agentes bacterianos.",
+      "referencia": "Caso a partir de las capturas de eCIE-Maps (lista tabular CIE-10-ES 2026) · B95-B97 · Agente infeccioso",
+      "pistas": [
+        "Acinetobacter baumannii tiene código propio desde 2026.",
+        "El agente va como código adicional.",
+        "B96.89 es «otros agentes»."
+      ],
+      "media": [],
+      "version": 1,
+      "estado": "publicada"
+    },
+    {
+      "id": 879,
+      "tema_id": 82,
+      "tipo": "code",
+      "dificultad": 3,
+      "enunciado": "Caso clínico: Joven de 20 años con neumonía por Mycoplasma pneumoniae confirmada por serología. Indica el código más apropiado. (En modo test, marca la opción más correcta.)",
+      "explicacion": "Correcta: Neumonía por Mycoplasma pneumoniae (J15.7). Neumonía por Mycoplasma pneumoniae: J15.7. Como el código ya identifica el agente, no hace falta B96.0 con una neumonía no especificada.",
+      "referencia": "Caso a partir de las capturas de eCIE-Maps (lista tabular CIE-10-ES 2026) · B95-B97 · Agente infeccioso",
+      "pistas": [
+        "La neumonía por Mycoplasma tiene código propio.",
+        "No uses la neumonía no especificada más B96.0.",
+        "Busca en J15."
+      ],
+      "media": [],
+      "version": 1,
+      "estado": "publicada"
+    },
+    {
+      "id": 880,
+      "tema_id": 82,
+      "tipo": "code",
+      "dificultad": 3,
+      "enunciado": "Caso clínico: Mujer de 80 años con infección urinaria por Enterococcus faecalis. Indica el diagnóstico principal (DP) y los secundarios (DS) en el orden correcto. (En modo test, marca la opción más correcta.)",
+      "explicacion": "Correcta: Infección de tracto urinario, localización no especificada (N39.0) + Enterococos como causa de enfermedades clasificadas bajo otro concepto (B95.2). Infección urinaria (N39.0) y enterococos como causa de enfermedades clasificadas bajo otro concepto (B95.2) como código adicional.",
+      "referencia": "Caso a partir de las capturas de eCIE-Maps (lista tabular CIE-10-ES 2026) · B95-B97 · Agente infeccioso",
+      "pistas": [
+        "El agente va como código adicional.",
+        "Enterococos tiene código en B95.",
+        "B95.61 es estafilococo."
+      ],
+      "media": [],
+      "version": 1,
+      "estado": "publicada"
+    },
+    {
+      "id": 881,
+      "tema_id": 82,
+      "tipo": "code",
+      "dificultad": 3,
+      "enunciado": "Caso clínico: Varón de 40 años con sinusitis frontal aguda recurrente; el cultivo aísla Streptococcus pneumoniae. Indica el diagnóstico principal (DP) y los secundarios (DS) en el orden correcto. (En modo test, marca la opción más correcta.)",
+      "explicacion": "Correcta: Sinusitis frontal aguda recurrente (J01.11) + Streptococcus pneumoniae como causa de enfermedades clasificadas bajo otro concepto (B95.3). J01 indica «utilice código adicional (B95-B97)»: sinusitis frontal aguda recurrente (J01.11) y Streptococcus pneumoniae (B95.3). J32.1 sería crónica.",
+      "referencia": "Caso a partir de las capturas de eCIE-Maps (lista tabular CIE-10-ES 2026) · J00-J06 · Vías altas",
+      "pistas": [
+        "J01 pide código adicional para el agente.",
+        "Es recurrente.",
+        "Aguda, no crónica."
+      ],
+      "media": [],
+      "version": 1,
+      "estado": "publicada"
+    },
+    {
+      "id": 882,
+      "tema_id": 82,
+      "tipo": "code",
+      "dificultad": 3,
+      "enunciado": "Caso clínico: Mujer de 33 años con afectación aguda de todos los senos paranasales, sin más especificación. Indica el código más apropiado. (En modo test, marca la opción más correcta.)",
+      "explicacion": "Correcta: Pansinusitis aguda, no especificada (J01.40). Pansinusitis aguda, no especificada: J01.40. J01.41 sería recurrente, J01.90 sinusitis aguda no especificada y J32.4 crónica.",
+      "referencia": "Caso a partir de las capturas de eCIE-Maps (lista tabular CIE-10-ES 2026) · J00-J06 · Vías altas",
+      "pistas": [
+        "Todos los senos = pansinusitis.",
+        "No hay datos de recurrencia.",
+        "Aguda, no crónica."
+      ],
+      "media": [],
+      "version": 1,
+      "estado": "publicada"
+    },
+    {
+      "id": 883,
+      "tema_id": 82,
+      "tipo": "code",
+      "dificultad": 3,
+      "enunciado": "Caso clínico: Niño de 6 años con faringitis aguda; el exudado faríngeo aísla Haemophilus influenzae. Indica el diagnóstico principal (DP) y los secundarios (DS) en el orden correcto. (En modo test, marca la opción más correcta.)",
+      "explicacion": "Correcta: Faringitis aguda debida a otros microorganismos especificados (J02.8) + Haemophilus influenzae [H. influenzae] como causa de enfermedades clasificadas bajo otro concepto (B96.3). Faringitis aguda debida a otros microorganismos especificados (J02.8) más el agente (B96.3), según la nota «utilice código adicional (B95-B97)». J02.0 es estreptocócica y J02.9 no especificada.",
+      "referencia": "Caso a partir de las capturas de eCIE-Maps (lista tabular CIE-10-ES 2026) · J00-J06 · Vías altas",
+      "pistas": [
+        "J02.8 pide código adicional para el agente.",
+        "No es estreptocócica.",
+        "El agente es H. influenzae."
+      ],
+      "media": [],
+      "version": 1,
+      "estado": "publicada"
+    },
+    {
+      "id": 884,
+      "tema_id": 82,
+      "tipo": "code",
+      "dificultad": 3,
+      "enunciado": "Caso clínico: Adulto con congestión nasal, estornudos y malestar leve durante 3 días. Diagnóstico: resfriado común. Indica el código más apropiado. (En modo test, marca la opción más correcta.)",
+      "explicacion": "Correcta: Nasofaringitis aguda [resfriado común] (J00). Nasofaringitis aguda [resfriado común]: J00. J00 excluye la rinitis NEOM (J31.0) y la faringitis aguda (J02.9).",
+      "referencia": "Caso a partir de las capturas de eCIE-Maps (lista tabular CIE-10-ES 2026) · J00-J06 · Vías altas",
+      "pistas": [
+        "Resfriado común = nasofaringitis aguda.",
+        "J31.0 es rinitis crónica.",
+        "No uses «infección de vías altas no especificada»."
+      ],
+      "media": [],
+      "version": 1,
+      "estado": "publicada"
+    },
+    {
+      "id": 885,
+      "tema_id": 82,
+      "tipo": "code",
+      "dificultad": 3,
+      "enunciado": "Caso clínico: Mujer de 25 años con dolor de garganta agudo sin otros datos ni exploración etiológica. Indica el código más apropiado. (En modo test, marca la opción más correcta.)",
+      "explicacion": "Correcta: Faringitis aguda, no especificada (J02.9). J02 incluye el dolor de garganta agudo: faringitis aguda no especificada, J02.9. R07.0 es el síntoma cuando no se llega a diagnóstico de faringitis.",
+      "referencia": "Caso a partir de las capturas de eCIE-Maps (lista tabular CIE-10-ES 2026) · J00-J06 · Vías altas",
+      "pistas": [
+        "J02 incluye «dolor de garganta agudo».",
+        "No hay signos de resfriado.",
+        "No hay amígdalas descritas."
+      ],
+      "media": [],
+      "version": 1,
+      "estado": "publicada"
+    },
+    {
+      "id": 886,
+      "tema_id": 82,
+      "tipo": "code",
+      "dificultad": 3,
+      "enunciado": "Caso clínico: Varón de 54 años con dependencia del alcohol ingresado por gastritis alcohólica sin hemorragia. Indica el diagnóstico principal (DP) y los secundarios (DS) en el orden correcto. (En modo test, marca la opción más correcta.)",
+      "explicacion": "Correcta: Gastritis alcohólica sin hemorragia (K29.20) + Dependencia de alcohol, sin complicaciones (F10.20). K29.2 indica «utilice código adicional para identificar abuso y dependencia de alcohol (F10.-)»: gastritis alcohólica sin hemorragia (K29.20) y dependencia de alcohol sin complicaciones (F10.20).",
+      "referencia": "Caso a partir de las capturas de eCIE-Maps (lista tabular CIE-10-ES 2026) · K26-K31 · Estómago y duodeno",
+      "pistas": [
+        "K29.2 pide código adicional del alcohol.",
+        "No es una gastritis aguda cualquiera.",
+        "Primero la gastritis."
+      ],
+      "media": [],
+      "version": 1,
+      "estado": "publicada"
+    },
+    {
+      "id": 887,
+      "tema_id": 82,
+      "tipo": "code",
+      "dificultad": 3,
+      "enunciado": "Caso clínico: Mujer de 71 años con melenas y gastritis crónica atrófica confirmada por biopsia. Indica el código más apropiado. (En modo test, marca la opción más correcta.)",
+      "explicacion": "Correcta: Gastritis crónica atrófica con hemorragia (K29.41). Gastritis crónica atrófica con hemorragia: K29.41. K29.40 sería sin hemorragia, K29.51 crónica no especificada con hemorragia y K29.71 gastritis no especificada con hemorragia.",
+      "referencia": "Caso a partir de las capturas de eCIE-Maps (lista tabular CIE-10-ES 2026) · K26-K31 · Estómago y duodeno",
+      "pistas": [
+        "Hay hemorragia.",
+        "Es atrófica.",
+        "Mira K29.4-."
+      ],
+      "media": [],
+      "version": 1,
+      "estado": "publicada"
+    },
+    {
+      "id": 888,
+      "tema_id": 82,
+      "tipo": "code",
+      "dificultad": 3,
+      "enunciado": "Caso clínico: Paciente con pliegues gástricos engrosados y hipoalbuminemia; la biopsia confirma enfermedad de Ménétrier, sin hemorragia. Indica el código más apropiado. (En modo test, marca la opción más correcta.)",
+      "explicacion": "Correcta: Otros tipos de gastritis sin hemorragia (K29.60). Enfermedad de Ménétrier (gastritis hipertrófica gigante) sin hemorragia: K29.60, dentro de «otros tipos de gastritis» (K29.6-).",
+      "referencia": "Caso a partir de las capturas de eCIE-Maps (lista tabular CIE-10-ES 2026) · K26-K31 · Estómago y duodeno",
+      "pistas": [
+        "La enfermedad de Ménétrier es un tipo de gastritis.",
+        "Está en «otros tipos de gastritis».",
+        "Sin hemorragia."
+      ],
+      "media": [],
+      "version": 1,
+      "estado": "publicada"
+    },
+    {
+      "id": 889,
+      "tema_id": 82,
+      "tipo": "code",
+      "dificultad": 3,
+      "enunciado": "Caso clínico: Mujer de 36 años con molestias epigástricas recurrentes y endoscopia normal. Diagnóstico: dispepsia funcional. Indica el código más apropiado. (En modo test, marca la opción más correcta.)",
+      "explicacion": "Correcta: Dispepsia funcional (K30). Dispepsia funcional (indigestión): K30. R10.13 es dolor epigástrico y K30 excluye la pirosis (R12).",
+      "referencia": "Caso a partir de las capturas de eCIE-Maps (lista tabular CIE-10-ES 2026) · K26-K31 · Estómago y duodeno",
+      "pistas": [
+        "Es funcional: no hay lesión.",
+        "La indigestión tiene categoría propia.",
+        "R10.13 es solo el síntoma."
+      ],
+      "media": [],
+      "version": 1,
+      "estado": "publicada"
+    },
+    {
+      "id": 890,
+      "tema_id": 82,
+      "tipo": "code",
+      "dificultad": 3,
+      "enunciado": "Caso clínico: Varón de 60 años con melenas; la endoscopia muestra duodenitis con sangrado, sin úlcera. Indica el código más apropiado. (En modo test, marca la opción más correcta.)",
+      "explicacion": "Correcta: Duodenitis con hemorragia (K29.81). Duodenitis con hemorragia: K29.81. K29.80 sería sin hemorragia, K26.4 úlcera duodenal con hemorragia y K92.2 hemorragia gastrointestinal inespecífica.",
+      "referencia": "Caso a partir de las capturas de eCIE-Maps (lista tabular CIE-10-ES 2026) · K26-K31 · Estómago y duodeno",
+      "pistas": [
+        "Es duodenitis, no úlcera.",
+        "Hay hemorragia.",
+        "K29.8 es la duodenitis."
+      ],
+      "media": [],
+      "version": 1,
+      "estado": "publicada"
+    },
+    {
+      "id": 891,
+      "tema_id": 82,
+      "tipo": "code",
+      "dificultad": 3,
+      "enunciado": "Caso clínico: Varón de 29 años con acidez ocasional sin ningún otro diagnóstico ni prueba. Indica el código más apropiado. (En modo test, marca la opción más correcta.)",
+      "explicacion": "Correcta: Acidez (R12). Acidez (pirosis) aislada: R12; K30 la excluye expresamente. K21.9 exigiría el diagnóstico de enfermedad por reflujo.",
+      "referencia": "Caso a partir de las capturas de eCIE-Maps (lista tabular CIE-10-ES 2026) · K26-K31 · Estómago y duodeno",
+      "pistas": [
+        "Es solo un síntoma.",
+        "K30 excluye la pirosis.",
+        "No hay diagnóstico de reflujo."
+      ],
+      "media": [],
+      "version": 1,
+      "estado": "publicada"
+    },
+    {
+      "id": 892,
+      "tema_id": 83,
+      "tipo": "code",
+      "dificultad": 3,
+      "enunciado": "Caso clínico: Varón de 48 años con melanoma maligno confirmado en el dorso de la nariz. Indica el código más apropiado. (En modo test, marca la opción más correcta.)",
+      "explicacion": "Correcta: Melanoma maligno de nariz (C43.31). Melanoma maligno de nariz: C43.31. C43.39 recoge otras partes de la cara, C43.30 la cara sin especificar y C43.4 el cuero cabelludo y cuello.",
+      "referencia": "Caso a partir de las capturas de eCIE-Maps (lista tabular CIE-10-ES 2026) · C43-C44 · Melanoma",
+      "pistas": [
+        "El melanoma está en la cara.",
+        "La nariz tiene código propio.",
+        "C43.39 es «otras partes de la cara»."
+      ],
+      "media": [],
+      "version": 1,
+      "estado": "publicada"
+    },
+    {
+      "id": 893,
+      "tema_id": 83,
+      "tipo": "code",
+      "dificultad": 3,
+      "enunciado": "Caso clínico: Mujer de 55 años con melanoma maligno en la piel del hombro izquierdo. Indica el código más apropiado. (En modo test, marca la opción más correcta.)",
+      "explicacion": "Correcta: Melanoma maligno de extremidad superior izquierda, incluyendo hombro (C43.62). La subcategoría C43.6 incluye el hombro: melanoma maligno de extremidad superior izquierda, incluyendo hombro, C43.62. C43.61 es la derecha y C43.59 otra parte de tronco.",
+      "referencia": "Caso a partir de las capturas de eCIE-Maps (lista tabular CIE-10-ES 2026) · C43-C44 · Melanoma",
+      "pistas": [
+        "El hombro cuenta como extremidad superior.",
+        "Fíjate en el lado.",
+        "El tronco es C43.5-."
+      ],
+      "media": [],
+      "version": 1,
+      "estado": "publicada"
+    },
+    {
+      "id": 894,
+      "tema_id": 83,
+      "tipo": "code",
+      "dificultad": 3,
+      "enunciado": "Caso clínico: Varón de 62 años con melanoma maligno en la piel del muslo derecho. Indica el código más apropiado. (En modo test, marca la opción más correcta.)",
+      "explicacion": "Correcta: Melanoma maligno de extremidad inferior derecha, incluyendo cadera (C43.71). Melanoma maligno de extremidad inferior derecha, incluyendo cadera: C43.71. C43.72 es la izquierda, C43.70 no especificada y C43.9 piel no especificada.",
+      "referencia": "Caso a partir de las capturas de eCIE-Maps (lista tabular CIE-10-ES 2026) · C43-C44 · Melanoma",
+      "pistas": [
+        "El muslo es extremidad inferior.",
+        "Lado derecho.",
+        "C43.7- incluye la cadera."
+      ],
+      "media": [],
+      "version": 1,
+      "estado": "publicada"
+    },
+    {
+      "id": 895,
+      "tema_id": 83,
+      "tipo": "code",
+      "dificultad": 3,
+      "enunciado": "Caso clínico: Varón de 66 años con un melanoma localizado en la piel del escroto. Indica el código más apropiado. (En modo test, marca la opción más correcta.)",
+      "explicacion": "Correcta: Neoplasia maligna de escroto (C63.2). C43 tiene un Excluye 2 para el melanoma de piel de órganos genitales (C51-C52, C60.-, C63.-): se codifica como neoplasia maligna de escroto (C63.2), con la morfología de melanoma.",
+      "referencia": "Caso a partir de las capturas de eCIE-Maps (lista tabular CIE-10-ES 2026) · C43-C44 · Melanoma",
+      "pistas": [
+        "Mira los Excluye 2 de C43.",
+        "El melanoma de piel de órganos genitales no va en C43.",
+        "Se codifica como neoplasia de la localización."
+      ],
+      "media": [],
+      "version": 1,
+      "estado": "publicada"
+    },
+    {
+      "id": 896,
+      "tema_id": 83,
+      "tipo": "code",
+      "dificultad": 3,
+      "enunciado": "Caso clínico: Mujer de 44 años con melanoma in situ en la piel de la espalda. Indica el código más apropiado. (En modo test, marca la opción más correcta.)",
+      "explicacion": "Correcta: Melanoma in situ de otra parte de tronco (D03.59). C43 excluye el melanoma in situ (D03.-): melanoma in situ de otra parte de tronco, D03.59. D04.5 es carcinoma in situ de piel y D22.5 un nevus.",
+      "referencia": "Caso a partir de las capturas de eCIE-Maps (lista tabular CIE-10-ES 2026) · C43-C44 · Melanoma",
+      "pistas": [
+        "In situ no es invasivo.",
+        "C43 excluye el melanoma in situ.",
+        "No es un nevus ni un carcinoma in situ no melanocítico."
+      ],
+      "media": [],
+      "version": 1,
+      "estado": "publicada"
+    },
+    {
+      "id": 897,
+      "tema_id": 83,
+      "tipo": "code",
+      "dificultad": 3,
+      "enunciado": "Caso clínico: Mujer de 78 años con carcinoma de células de Merkel en la piel del brazo derecho. Indica el código más apropiado. (En modo test, marca la opción más correcta.)",
+      "explicacion": "Correcta: Carcinoma de células de Merkel de extremidad superior derecha, incluyendo hombro (C4A.61). C43 y C44 excluyen el carcinoma de células de Merkel (C4A.-): C4A.61, extremidad superior derecha, incluyendo hombro. C43.61 sería un melanoma.",
+      "referencia": "Caso a partir de las capturas de eCIE-Maps (lista tabular CIE-10-ES 2026) · C43-C44 · Melanoma",
+      "pistas": [
+        "El carcinoma de Merkel tiene su propia categoría.",
+        "No es melanoma.",
+        "Fíjate en el lado."
+      ],
+      "media": [],
+      "version": 1,
+      "estado": "publicada"
+    },
+    {
+      "id": 898,
+      "tema_id": 83,
+      "tipo": "code",
+      "dificultad": 3,
+      "enunciado": "Caso clínico: Varón con VIH y lesiones cutáneas violáceas en la pierna; la biopsia confirma sarcoma de Kaposi de piel. Indica el código más apropiado. (En modo test, marca la opción más correcta.)",
+      "explicacion": "Correcta: Sarcoma de Kaposi de piel (C46.0). C44 excluye el sarcoma de Kaposi de piel, que se codifica C46.0.",
+      "referencia": "Caso a partir de las capturas de eCIE-Maps (lista tabular CIE-10-ES 2026) · C43-C44 · Melanoma",
+      "pistas": [
+        "C44 excluye el sarcoma de Kaposi.",
+        "Tiene su propia categoría.",
+        "Piel, pero no es «otra neoplasia de piel»."
+      ],
+      "media": [],
+      "version": 1,
+      "estado": "publicada"
+    },
+    {
+      "id": 899,
+      "tema_id": 83,
+      "tipo": "code",
+      "dificultad": 3,
+      "enunciado": "Caso clínico: Varón de 71 años con adenocarcinoma de próstata en tratamiento hormonal activo y PSA en aumento tras el tratamiento previo. Indica el diagnóstico principal (DP) y los secundarios (DS) en el orden correcto. (En modo test, marca la opción más correcta.)",
+      "explicacion": "Correcta: Neoplasia maligna de próstata (C61) + Elevación de PSA después de tratamiento de neoplasia maligna de próstata (R97.21). La nota de C61 indica «utilice código adicional» para el PSA en aumento después de tratamiento de neoplasia maligna de próstata (R97.21). Primero la neoplasia (C61) y después R97.21. R97.20 es PSA elevado sin tratamiento previo y Z85.46 solo valdría sin enfermedad activa.",
+      "referencia": "Caso a partir de las capturas de eCIE-Maps (lista tabular CIE-10-ES 2026) · C61 · Próstata",
+      "pistas": [
+        "C61 pide código adicional para el PSA.",
+        "La neoplasia sigue activa.",
+        "R97.21 es el PSA en aumento después del tratamiento."
+      ],
+      "media": [],
+      "version": 1,
+      "estado": "publicada"
+    },
+    {
+      "id": 900,
+      "tema_id": 83,
+      "tipo": "code",
+      "dificultad": 3,
+      "enunciado": "Caso clínico: Varón de 68 años con cáncer de próstata hormonosensible en tratamiento con análogos de la LHRH. Indica el diagnóstico principal (DP) y los secundarios (DS) en el orden correcto. (En modo test, marca la opción más correcta.)",
+      "explicacion": "Correcta: Neoplasia maligna de próstata (C61) + Estado de neoplasia hormonosensible (Z19.1). La nota de C61 indica «utilice código adicional» para el estado de sensibilidad hormonal (Z19.1-Z19.2): neoplasia de próstata (C61) y estado de neoplasia hormonosensible (Z19.1). Z19.2 sería hormonorresistente.",
+      "referencia": "Caso a partir de las capturas de eCIE-Maps (lista tabular CIE-10-ES 2026) · C61 · Próstata",
+      "pistas": [
+        "C61 pide código adicional del estado hormonal.",
+        "Hormonosensible, no resistente.",
+        "La neoplasia va primero."
+      ],
+      "media": [],
+      "version": 1,
+      "estado": "publicada"
+    },
+    {
+      "id": 901,
+      "tema_id": 83,
+      "tipo": "code",
+      "dificultad": 3,
+      "enunciado": "Caso clínico: Varón de 59 años con una neoplasia maligna en la vesícula seminal confirmada por biopsia. Indica el código más apropiado. (En modo test, marca la opción más correcta.)",
+      "explicacion": "Correcta: Neoplasia maligna de otros órganos genitales masculinos especificados (C63.7). C61 excluye la neoplasia maligna de vesícula seminal (C63.7).",
+      "referencia": "Caso a partir de las capturas de eCIE-Maps (lista tabular CIE-10-ES 2026) · C61 · Próstata",
+      "pistas": [
+        "C61 excluye la vesícula seminal.",
+        "Es otro órgano genital masculino especificado.",
+        "No uses «no especificado»."
+      ],
+      "media": [],
+      "version": 1,
+      "estado": "publicada"
+    },
+    {
+      "id": 902,
+      "tema_id": 83,
+      "tipo": "code",
+      "dificultad": 3,
+      "enunciado": "Caso clínico: Varón de 69 años con leucemia linfocítica crónica de células B en remisión tras tratamiento. Indica el código más apropiado. (En modo test, marca la opción más correcta.)",
+      "explicacion": "Correcta: Leucemia linfocítica crónica de células B, en remisión (C91.11). Leucemia linfocítica crónica de células B, en remisión: C91.11. C91.10 es sin haber alcanzado remisión, C91.12 en recidiva y C91.01 una leucemia linfoblástica aguda.",
+      "referencia": "Caso a partir de las capturas de eCIE-Maps (lista tabular CIE-10-ES 2026) · C91 · Leucemia linfoide",
+      "pistas": [
+        "Es leucemia linfocítica crónica B.",
+        "Está en remisión.",
+        "C91.0- es aguda."
+      ],
+      "media": [],
+      "version": 1,
+      "estado": "publicada"
+    },
+    {
+      "id": 903,
+      "tema_id": 83,
+      "tipo": "code",
+      "dificultad": 3,
+      "enunciado": "Caso clínico: Mujer de 72 años con leucemia linfocítica crónica B que reaparece tras haber estado en remisión. Indica el código más apropiado. (En modo test, marca la opción más correcta.)",
+      "explicacion": "Correcta: Leucemia linfocítica crónica de células B, en recidiva (C91.12). Leucemia linfocítica crónica de células B, en recidiva: C91.12. C91.11 es en remisión y C91.02 la forma aguda en recidiva.",
+      "referencia": "Caso a partir de las capturas de eCIE-Maps (lista tabular CIE-10-ES 2026) · C91 · Leucemia linfoide",
+      "pistas": [
+        "La enfermedad ha vuelto.",
+        "Distingue remisión de recidiva.",
+        "Es crónica B."
+      ],
+      "media": [],
+      "version": 1,
+      "estado": "publicada"
+    },
+    {
+      "id": 904,
+      "tema_id": 83,
+      "tipo": "code",
+      "dificultad": 3,
+      "enunciado": "Caso clínico: Varón de 58 años con pancitopenia, esplenomegalia y células con proyecciones citoplásmicas; diagnóstico de tricoleucemia sin remisión. Indica el código más apropiado. (En modo test, marca la opción más correcta.)",
+      "explicacion": "Correcta: Leucemia de células peludas, sin haber alcanzado remisión (C91.40). Leucemia de células peludas (tricoleucemia), sin haber alcanzado remisión: C91.40. C91.41 sería en remisión, C91.10 crónica B y C91.30 prolinfocítica B.",
+      "referencia": "Caso a partir de las capturas de eCIE-Maps (lista tabular CIE-10-ES 2026) · C91 · Leucemia linfoide",
+      "pistas": [
+        "Leucemia de células peludas = tricoleucemia.",
+        "No está en remisión.",
+        "Mira C91.4-."
+      ],
+      "media": [],
+      "version": 1,
+      "estado": "publicada"
+    },
+    {
+      "id": 905,
+      "tema_id": 83,
+      "tipo": "code",
+      "dificultad": 3,
+      "enunciado": "Caso clínico: Niño de 6 años con leucemia linfoblástica aguda de células B precursoras que no ha alcanzado la remisión tras la inducción. Indica el código más apropiado. (En modo test, marca la opción más correcta.)",
+      "explicacion": "Correcta: Leucemia linfoblástica aguda, sin haber alcanzado remisión (C91.00). Leucemia linfoblástica aguda, sin haber alcanzado remisión (incluye «con fracaso en la remisión»): C91.00. C91.01 es en remisión y C91.02 en recidiva.",
+      "referencia": "Caso a partir de las capturas de eCIE-Maps (lista tabular CIE-10-ES 2026) · C91 · Leucemia linfoide",
+      "pistas": [
+        "Es aguda linfoblástica.",
+        "«Con fracaso en la remisión» equivale a sin haber alcanzado remisión.",
+        "C91.1- es crónica."
+      ],
+      "media": [],
+      "version": 1,
+      "estado": "publicada"
+    },
+    {
+      "id": 906,
+      "tema_id": 83,
+      "tipo": "code",
+      "dificultad": 3,
+      "enunciado": "Caso clínico: Mujer de 64 años que acude a revisión; tuvo una leucemia linfoide hace 8 años, curada, sin tratamiento ni enfermedad activa. Indica el código más apropiado. (En modo test, marca la opción más correcta.)",
+      "explicacion": "Correcta: Historia personal de leucemia (Z85.6). C91 excluye la historia personal de leucemia (Z85.6). C91.11 y C91.01 serían enfermedad en remisión; Z85.79 es historia de otras neoplasias linfáticas.",
+      "referencia": "Caso a partir de las capturas de eCIE-Maps (lista tabular CIE-10-ES 2026) · C91 · Leucemia linfoide",
+      "pistas": [
+        "C91 excluye la historia personal de leucemia.",
+        "No hay enfermedad activa.",
+        "Busca en historia personal."
+      ],
+      "media": [],
+      "version": 1,
+      "estado": "publicada"
+    },
+    {
+      "id": 907,
+      "tema_id": 83,
+      "tipo": "code",
+      "dificultad": 3,
+      "enunciado": "Caso clínico: Varón de 50 años en revisión; tuvo un linfoma de Hodgkin tratado hace 10 años, sin evidencia de enfermedad. Indica el código más apropiado. (En modo test, marca la opción más correcta.)",
+      "explicacion": "Correcta: Historia personal de linfoma de Hodgkin (Z85.71). C81 excluye la historia personal de linfoma de Hodgkin (Z85.71). Z85.72 es de linfoma no Hodgkin y C81.90 enfermedad activa.",
+      "referencia": "Caso a partir de las capturas de eCIE-Maps (lista tabular CIE-10-ES 2026) · C81-C96 · Linfoides",
+      "pistas": [
+        "C81 excluye la historia personal de Hodgkin.",
+        "No hay enfermedad activa.",
+        "Hodgkin y no Hodgkin tienen códigos distintos."
+      ],
+      "media": [],
+      "version": 1,
+      "estado": "publicada"
+    },
+    {
+      "id": 908,
+      "tema_id": 83,
+      "tipo": "code",
+      "dificultad": 3,
+      "enunciado": "Caso clínico: Mujer con carcinoma de mama metastásico cuya biopsia de médula ósea demuestra infiltración por células tumorales. Indica el código de la metástasis medular. Indica el código más apropiado. (En modo test, marca la opción más correcta.)",
+      "explicacion": "Correcta: Neoplasia maligna secundaria de médula ósea (C79.52). El bloque C81-C96 tiene un Excluye 2 para la neoplasia secundaria de médula ósea (C79.52). C79.51 es hueso y C90.00 mieloma múltiple.",
+      "referencia": "Caso a partir de las capturas de eCIE-Maps (lista tabular CIE-10-ES 2026) · C81-C96 · Linfoides",
+      "pistas": [
+        "C81-C96 excluye la neoplasia secundaria de médula ósea.",
+        "No es mieloma.",
+        "Médula ósea, no hueso."
+      ],
+      "media": [],
+      "version": 1,
+      "estado": "publicada"
+    },
+    {
+      "id": 909,
+      "tema_id": 83,
+      "tipo": "code",
+      "dificultad": 3,
+      "enunciado": "Caso clínico: Varón de 52 años con leucemia mieloide crónica BCR/ABL positiva sin remisión que presenta pancitopenia. Indica el diagnóstico principal (DP) y los secundarios (DS) en el orden correcto. (En modo test, marca la opción más correcta.)",
+      "explicacion": "Correcta: Leucemia mieloide crónica, BCR/ABL positiva, sin haber alcanzado remisión (C92.10) + Otra pancitopenia (D61.818). La nota de C92 indica «codifique además, si procede, pancitopenia (adquirida) (D61.818)»: primero la leucemia mieloide crónica BCR/ABL positiva sin remisión (C92.10) y después otra pancitopenia (D61.818).",
+      "referencia": "Caso a partir de las capturas de eCIE-Maps (lista tabular CIE-10-ES 2026) · C81-C96 · Linfoides",
+      "pistas": [
+        "C92 pide codificar además la pancitopenia.",
+        "Primero la leucemia.",
+        "Existe código de otra pancitopenia."
+      ],
+      "media": [],
+      "version": 1,
+      "estado": "publicada"
+    },
+    {
+      "id": 910,
+      "tema_id": 83,
+      "tipo": "code",
+      "dificultad": 3,
+      "enunciado": "Caso clínico: Mujer con carcinoma ductal infiltrante del cuadrante superoexterno de la mama izquierda y metástasis en ganglios axilares. Indica el diagnóstico principal (DP) y los secundarios (DS) en el orden correcto. (En modo test, marca la opción más correcta.)",
+      "explicacion": "Correcta: Neoplasia maligna de cuadrante superior externo de mama femenina izquierda (C50.412) + Neoplasia maligna secundaria y no especificada de ganglios linfáticos de axila y extremidad superior (C77.3). Primero la neoplasia primaria (C50.412) y después la metástasis en ganglios axilares (C77.3). C77.9 no especifica el grupo ganglionar y C79.89 es otras localizaciones.",
+      "referencia": "Caso a partir de las capturas de eCIE-Maps (lista tabular CIE-10-ES 2026) · C76-C80 · Secundarias",
+      "pistas": [
+        "Primero el tumor primario.",
+        "Las metástasis ganglionares axilares tienen código propio.",
+        "C77.9 es ganglios no especificados."
+      ],
+      "media": [],
+      "version": 1,
+      "estado": "publicada"
+    },
+    {
+      "id": 911,
+      "tema_id": 83,
+      "tipo": "code",
+      "dificultad": 3,
+      "enunciado": "Caso clínico: Paciente con carcinomatosis diseminada sin primario conocido ni localizaciones especificadas. Indica el código más apropiado. (En modo test, marca la opción más correcta.)",
+      "explicacion": "Correcta: Neoplasia maligna diseminada, no especificada (C80.0). Neoplasia maligna diseminada, no especificada: C80.0. C80.1 es neoplasia maligna no especificada y C79.9 una secundaria de localización no especificada.",
+      "referencia": "Caso a partir de las capturas de eCIE-Maps (lista tabular CIE-10-ES 2026) · C76-C80 · Secundarias",
+      "pistas": [
+        "La enfermedad está diseminada.",
+        "El primario no se conoce.",
+        "C80.1 es cáncer NEOM no diseminado."
+      ],
+      "media": [],
+      "version": 1,
+      "estado": "publicada"
+    },
+    {
+      "id": 912,
+      "tema_id": 83,
+      "tipo": "code",
+      "dificultad": 3,
+      "enunciado": "Caso clínico: Varón de 67 años con carcinoma de colon y metástasis en el pulmón derecho. Indica el código de la metástasis pulmonar. Indica el código más apropiado. (En modo test, marca la opción más correcta.)",
+      "explicacion": "Correcta: Neoplasia maligna secundaria de pulmón derecho (C78.01). Neoplasia maligna secundaria de pulmón derecho: C78.01. C78.00 no especifica el lado, C78.02 es el izquierdo y C34.91 un primario.",
+      "referencia": "Caso a partir de las capturas de eCIE-Maps (lista tabular CIE-10-ES 2026) · C76-C80 · Secundarias",
+      "pistas": [
+        "Es una metástasis, no un primario pulmonar.",
+        "Fíjate en el lado.",
+        "C34 es primario."
+      ],
+      "media": [],
+      "version": 1,
+      "estado": "publicada"
+    },
+    {
+      "id": 913,
+      "tema_id": 83,
+      "tipo": "code",
+      "dificultad": 3,
+      "enunciado": "Caso clínico: Mujer de 49 años con adenocarcinoma de colon y metástasis en ambos ovarios (tumor de Krukenberg). Indica el diagnóstico principal (DP) y los secundarios (DS) en el orden correcto. (En modo test, marca la opción más correcta.)",
+      "explicacion": "Correcta: Neoplasia maligna de colon, no especificada (C18.9) + Neoplasia maligna secundaria bilateral de ovarios (C79.63). Primario de colon (C18.9) y metástasis ovárica bilateral (C79.63, código nuevo de 2024). C79.61 y C79.62 son unilaterales y C79.60 no especifica.",
+      "referencia": "Caso a partir de las capturas de eCIE-Maps (lista tabular CIE-10-ES 2026) · C76-C80 · Secundarias",
+      "pistas": [
+        "Primero el primario.",
+        "Los dos ovarios están afectados.",
+        "Desde 2024 existe un código bilateral."
+      ],
+      "media": [],
+      "version": 1,
+      "estado": "publicada"
+    },
+    {
+      "id": 914,
+      "tema_id": 83,
+      "tipo": "code",
+      "dificultad": 3,
+      "enunciado": "Caso clínico: Mujer con cáncer de mama y carcinomatosis meníngea demostrada por citología del LCR. Indica el código de la metástasis meníngea. Indica el código más apropiado. (En modo test, marca la opción más correcta.)",
+      "explicacion": "Correcta: Neoplasia maligna secundaria de meninges cerebrales (C79.32). Neoplasia maligna secundaria de meninges cerebrales: C79.32. C79.31 es cerebro y C79.49 otras partes del sistema nervioso.",
+      "referencia": "Caso a partir de las capturas de eCIE-Maps (lista tabular CIE-10-ES 2026) · C76-C80 · Secundarias",
+      "pistas": [
+        "Es secundaria de meninges cerebrales.",
+        "No es parénquima cerebral.",
+        "Mira C79.3-."
+      ],
+      "media": [],
+      "version": 1,
+      "estado": "publicada"
+    },
+    {
+      "id": 915,
+      "tema_id": 83,
+      "tipo": "code",
+      "dificultad": 3,
+      "enunciado": "Caso clínico: Varón con melanoma cuya biopsia de un nódulo cutáneo a distancia confirma metástasis en piel. Indica el código de la metástasis cutánea. Indica el código más apropiado. (En modo test, marca la opción más correcta.)",
+      "explicacion": "Correcta: Neoplasia maligna secundaria de piel (C79.2). Neoplasia maligna secundaria de piel: C79.2. C43.9 y C44.90 son primarios de piel.",
+      "referencia": "Caso a partir de las capturas de eCIE-Maps (lista tabular CIE-10-ES 2026) · C76-C80 · Secundarias",
+      "pistas": [
+        "Es una metástasis cutánea.",
+        "No es otro primario de piel.",
+        "C79.2 tiene código propio."
+      ],
+      "media": [],
+      "version": 1,
+      "estado": "publicada"
+    },
+    {
+      "id": 916,
+      "tema_id": 83,
+      "tipo": "code",
+      "dificultad": 3,
+      "enunciado": "Caso clínico: Varón de 63 años con carcinoma de pulmón y metástasis en la glándula suprarrenal izquierda. Indica el diagnóstico principal (DP) y los secundarios (DS) en el orden correcto. (En modo test, marca la opción más correcta.)",
+      "explicacion": "Correcta: Neoplasia maligna de parte no especificada, bronquio o pulmón no especificados (C34.90) + Neoplasia maligna secundaria de glándula suprarrenal izquierda (C79.72). Primario (C34.90, pulmón sin especificar) y metástasis suprarrenal izquierda (C79.72). C79.71 es la derecha y C79.70 no especificada.",
+      "referencia": "Caso a partir de las capturas de eCIE-Maps (lista tabular CIE-10-ES 2026) · C76-C80 · Secundarias",
+      "pistas": [
+        "Primero el primario.",
+        "Fíjate en el lado de la suprarrenal.",
+        "Izquierdo: .72."
+      ],
+      "media": [],
+      "version": 1,
+      "estado": "publicada"
+    },
+    {
+      "id": 917,
+      "tema_id": 83,
+      "tipo": "code",
+      "dificultad": 3,
+      "enunciado": "Caso clínico: Varón de 62 años con carcinoma epidermoide de laringe (sin especificar parte). Fumador con dependencia de nicotina (cigarrillos) y dependencia del alcohol, ambas sin complicaciones. Indica el diagnóstico principal (DP) y los secundarios (DS) en el orden correcto. (En modo test, marca la opción más correcta.)",
+      "explicacion": "Correcta: Neoplasia maligna de laringe, no especificada (C32.9) + Dependencia de alcohol, sin complicaciones (F10.20) + Dependencia de nicotina, cigarrillos, sin complicaciones (F17.210). La nota de C32 indica «utilice código adicional» para abuso y dependencia de alcohol (F10.-) y para la dependencia de tabaco (F17.-): neoplasia de laringe (C32.9), dependencia de alcohol (F10.20) y de nicotina (F17.210). Z72.0 es solo consumo.",
+      "referencia": "Caso a partir de las capturas de eCIE-Maps (lista tabular CIE-10-ES 2026) · C30-C39 · Respiratorias",
+      "pistas": [
+        "C32 pide código adicional para tabaco y alcohol.",
+        "Dependencia, no solo consumo.",
+        "La neoplasia va primero."
+      ],
+      "media": [],
+      "version": 1,
+      "estado": "publicada"
+    },
+    {
+      "id": 918,
+      "tema_id": 83,
+      "tipo": "code",
+      "dificultad": 3,
+      "enunciado": "Caso clínico: Varón de 66 años con carcinoma de pulmón de lóbulo inferior izquierdo. Dejó de fumar hace 5 años; tuvo dependencia de tabaco. Indica el diagnóstico principal (DP) y los secundarios (DS) en el orden correcto. (En modo test, marca la opción más correcta.)",
+      "explicacion": "Correcta: Neoplasia maligna de lóbulo inferior, bronquio o pulmón izquierdo (C34.32) + Historia personal de dependencia a nicotina (Z87.891). C34 indica «utilice código adicional» para la historia de dependencia de tabaco (Z87.891): neoplasia del lóbulo inferior izquierdo (C34.32) y Z87.891. Z72.0 sería consumo actual.",
+      "referencia": "Caso a partir de las capturas de eCIE-Maps (lista tabular CIE-10-ES 2026) · C30-C39 · Respiratorias",
+      "pistas": [
+        "C34 pide código adicional del tabaco.",
+        "Es una historia, no un consumo actual.",
+        "Lóbulo inferior izquierdo."
+      ],
+      "media": [],
+      "version": 1,
+      "estado": "publicada"
+    },
+    {
+      "id": 919,
+      "tema_id": 83,
+      "tipo": "code",
+      "dificultad": 3,
+      "enunciado": "Caso clínico: Mujer de 58 años no fumadora, conviviente con un fumador, con carcinoma de pulmón del lóbulo superior derecho. Indica el diagnóstico principal (DP) y los secundarios (DS) en el orden correcto. (En modo test, marca la opción más correcta.)",
+      "explicacion": "Correcta: Neoplasia maligna de lóbulo superior, bronquio o pulmón derecho (C34.11) + Contacto y (sospecha de) exposición al humo de tabaco ambiental (agudo) (crónico) (Z77.22). La nota de C34 recoge la exposición a humo ambiental de tabaco (Z77.22): neoplasia de lóbulo superior derecho (C34.11) y Z77.22. Z57.31 es exposición ocupacional y Z72.0 consumo propio.",
+      "referencia": "Caso a partir de las capturas de eCIE-Maps (lista tabular CIE-10-ES 2026) · C30-C39 · Respiratorias",
+      "pistas": [
+        "C34 pide código adicional para la exposición al humo ambiental.",
+        "Es en el hogar, no laboral.",
+        "No es consumo propio."
+      ],
+      "media": [],
+      "version": 1,
+      "estado": "publicada"
+    },
+    {
+      "id": 920,
+      "tema_id": 83,
+      "tipo": "code",
+      "dificultad": 3,
+      "enunciado": "Caso clínico: Varón de 70 años expuesto al amianto con mesotelioma pleural maligno. Indica el código más apropiado. (En modo test, marca la opción más correcta.)",
+      "explicacion": "Correcta: Mesotelioma de pleura (C45.0). C38 excluye el mesotelioma (C45.-): mesotelioma de pleura, C45.0. C38.4 es neoplasia de pleura no mesotelial y C78.2 una metástasis pleural.",
+      "referencia": "Caso a partir de las capturas de eCIE-Maps (lista tabular CIE-10-ES 2026) · C30-C39 · Respiratorias",
+      "pistas": [
+        "C38 excluye el mesotelioma.",
+        "El mesotelioma tiene su capítulo propio de tejidos mesoteliales.",
+        "C78.2 es secundaria de pleura."
+      ],
+      "media": [],
+      "version": 1,
+      "estado": "publicada"
+    },
+    {
+      "id": 921,
+      "tema_id": 83,
+      "tipo": "code",
+      "dificultad": 3,
+      "enunciado": "Caso clínico: Mujer de 45 años con un tumor carcinoide maligno localizado en el timo. Indica el código más apropiado. (En modo test, marca la opción más correcta.)",
+      "explicacion": "Correcta: Tumor carcinoide maligno de timo (C7A.091). C37 excluye el tumor carcinoide maligno de timo, que se codifica C7A.091. C37 es otra neoplasia maligna de timo y D15.0 una benigna.",
+      "referencia": "Caso a partir de las capturas de eCIE-Maps (lista tabular CIE-10-ES 2026) · C30-C39 · Respiratorias",
+      "pistas": [
+        "C37 excluye el tumor carcinoide de timo.",
+        "Es maligno.",
+        "Está en tumores malignos neuroendocrinos."
+      ],
+      "media": [],
+      "version": 1,
+      "estado": "publicada"
+    },
+    {
+      "id": 922,
+      "tema_id": 83,
+      "tipo": "code",
+      "dificultad": 3,
+      "enunciado": "Caso clínico: Varón de 52 años con lipoma subcutáneo en la pierna izquierda. Indica el código más apropiado. (En modo test, marca la opción más correcta.)",
+      "explicacion": "Correcta: Neoplasia lipomatosa benigna de piel y tejido subcutáneo de pierna izquierda (D17.24). Neoplasia lipomatosa benigna de piel y tejido subcutáneo de pierna izquierda: D17.24. D17.23 es la derecha, D17.20 extremidad no especificada y D17.1 tronco.",
+      "referencia": "Caso a partir de las capturas de eCIE-Maps (lista tabular CIE-10-ES 2026) · D17 · Lipoma",
+      "pistas": [
+        "Es una neoplasia lipomatosa benigna de piel.",
+        "Fíjate en el lado.",
+        "Extremidad inferior: pierna."
+      ],
+      "media": [],
+      "version": 1,
+      "estado": "publicada"
+    },
+    {
+      "id": 923,
+      "tema_id": 83,
+      "tipo": "code",
+      "dificultad": 3,
+      "enunciado": "Caso clínico: Varón de 40 años con un lipoma subcutáneo en el cuello. Indica el código más apropiado. (En modo test, marca la opción más correcta.)",
+      "explicacion": "Correcta: Neoplasia lipomatosa benigna de piel y tejido subcutáneo de cabeza, cara y cuello (D17.0). Neoplasia lipomatosa benigna de piel y tejido subcutáneo de cabeza, cara y cuello: D17.0.",
+      "referencia": "Caso a partir de las capturas de eCIE-Maps (lista tabular CIE-10-ES 2026) · D17 · Lipoma",
+      "pistas": [
+        "Cabeza, cara y cuello están juntos.",
+        "No uses «no especificada».",
+        "No es tronco."
+      ],
+      "media": [],
+      "version": 1,
+      "estado": "publicada"
+    },
+    {
+      "id": 924,
+      "tema_id": 83,
+      "tipo": "code",
+      "dificultad": 3,
+      "enunciado": "Caso clínico: Mujer de 57 años con un lipoma localizado en el retroperitoneo. Indica el código más apropiado. (En modo test, marca la opción más correcta.)",
+      "explicacion": "Correcta: Neoplasia lipomatosa benigna de otros sitios (D17.79). D17.5 (órganos intraabdominales) excluye la neoplasia lipomatosa benigna de peritoneo y retroperitoneo (D17.79): lipoma retroperitoneal, D17.79.",
+      "referencia": "Caso a partir de las capturas de eCIE-Maps (lista tabular CIE-10-ES 2026) · D17 · Lipoma",
+      "pistas": [
+        "Mira el Excluye 1 de D17.5.",
+        "El retroperitoneo está en «otros sitios».",
+        "No es un órgano intraabdominal."
+      ],
+      "media": [],
+      "version": 1,
+      "estado": "publicada"
+    },
+    {
+      "id": 925,
+      "tema_id": 83,
+      "tipo": "code",
+      "dificultad": 3,
+      "enunciado": "Caso clínico: Mujer de 38 años con metrorragias y un leiomioma uterino submucoso. Indica el código más apropiado. (En modo test, marca la opción más correcta.)",
+      "explicacion": "Correcta: Leiomioma submucoso de útero (D25.0). Leiomioma submucoso de útero: D25.0. D25.1 es intramural, D25.2 subseroso y D25.9 no especificado.",
+      "referencia": "Caso a partir de las capturas de eCIE-Maps (lista tabular CIE-10-ES 2026) · D25 · Leiomioma",
+      "pistas": [
+        "Localización dentro de la pared uterina.",
+        "Submucoso: bajo el endometrio.",
+        "D25.9 es no especificado."
+      ],
+      "media": [],
+      "version": 1,
+      "estado": "publicada"
+    },
+    {
+      "id": 926,
+      "tema_id": 83,
+      "tipo": "code",
+      "dificultad": 3,
+      "enunciado": "Caso clínico: Mujer de 44 años con un mioma uterino subseroso asintomático. Indica el código más apropiado. (En modo test, marca la opción más correcta.)",
+      "explicacion": "Correcta: Leiomioma subseroso de útero (D25.2). Leiomioma subseroso de útero (leiomioma de útero subperitoneal): D25.2. El fibroma o mioma uterino se incluye en D25.",
+      "referencia": "Caso a partir de las capturas de eCIE-Maps (lista tabular CIE-10-ES 2026) · D25 · Leiomioma",
+      "pistas": [
+        "Mioma = leiomioma.",
+        "Subseroso: bajo el peritoneo.",
+        "Las tres localizaciones tienen código propio."
+      ],
+      "media": [],
+      "version": 1,
+      "estado": "publicada"
+    },
+    {
+      "id": 927,
+      "tema_id": 83,
+      "tipo": "code",
+      "dificultad": 3,
+      "enunciado": "Caso clínico: Varón de 65 años que acude a revisión de seguimiento tras un cáncer de pulmón tratado hace 3 años, sin evidencia de enfermedad. Exfumador, con historia de dependencia de tabaco. Indica el diagnóstico principal (DP) y los secundarios (DS) en el orden correcto. (En modo test, marca la opción más correcta.)",
+      "explicacion": "Correcta: Contacto para reconocimiento médico de seguimiento después de finalizar un tratamiento de neoplasia maligna (Z08) + Historia personal de otra neoplasia maligna de bronquios y pulmón (Z85.118) + Historia personal de dependencia a nicotina (Z87.891). La nota de Z85 indica «codifique primero cualquier reconocimiento médico de seguimiento (Z08)» y «utilice código adicional» para la historia de dependencia de tabaco (Z87.891): Z08, historia personal de otra neoplasia maligna de bronquio y pulmón (Z85.118) y Z87.891.",
+      "referencia": "Caso a partir de las capturas de eCIE-Maps (lista tabular CIE-10-ES 2026) · Z85 · Historia personal",
+      "pistas": [
+        "Z85 pide codificar primero el seguimiento.",
+        "No hay neoplasia activa.",
+        "Z85 pide código adicional para la historia de tabaco."
+      ],
+      "media": [],
+      "version": 1,
+      "estado": "publicada"
+    },
+    {
+      "id": 928,
+      "tema_id": 83,
+      "tipo": "code",
+      "dificultad": 3,
+      "enunciado": "Caso clínico: Varón de 70 años en revisión programada; fue operado de un cáncer de próstata hace 2 años y no hay evidencia de enfermedad. Indica el diagnóstico principal (DP) y los secundarios (DS) en el orden correcto. (En modo test, marca la opción más correcta.)",
+      "explicacion": "Correcta: Contacto para reconocimiento médico de seguimiento después de finalizar un tratamiento de neoplasia maligna (Z08) + Historia personal de neoplasia maligna de próstata (Z85.46). Seguimiento tras tratamiento (Z08) y después historia personal de neoplasia maligna de próstata (Z85.46). C61 se reserva para la enfermedad activa o en tratamiento.",
+      "referencia": "Caso a partir de las capturas de eCIE-Maps (lista tabular CIE-10-ES 2026) · Z85 · Historia personal",
+      "pistas": [
+        "Es un seguimiento.",
+        "No hay enfermedad activa.",
+        "Z85 pide Z08 primero."
+      ],
+      "media": [],
+      "version": 1,
+      "estado": "publicada"
+    },
+    {
+      "id": 929,
+      "tema_id": 83,
+      "tipo": "code",
+      "dificultad": 3,
+      "enunciado": "Caso clínico: Mujer de 62 años ingresada por neumonía; tuvo un carcinoma urotelial de vejiga resecado hace 5 años, sin evidencia de enfermedad. Indica el código del antecedente. Indica el código más apropiado. (En modo test, marca la opción más correcta.)",
+      "explicacion": "Correcta: Historia personal de neoplasia maligna de vejiga (Z85.51). Historia personal de neoplasia maligna de vejiga: Z85.51. C67.9 sería enfermedad activa; Z85.52 es de riñón.",
+      "referencia": "Caso a partir de las capturas de eCIE-Maps (lista tabular CIE-10-ES 2026) · Z85 · Historia personal",
+      "pistas": [
+        "No hay neoplasia activa.",
+        "Z85 es historia personal de neoplasia maligna.",
+        "Vejiga, no riñón."
+      ],
+      "media": [],
+      "version": 1,
+      "estado": "publicada"
+    },
+    {
+      "id": 930,
+      "tema_id": 83,
+      "tipo": "code",
+      "dificultad": 3,
+      "enunciado": "Caso clínico: Mujer de 40 años con antecedente de carcinoma in situ de cuello uterino tratado, sin enfermedad actual. Indica el código del antecedente. Indica el código más apropiado. (En modo test, marca la opción más correcta.)",
+      "explicacion": "Correcta: Historia personal de neoplasia in situ de cuello uterino (Z86.001). Z85 tiene un Excluye 2 para la historia personal de carcinoma in situ (Z86.00-): historia personal de neoplasia in situ de cuello uterino, Z86.001. Z85.41 es de neoplasia maligna invasiva.",
+      "referencia": "Caso a partir de las capturas de eCIE-Maps (lista tabular CIE-10-ES 2026) · Z85 · Historia personal",
+      "pistas": [
+        "Z85 excluye el carcinoma in situ.",
+        "In situ tiene su propia historia personal.",
+        "Z86.00 no es código final."
+      ],
+      "media": [],
+      "version": 1,
+      "estado": "publicada"
+    },
+    {
+      "id": 931,
+      "tema_id": 83,
+      "tipo": "code",
+      "dificultad": 3,
+      "enunciado": "Caso clínico: Varón de 69 años ingresado por neumonía; es portador de una colostomía permanente sin complicaciones. Indica el código de la colostomía. Indica el código más apropiado. (En modo test, marca la opción más correcta.)",
+      "explicacion": "Correcta: Estado de colostomía (Z93.3). Estado de colostomía: Z93.3. Z43.3 sería un contacto para cuidados de la colostomía y K94.09 una complicación.",
+      "referencia": "Caso a partir de las capturas de eCIE-Maps (lista tabular CIE-10-ES 2026) · Z93-Z99 · Estados",
+      "pistas": [
+        "No se ha ingresado por el estoma.",
+        "Es un estado.",
+        "Z43 es para cuidados del estoma."
+      ],
+      "media": [],
+      "version": 1,
+      "estado": "publicada"
+    },
+    {
+      "id": 932,
+      "tema_id": 83,
+      "tipo": "code",
+      "dificultad": 3,
+      "enunciado": "Caso clínico: Varón de 66 años con colostomía que acude a urgencias por sangrado a través del estoma. Indica el código más apropiado. (En modo test, marca la opción más correcta.)",
+      "explicacion": "Correcta: Hemorragia de colostomía (K94.01). Z93 excluye las complicaciones de estoma (K94.-): hemorragia de colostomía, K94.01. Z93.3 es solo el estado y Z43.3 los cuidados.",
+      "referencia": "Caso a partir de las capturas de eCIE-Maps (lista tabular CIE-10-ES 2026) · Z93-Z99 · Estados",
+      "pistas": [
+        "Z93 excluye las complicaciones de estoma.",
+        "Hay sangrado.",
+        "Busca complicaciones de colostomía."
+      ],
+      "media": [],
+      "version": 1,
+      "estado": "publicada"
+    },
+    {
+      "id": 933,
+      "tema_id": 83,
+      "tipo": "code",
+      "dificultad": 3,
+      "enunciado": "Caso clínico: Mujer de 50 años con trasplante renal hace 4 años, estable, que acude a consulta de control sin complicaciones. Indica el código más apropiado. (En modo test, marca la opción más correcta.)",
+      "explicacion": "Correcta: Estado de trasplante renal (Z94.0). Estado de trasplante renal: Z94.0. Las complicaciones del trasplante van en T86.- y Z99.2 sería dependencia de diálisis.",
+      "referencia": "Caso a partir de las capturas de eCIE-Maps (lista tabular CIE-10-ES 2026) · Z93-Z99 · Estados",
+      "pistas": [
+        "Z94 es el estado de órgano trasplantado.",
+        "Sin complicaciones.",
+        "Z94 excluye las complicaciones del trasplante."
+      ],
+      "media": [],
+      "version": 1,
+      "estado": "publicada"
+    },
+    {
+      "id": 934,
+      "tema_id": 83,
+      "tipo": "code",
+      "dificultad": 3,
+      "enunciado": "Caso clínico: Varón de 78 años con marcapasos implantado por bloqueo auriculoventricular, ingresado por una fractura de cadera. Indica el código del marcapasos. Indica el código más apropiado. (En modo test, marca la opción más correcta.)",
+      "explicacion": "Correcta: Presencia de marcapasos cardíaco (Z95.0). Presencia de marcapasos cardiaco: Z95.0. Z95.810 es desfibrilador, Z95.2 válvula protésica y Z95.5 stent o injerto coronario.",
+      "referencia": "Caso a partir de las capturas de eCIE-Maps (lista tabular CIE-10-ES 2026) · Z93-Z99 · Estados",
+      "pistas": [
+        "Z95 es presencia de implantes cardiovasculares.",
+        "Marcapasos, no desfibrilador.",
+        "Z95.2 es una válvula."
+      ],
+      "media": [],
+      "version": 1,
+      "estado": "publicada"
+    },
+    {
+      "id": 935,
+      "tema_id": 83,
+      "tipo": "code",
+      "dificultad": 3,
+      "enunciado": "Caso clínico: Varón de 72 años con EPOC grave en oxigenoterapia domiciliaria crónica. Indica el código de la dependencia del oxígeno. Indica el código más apropiado. (En modo test, marca la opción más correcta.)",
+      "explicacion": "Correcta: Dependencia de oxígeno suplementario (Z99.81). Dependencia de oxígeno suplementario: Z99.81. Z99.11 es dependencia de respirador, Z99.3 de silla de ruedas y Z99.89 de otras máquinas.",
+      "referencia": "Caso a partir de las capturas de eCIE-Maps (lista tabular CIE-10-ES 2026) · Z93-Z99 · Estados",
+      "pistas": [
+        "Z99 es dependencia de máquinas y dispositivos.",
+        "Oxígeno suplementario.",
+        "Z99.11 es respirador."
+      ],
+      "media": [],
+      "version": 1,
+      "estado": "publicada"
+    },
+    {
+      "id": 936,
+      "tema_id": 84,
+      "tipo": "code",
+      "dificultad": 3,
+      "enunciado": "Caso clínico: Varón de 66 años con diabetes mellitus tipo 2 en tratamiento con insulina y nefropatía diabética crónica con enfermedad renal crónica en estadio 3b. Indica el diagnóstico principal (DP) y los secundarios (DS) en el orden correcto. (En modo test, marca la opción más correcta.)",
+      "explicacion": "Correcta: Diabetes mellitus tipo 2 con nefropatía diabética crónica (E11.22) + Enfermedad renal crónica, estadio 3b (N18.32) + Uso prolongado (actual) de insulina (Z79.4). La captura de E11.22 indica «utilice código adicional para identificar etapa de la enfermedad renal crónica (N18.1-N18.6)» y la de E11 «utilice código adicional para identificar control de uso de: insulina (Z79.4)»: diabetes con nefropatía crónica (E11.22), estadio 3b (N18.32) y uso de insulina (Z79.4). E11.21 es la nefropatía sin ERC.",
+      "referencia": "Caso a partir de las capturas de eCIE-Maps (lista tabular CIE-10-ES 2026) · E11 · Diabetes tipo 2",
+      "pistas": [
+        "E11.22 pide código adicional para el estadio de la ERC.",
+        "E11 pide código adicional para la insulina.",
+        "La diabetes va primero."
+      ],
+      "media": [],
+      "version": 1,
+      "estado": "publicada"
+    },
+    {
+      "id": 937,
+      "tema_id": 84,
+      "tipo": "code",
+      "dificultad": 3,
+      "enunciado": "Caso clínico: Varón de 63 años con diabetes tipo 2 y enfermedad de Kimmelstiel-Wilson (glomerulosclerosis intercapilar). Indica el código más apropiado. (En modo test, marca la opción más correcta.)",
+      "explicacion": "Correcta: Diabetes mellitus tipo 2 con nefropatía diabética (E11.21). E11.21 (diabetes tipo 2 con nefropatía diabética) incluye la enfermedad de Kimmelstiel-Wilson, la glomerulosclerosis intercapilar y la glomerulonefrosis intracapilar. E11.22 exige nefropatía crónica.",
+      "referencia": "Caso a partir de las capturas de eCIE-Maps (lista tabular CIE-10-ES 2026) · E11 · Diabetes tipo 2",
+      "pistas": [
+        "La glomerulosclerosis intercapilar es nefropatía diabética.",
+        "No se documenta ERC.",
+        "Mira E11.2-."
+      ],
+      "media": [],
+      "version": 1,
+      "estado": "publicada"
+    },
+    {
+      "id": 938,
+      "tema_id": 84,
+      "tipo": "code",
+      "dificultad": 3,
+      "enunciado": "Caso clínico: Mujer de 70 años con diabetes tipo 2 y degeneración tubular renal diabética. Indica el código más apropiado. (En modo test, marca la opción más correcta.)",
+      "explicacion": "Correcta: Diabetes mellitus tipo 2 con otra complicación renal diabética (E11.29). E11.29 (diabetes tipo 2 con otra complicación renal diabética) incluye la degeneración tubular renal.",
+      "referencia": "Caso a partir de las capturas de eCIE-Maps (lista tabular CIE-10-ES 2026) · E11 · Diabetes tipo 2",
+      "pistas": [
+        "La degeneración tubular renal es otra complicación renal.",
+        "Mira E11.2-.",
+        "No es nefropatía glomerular."
+      ],
+      "media": [],
+      "version": 1,
+      "estado": "publicada"
+    },
+    {
+      "id": 939,
+      "tema_id": 84,
+      "tipo": "code",
+      "dificultad": 3,
+      "enunciado": "Caso clínico: Varón de 58 años con diabetes tipo 2 y retinopatía diabética no proliferativa leve con edema macular en el ojo derecho. Indica el código más apropiado. (En modo test, marca la opción más correcta.)",
+      "explicacion": "Correcta: Diabetes mellitus tipo 2 con retinopatía diabética no proliferativa leve con edema macular, ojo derecho (E11.3211). Los códigos de E11.32- llevan un 7.º carácter de lateralidad (1 ojo derecho, 2 izquierdo, 3 bilateral, 9 no especificado): retinopatía no proliferativa leve con edema macular, ojo derecho, E11.3211. E11.3212 es el izquierdo, E11.3291 sin edema y E11.3311 es moderada.",
+      "referencia": "Caso a partir de las capturas de eCIE-Maps (lista tabular CIE-10-ES 2026) · E11 · Diabetes tipo 2",
+      "pistas": [
+        "La retinopatía necesita 7.º carácter de lateralidad.",
+        "Leve y con edema.",
+        "1 = ojo derecho."
+      ],
+      "media": [],
+      "version": 1,
+      "estado": "publicada"
+    },
+    {
+      "id": 940,
+      "tema_id": 84,
+      "tipo": "code",
+      "dificultad": 3,
+      "enunciado": "Caso clínico: Mujer de 61 años con diabetes tipo 2 y retinopatía diabética proliferativa sin edema macular en ambos ojos. Indica el código más apropiado. (En modo test, marca la opción más correcta.)",
+      "explicacion": "Correcta: Diabetes mellitus tipo 2 con retinopatía diabética proliferativa sin edema macular, bilateral (E11.3593). Retinopatía proliferativa sin edema macular, bilateral: E11.3593. E11.3592 es solo el ojo izquierdo, E11.3513 con edema bilateral y E11.3599 ojo no especificado.",
+      "referencia": "Caso a partir de las capturas de eCIE-Maps (lista tabular CIE-10-ES 2026) · E11 · Diabetes tipo 2",
+      "pistas": [
+        "Es proliferativa y sin edema.",
+        "Bilateral es 3.",
+        "9 es ojo no especificado."
+      ],
+      "media": [],
+      "version": 1,
+      "estado": "publicada"
+    },
+    {
+      "id": 941,
+      "tema_id": 84,
+      "tipo": "code",
+      "dificultad": 3,
+      "enunciado": "Caso clínico: Varón de 52 años con diabetes tipo 2 y retinopatía proliferativa con desprendimiento de retina por tracción que afecta a la mácula, en el ojo izquierdo. Indica el código más apropiado. (En modo test, marca la opción más correcta.)",
+      "explicacion": "Correcta: Diabetes mellitus tipo 2 con retinopatía diabética proliferativa con desprendimiento de retina por tracción que afecta a la mácula, ojo izquierdo (E11.3522). Retinopatía proliferativa con desprendimiento de retina por tracción que afecta a la mácula, ojo izquierdo: E11.3522. E11.3532 es el que no afecta a la mácula y E11.3542 el asociado a desprendimiento regmatógeno.",
+      "referencia": "Caso a partir de las capturas de eCIE-Maps (lista tabular CIE-10-ES 2026) · E11 · Diabetes tipo 2",
+      "pistas": [
+        "El desprendimiento afecta a la mácula.",
+        "Ojo izquierdo = 2.",
+        "E11.353- es el que no afecta a la mácula."
+      ],
+      "media": [],
+      "version": 1,
+      "estado": "publicada"
+    },
+    {
+      "id": 942,
+      "tema_id": 84,
+      "tipo": "code",
+      "dificultad": 3,
+      "enunciado": "Caso clínico: Mujer de 67 años con diabetes tipo 2 y retinopatía no proliferativa moderada sin edema macular; no se especifica el ojo. Indica el código más apropiado. (En modo test, marca la opción más correcta.)",
+      "explicacion": "Correcta: Diabetes mellitus tipo 2 con retinopatía diabética no proliferativa moderada sin edema macular, ojo no especificado (E11.3399). Retinopatía no proliferativa moderada sin edema macular, ojo no especificado: E11.3399. E11.3391 es el derecho, E11.3299 leve y E11.3499 grave.",
+      "referencia": "Caso a partir de las capturas de eCIE-Maps (lista tabular CIE-10-ES 2026) · E11 · Diabetes tipo 2",
+      "pistas": [
+        "Moderada y sin edema.",
+        "Ojo no especificado = 9.",
+        "Compara leve, moderada y grave."
+      ],
+      "media": [],
+      "version": 1,
+      "estado": "publicada"
+    },
+    {
+      "id": 943,
+      "tema_id": 84,
+      "tipo": "code",
+      "dificultad": 3,
+      "enunciado": "Caso clínico: Varón de 60 años con diabetes tipo 2 y retinopatía no proliferativa grave con edema macular bilateral. Indica el código más apropiado. (En modo test, marca la opción más correcta.)",
+      "explicacion": "Correcta: Diabetes mellitus tipo 2 con retinopatía diabética no proliferativa grave con edema macular, bilateral (E11.3413). Retinopatía no proliferativa grave con edema macular, bilateral: E11.3413. E11.3411 es el derecho, E11.3419 ojo no especificado y E11.3313 moderada.",
+      "referencia": "Caso a partir de las capturas de eCIE-Maps (lista tabular CIE-10-ES 2026) · E11 · Diabetes tipo 2",
+      "pistas": [
+        "Grave, con edema.",
+        "Bilateral = 3.",
+        "Moderada es E11.33-."
+      ],
+      "media": [],
+      "version": 1,
+      "estado": "publicada"
+    },
+    {
+      "id": 944,
+      "tema_id": 84,
+      "tipo": "code",
+      "dificultad": 3,
+      "enunciado": "Caso clínico: Mujer de 64 años con diabetes tipo 2 y edema macular diabético resuelto tras tratamiento, en el ojo izquierdo. Indica el código más apropiado. (En modo test, marca la opción más correcta.)",
+      "explicacion": "Correcta: Diabetes mellitus tipo 2 con edema macular diabético resuelto después de tratamiento, ojo izquierdo (E11.37X2). Edema macular diabético resuelto después de tratamiento, ojo izquierdo: E11.37X2. E11.37X1 es el derecho, E11.37X3 bilateral y E11.311 retinopatía con edema macular activo.",
+      "referencia": "Caso a partir de las capturas de eCIE-Maps (lista tabular CIE-10-ES 2026) · E11 · Diabetes tipo 2",
+      "pistas": [
+        "El edema ya está resuelto.",
+        "Lleva una X de relleno antes del 7.º carácter.",
+        "Izquierdo = 2."
+      ],
+      "media": [],
+      "version": 1,
+      "estado": "publicada"
+    },
+    {
+      "id": 945,
+      "tema_id": 84,
+      "tipo": "code",
+      "dificultad": 3,
+      "enunciado": "Caso clínico: Varón de 72 años con diabetes tipo 2 y retinopatía diabética sin especificar el tipo, con edema macular. Indica el código más apropiado. (En modo test, marca la opción más correcta.)",
+      "explicacion": "Correcta: Diabetes mellitus tipo 2 con retinopatía diabética no especificada con edema macular (E11.311). Retinopatía diabética no especificada con edema macular: E11.311. E11.319 es sin edema y E11.39 otras complicaciones oftálmicas.",
+      "referencia": "Caso a partir de las capturas de eCIE-Maps (lista tabular CIE-10-ES 2026) · E11 · Diabetes tipo 2",
+      "pistas": [
+        "La retinopatía no está especificada como proliferativa ni no proliferativa.",
+        "Hay edema macular.",
+        "No lleva 7.º carácter."
+      ],
+      "media": [],
+      "version": 1,
+      "estado": "publicada"
+    },
+    {
+      "id": 946,
+      "tema_id": 84,
+      "tipo": "code",
+      "dificultad": 3,
+      "enunciado": "Caso clínico: Varón de 69 años con diabetes tipo 2 y neuropatía diabética sin más especificación. Indica el código más apropiado. (En modo test, marca la opción más correcta.)",
+      "explicacion": "Correcta: Diabetes mellitus tipo 2 con neuropatía diabética, no especificada (E11.40). Neuropatía diabética no especificada: E11.40. E11.42 es polineuropatía, E11.49 otras complicaciones neurológicas y E11.9 sin complicaciones.",
+      "referencia": "Caso a partir de las capturas de eCIE-Maps (lista tabular CIE-10-ES 2026) · E11 · Diabetes tipo 2",
+      "pistas": [
+        "No se indica el tipo de neuropatía.",
+        "E11.4- se divide por tipo.",
+        "No uses «sin complicaciones»."
+      ],
+      "media": [],
+      "version": 1,
+      "estado": "publicada"
+    },
+    {
+      "id": 947,
+      "tema_id": 84,
+      "tipo": "code",
+      "dificultad": 3,
+      "enunciado": "Caso clínico: Mujer de 62 años con diabetes tipo 2 y gastroparesia diabética. Indica el código más apropiado. (En modo test, marca la opción más correcta.)",
+      "explicacion": "Correcta: Diabetes mellitus tipo 2 con (poli)neuropatía autónoma diabética (E11.43). E11.43 (diabetes tipo 2 con (poli)neuropatía autónoma diabética) incluye la gastroparesia diabética.",
+      "referencia": "Caso a partir de las capturas de eCIE-Maps (lista tabular CIE-10-ES 2026) · E11 · Diabetes tipo 2",
+      "pistas": [
+        "La gastroparesia diabética se incluye en un código de neuropatía.",
+        "Es neuropatía autónoma.",
+        "Mira E11.4-."
+      ],
+      "media": [],
+      "version": 1,
+      "estado": "publicada"
+    },
+    {
+      "id": 948,
+      "tema_id": 84,
+      "tipo": "code",
+      "dificultad": 3,
+      "enunciado": "Caso clínico: Varón de 65 años con diabetes tipo 2 y amiotrofia diabética con debilidad y atrofia del muslo. Indica el código más apropiado. (En modo test, marca la opción más correcta.)",
+      "explicacion": "Correcta: Diabetes mellitus tipo 2 con amiotrofia diabética (E11.44). Diabetes tipo 2 con amiotrofia diabética: E11.44. E11.42 es polineuropatía, E11.41 mononeuropatía y E11.49 otras complicaciones neurológicas.",
+      "referencia": "Caso a partir de las capturas de eCIE-Maps (lista tabular CIE-10-ES 2026) · E11 · Diabetes tipo 2",
+      "pistas": [
+        "Hay un código específico para la amiotrofia.",
+        "No es polineuropatía.",
+        "Mira E11.4-."
+      ],
+      "media": [],
+      "version": 1,
+      "estado": "publicada"
+    },
+    {
+      "id": 949,
+      "tema_id": 84,
+      "tipo": "code",
+      "dificultad": 3,
+      "enunciado": "Caso clínico: Varón de 74 años con diabetes tipo 2 y enfermedad arterial periférica con gangrena diabética en un dedo del pie. Indica el código más apropiado. (En modo test, marca la opción más correcta.)",
+      "explicacion": "Correcta: Diabetes mellitus tipo 2 con angiopatía periférica diabética con gangrena (E11.52). E11.52 (diabetes tipo 2 con angiopatía periférica diabética con gangrena) incluye la gangrena diabética. E11.51 es sin gangrena.",
+      "referencia": "Caso a partir de las capturas de eCIE-Maps (lista tabular CIE-10-ES 2026) · E11 · Diabetes tipo 2",
+      "pistas": [
+        "La gangrena diabética se incluye en un código combinado.",
+        "Hay angiopatía periférica.",
+        "Con gangrena."
+      ],
+      "media": [],
+      "version": 1,
+      "estado": "publicada"
+    },
+    {
+      "id": 950,
+      "tema_id": 84,
+      "tipo": "code",
+      "dificultad": 3,
+      "enunciado": "Caso clínico: Mujer de 68 años con diabetes tipo 2 y artropatía de Charcot en el pie. Indica el código más apropiado. (En modo test, marca la opción más correcta.)",
+      "explicacion": "Correcta: Diabetes mellitus tipo 2 con artropatía neuropática diabética (E11.610). E11.610 (diabetes tipo 2 con artropatía neuropática diabética) incluye las articulaciones de Charcot. E11.618 es otra artropatía diabética.",
+      "referencia": "Caso a partir de las capturas de eCIE-Maps (lista tabular CIE-10-ES 2026) · E11 · Diabetes tipo 2",
+      "pistas": [
+        "Las articulaciones de Charcot tienen código propio.",
+        "Es artropatía neuropática.",
+        "Mira E11.61-."
+      ],
+      "media": [],
+      "version": 1,
+      "estado": "publicada"
+    },
+    {
+      "id": 951,
+      "tema_id": 84,
+      "tipo": "code",
+      "dificultad": 3,
+      "enunciado": "Caso clínico: Mujer de 45 años con diabetes tipo 2 y necrobiosis lipoídica diabética en la espinilla. Indica el código más apropiado. (En modo test, marca la opción más correcta.)",
+      "explicacion": "Correcta: Diabetes mellitus tipo 2 con dermatitis diabética (E11.620). E11.620 (diabetes tipo 2 con dermatitis diabética) incluye la necrobiosis lipoídica diabética.",
+      "referencia": "Caso a partir de las capturas de eCIE-Maps (lista tabular CIE-10-ES 2026) · E11 · Diabetes tipo 2",
+      "pistas": [
+        "La necrobiosis lipoídica se incluye en el código de dermatitis.",
+        "No es una úlcera.",
+        "Mira E11.62-."
+      ],
+      "media": [],
+      "version": 1,
+      "estado": "publicada"
+    },
+    {
+      "id": 952,
+      "tema_id": 84,
+      "tipo": "code",
+      "dificultad": 3,
+      "enunciado": "Caso clínico: Varón de 70 años con diabetes tipo 2 y úlcera diabética en el talón derecho limitada a la piel. Indica el diagnóstico principal (DP) y los secundarios (DS) en el orden correcto. (En modo test, marca la opción más correcta.)",
+      "explicacion": "Correcta: Diabetes mellitus tipo 2 con úlcera en pie (E11.621) + Úlcera crónica no debida a presión de talón y mediopie derechos, limitada a pérdida cutánea (L97.411). La captura de E11.621 indica «utilice código adicional para identificar localización de la(s) úlcera(s) (L97.4-, L97.5-)»: diabetes con úlcera en pie (E11.621) y úlcera crónica de talón y mediopié derechos limitada a pérdida cutánea (L97.411). L97.511 sería otra parte del pie.",
+      "referencia": "Caso a partir de las capturas de eCIE-Maps (lista tabular CIE-10-ES 2026) · E11 · Diabetes tipo 2",
+      "pistas": [
+        "E11.621 pide código adicional de localización de la úlcera.",
+        "La diabetes va primero.",
+        "Talón y mediopié derechos."
+      ],
+      "media": [],
+      "version": 1,
+      "estado": "publicada"
+    },
+    {
+      "id": 953,
+      "tema_id": 84,
+      "tipo": "code",
+      "dificultad": 3,
+      "enunciado": "Caso clínico: Mujer de 56 años con diabetes tipo 2 y periodontitis, documentada como enfermedad periodontal diabética. Indica el código más apropiado. (En modo test, marca la opción más correcta.)",
+      "explicacion": "Correcta: Diabetes mellitus tipo 2 con enfermedad periodontal (E11.630). Diabetes tipo 2 con enfermedad periodontal: E11.630. E11.638 es otras complicaciones orales y K05.30 una periodontitis sin relación con la diabetes.",
+      "referencia": "Caso a partir de las capturas de eCIE-Maps (lista tabular CIE-10-ES 2026) · E11 · Diabetes tipo 2",
+      "pistas": [
+        "Hay un código de diabetes con enfermedad periodontal.",
+        "No uses solo el código de periodontitis.",
+        "Mira E11.63-."
+      ],
+      "media": [],
+      "version": 1,
+      "estado": "publicada"
+    },
+    {
+      "id": 954,
+      "tema_id": 84,
+      "tipo": "code",
+      "dificultad": 3,
+      "enunciado": "Caso clínico: Varón de 75 años con diabetes tipo 2 que ingresa por hipoglucemia sin coma con glucemia de 48 mg/dl (nivel 2 de hipoglucemia). Indica el diagnóstico principal (DP) y los secundarios (DS) en el orden correcto. (En modo test, marca la opción más correcta.)",
+      "explicacion": "Correcta: Diabetes mellitus tipo 2 con hipoglucemia sin coma (E11.649) + Nivel 2 de hipoglucemia (E16.A2). La captura de E11.64 indica «utilice código adicional para el nivel de hipoglucemia (E16.A-)»: diabetes tipo 2 con hipoglucemia sin coma (E11.649) y nivel 2 de hipoglucemia (E16.A2). E16.A1 es el nivel 1 y E11.641 con coma.",
+      "referencia": "Caso a partir de las capturas de eCIE-Maps (lista tabular CIE-10-ES 2026) · E11 · Diabetes tipo 2",
+      "pistas": [
+        "E11.64 pide código adicional del nivel de hipoglucemia.",
+        "Sin coma.",
+        "Nivel 2."
+      ],
+      "media": [],
+      "version": 1,
+      "estado": "publicada"
+    },
+    {
+      "id": 955,
+      "tema_id": 84,
+      "tipo": "code",
+      "dificultad": 3,
+      "enunciado": "Caso clínico: Varón de 78 años con diabetes tipo 2 que ingresa con estado hiperosmolar hiperglucémico y coma. Indica el código más apropiado. (En modo test, marca la opción más correcta.)",
+      "explicacion": "Correcta: Diabetes mellitus tipo 2 con hiperosmolaridad con coma (E11.01). Diabetes tipo 2 con hiperosmolaridad con coma: E11.01. E11.00 es sin coma, E11.11 cetoacidosis con coma y E11.65 hiperglucemia.",
+      "referencia": "Caso a partir de las capturas de eCIE-Maps (lista tabular CIE-10-ES 2026) · E11 · Diabetes tipo 2",
+      "pistas": [
+        "Hay hiperosmolaridad.",
+        "Con coma.",
+        "No es cetoacidosis."
+      ],
+      "media": [],
+      "version": 1,
+      "estado": "publicada"
+    },
+    {
+      "id": 956,
+      "tema_id": 84,
+      "tipo": "code",
+      "dificultad": 3,
+      "enunciado": "Caso clínico: Mujer de 50 años con diabetes tipo 2 que ingresa con cetoacidosis diabética, sin alteración de la conciencia. Indica el código más apropiado. (En modo test, marca la opción más correcta.)",
+      "explicacion": "Correcta: Diabetes mellitus tipo 2 con cetoacidosis sin coma (E11.10). Diabetes tipo 2 con cetoacidosis sin coma: E11.10. E11.11 sería con coma, E10.10 es tipo 1 y E11.65 hiperglucemia.",
+      "referencia": "Caso a partir de las capturas de eCIE-Maps (lista tabular CIE-10-ES 2026) · E11 · Diabetes tipo 2",
+      "pistas": [
+        "Es tipo 2.",
+        "Sin coma.",
+        "Cetoacidosis, no hiperglucemia sola."
+      ],
+      "media": [],
+      "version": 1,
+      "estado": "publicada"
+    },
+    {
+      "id": 957,
+      "tema_id": 84,
+      "tipo": "code",
+      "dificultad": 3,
+      "enunciado": "Caso clínico: Varón de 64 años con diabetes tipo 2 y «complicaciones diabéticas» sin que se indique cuáles. Indica el código más apropiado. (En modo test, marca la opción más correcta.)",
+      "explicacion": "Correcta: Diabetes mellitus tipo 2 con complicaciones no especificadas (E11.8). Diabetes tipo 2 con complicaciones no especificadas: E11.8. E11.9 es sin complicaciones y E11.69 con otra complicación especificada.",
+      "referencia": "Caso a partir de las capturas de eCIE-Maps (lista tabular CIE-10-ES 2026) · E11 · Diabetes tipo 2",
+      "pistas": [
+        "No se especifica la complicación.",
+        "No es «sin complicaciones».",
+        "E11.8 existe como código sin subdivisión."
+      ],
+      "media": [],
+      "version": 1,
+      "estado": "publicada"
+    },
+    {
+      "id": 958,
+      "tema_id": 84,
+      "tipo": "code",
+      "dificultad": 3,
+      "enunciado": "Caso clínico: Varón de 59 años con diabetes tipo 2 y disfunción eréctil atribuida a la diabetes. Indica el diagnóstico principal (DP) y los secundarios (DS) en el orden correcto. (En modo test, marca la opción más correcta.)",
+      "explicacion": "Correcta: Diabetes mellitus tipo 2 con otra complicación especificada (E11.69) + Disfunción eréctil debida a otras enfermedades clasificadas bajo otro concepto (N52.1). La captura de E11.69 indica «utilice código adicional para identificar complicación»: diabetes tipo 2 con otra complicación especificada (E11.69) y disfunción eréctil debida a otras enfermedades (N52.1). E11.9 sería sin complicaciones.",
+      "referencia": "Caso a partir de las capturas de eCIE-Maps (lista tabular CIE-10-ES 2026) · E11 · Diabetes tipo 2",
+      "pistas": [
+        "E11.69 pide código adicional para identificar la complicación.",
+        "La diabetes va primero.",
+        "La disfunción eréctil debida a otra enfermedad tiene código propio."
+      ],
+      "media": [],
+      "version": 1,
+      "estado": "publicada"
+    },
+    {
+      "id": 959,
+      "tema_id": 84,
+      "tipo": "code",
+      "dificultad": 3,
+      "enunciado": "Caso clínico: Mujer de 60 años con diabetes tipo 2 sin complicaciones, tratada con metformina. Indica el diagnóstico principal (DP) y los secundarios (DS) en el orden correcto. (En modo test, marca la opción más correcta.)",
+      "explicacion": "Correcta: Diabetes mellitus tipo 2 sin complicaciones (E11.9) + Uso prolongado (actual) de medicamentos hipoglucemiantes orales (Z79.84). La nota de E11 indica «utilice código adicional para identificar control de uso de» antidiabéticos o hipoglucemiantes orales (Z79.84): diabetes tipo 2 sin complicaciones (E11.9) y Z79.84. Z79.4 es insulina.",
+      "referencia": "Caso a partir de las capturas de eCIE-Maps (lista tabular CIE-10-ES 2026) · E11 · Diabetes tipo 2",
+      "pistas": [
+        "E11 pide código adicional del control de uso.",
+        "Metformina es un antidiabético oral.",
+        "La diabetes va primero."
+      ],
+      "media": [],
+      "version": 1,
+      "estado": "publicada"
+    },
+    {
+      "id": 960,
+      "tema_id": 84,
+      "tipo": "code",
+      "dificultad": 3,
+      "enunciado": "Caso clínico: Varón de 62 años con diabetes tipo 2 sin complicaciones, tratado con semaglutida inyectable (antidiabético no insulínico). Indica el diagnóstico principal (DP) y los secundarios (DS) en el orden correcto. (En modo test, marca la opción más correcta.)",
+      "explicacion": "Correcta: Diabetes mellitus tipo 2 sin complicaciones (E11.9) + Uso prolongado (actual) de medicamentos antidiabéticos no insulínicos inyectables (Z79.85). La nota de E11 incluye «medicamentos antidiabéticos no insulínicos inyectables (Z79.85)»: diabetes tipo 2 sin complicaciones (E11.9) y Z79.85. Z79.4 es insulina y Z79.84 hipoglucemiantes orales.",
+      "referencia": "Caso a partir de las capturas de eCIE-Maps (lista tabular CIE-10-ES 2026) · E11 · Diabetes tipo 2",
+      "pistas": [
+        "E11 pide código adicional del control de uso.",
+        "Es inyectable pero no es insulina.",
+        "Código nuevo de la edición FY2025."
+      ],
+      "media": [],
+      "version": 1,
+      "estado": "publicada"
+    },
+    {
+      "id": 961,
+      "tema_id": 84,
+      "tipo": "code",
+      "dificultad": 3,
+      "enunciado": "Caso clínico: Mujer de 70 años con diabetes tipo 2 sin complicaciones, tratada con insulina y con metformina. Indica el diagnóstico principal (DP) y los secundarios (DS) en el orden correcto. (En modo test, marca la opción más correcta.)",
+      "explicacion": "Correcta: Diabetes mellitus tipo 2 sin complicaciones (E11.9) + Uso prolongado (actual) de insulina (Z79.4) + Uso prolongado (actual) de medicamentos hipoglucemiantes orales (Z79.84). Cuando se usan insulina y un antidiabético oral se asignan ambos códigos de control de uso: E11.9, Z79.4 (insulina) y Z79.84 (hipoglucemiantes orales).",
+      "referencia": "Caso a partir de las capturas de eCIE-Maps (lista tabular CIE-10-ES 2026) · E11 · Diabetes tipo 2",
+      "pistas": [
+        "Hay dos tipos de tratamiento.",
+        "Insulina y antidiabético oral.",
+        "Se codifican ambos."
+      ],
+      "media": [],
+      "version": 1,
+      "estado": "publicada"
+    },
+    {
+      "id": 962,
+      "tema_id": 84,
+      "tipo": "code",
+      "dificultad": 3,
+      "enunciado": "Caso clínico: Gestante de 30 años con diabetes gestacional controlada con dieta. Indica el código más apropiado. (En modo test, marca la opción más correcta.)",
+      "explicacion": "Correcta: Diabetes mellitus gestacional en el embarazo, con control dietético (O24.410). E11 (y E08, E09, E13) tienen un Excluye 1 para la diabetes gestacional (O24.4-): diabetes mellitus gestacional con control dietético, O24.410. O24.419 es con control no especificado.",
+      "referencia": "Caso a partir de las capturas de eCIE-Maps (lista tabular CIE-10-ES 2026) · E08-E13 · Otras diabetes",
+      "pistas": [
+        "E11 y E13 excluyen la diabetes gestacional.",
+        "Es del capítulo de embarazo.",
+        "Control dietético."
+      ],
+      "media": [],
+      "version": 1,
+      "estado": "publicada"
+    },
+    {
+      "id": 963,
+      "tema_id": 84,
+      "tipo": "code",
+      "dificultad": 3,
+      "enunciado": "Caso clínico: Recién nacido con hiperglucemia persistente diagnosticada como diabetes mellitus neonatal. Indica el código más apropiado. (En modo test, marca la opción más correcta.)",
+      "explicacion": "Correcta: Diabetes mellitus neonatal (P70.2). Las categorías E08, E09, E10, E11 y E13 excluyen la diabetes mellitus neonatal, que se codifica P70.2.",
+      "referencia": "Caso a partir de las capturas de eCIE-Maps (lista tabular CIE-10-ES 2026) · E08-E13 · Otras diabetes",
+      "pistas": [
+        "Las categorías E08-E13 excluyen la diabetes neonatal.",
+        "Es del periodo perinatal.",
+        "No es tipo 1 ni tipo 2."
+      ],
+      "media": [],
+      "version": 1,
+      "estado": "publicada"
+    },
+    {
+      "id": 964,
+      "tema_id": 84,
+      "tipo": "code",
+      "dificultad": 3,
+      "enunciado": "Caso clínico: Mujer de 55 años con hiperglucemia por tratamiento prolongado con prednisona (efecto adverso de corticoide), diagnosticada de diabetes inducida por fármaco con hiperglucemia. Indica el diagnóstico principal (DP) y los secundarios (DS) en el orden correcto. (En modo test, marca la opción más correcta.)",
+      "explicacion": "Correcta: Diabetes mellitus inducida por fármaco o sustancia química con hiperglucemia (E09.65) + Efecto adverso de glucocorticoides y análogos sintéticos, contacto inicial (T38.0X5A). La captura de E09 indica «utilice código adicional de efecto adverso, si procede, para identificar el fármaco (T36-T50 con quinto o sexto carácter 5)»: diabetes inducida por fármaco con hiperglucemia (E09.65) y efecto adverso de glucocorticoides (T38.0X5A).",
+      "referencia": "Caso a partir de las capturas de eCIE-Maps (lista tabular CIE-10-ES 2026) · E08-E13 · Otras diabetes",
+      "pistas": [
+        "E09 pide código adicional de efecto adverso del fármaco.",
+        "La diabetes inducida por fármaco no es tipo 2.",
+        "Efecto adverso: 5.º carácter 5."
+      ],
+      "media": [],
+      "version": 1,
+      "estado": "publicada"
+    },
+    {
+      "id": 965,
+      "tema_id": 84,
+      "tipo": "code",
+      "dificultad": 3,
+      "enunciado": "Caso clínico: Varón de 57 años con diabetes mellitus tras pancreatectomía total, sin complicaciones, tratado con insulina. Indica el diagnóstico principal (DP) y los secundarios (DS) en el orden correcto. (En modo test, marca la opción más correcta.)",
+      "explicacion": "Correcta: Otra diabetes mellitus especificada sin complicaciones (E13.9) + Uso prolongado (actual) de insulina (Z79.4). E11 y E10 excluyen la diabetes postpancreatectomía, que se codifica en E13.-. Con insulina (Z79.4) como código adicional: otra diabetes mellitus especificada sin complicaciones (E13.9) y Z79.4.",
+      "referencia": "Caso a partir de las capturas de eCIE-Maps (lista tabular CIE-10-ES 2026) · E08-E13 · Otras diabetes",
+      "pistas": [
+        "La diabetes postpancreatectomía va en E13.",
+        "No es tipo 1 ni tipo 2.",
+        "E13 pide código adicional de la insulina."
+      ],
+      "media": [],
+      "version": 1,
+      "estado": "publicada"
+    },
+    {
+      "id": 966,
+      "tema_id": 84,
+      "tipo": "code",
+      "dificultad": 3,
+      "enunciado": "Caso clínico: Niño de 10 años con fibrosis quística y diabetes secundaria a la fibrosis quística, sin complicaciones. Indica el diagnóstico principal (DP) y los secundarios (DS) en el orden correcto. (En modo test, marca la opción más correcta.)",
+      "explicacion": "Correcta: Fibrosis quística, no especificada (E84.9) + Diabetes mellitus debida a afección subyacente sin complicaciones (E08.9). La captura de E08 indica «codifique primero la afección subyacente, tal como fibrosis quística (E84.-)»: fibrosis quística no especificada (E84.9) y diabetes debida a afección subyacente sin complicaciones (E08.9).",
+      "referencia": "Caso a partir de las capturas de eCIE-Maps (lista tabular CIE-10-ES 2026) · E08-E13 · Otras diabetes",
+      "pistas": [
+        "E08 pide codificar primero la afección subyacente.",
+        "La diabetes es secundaria.",
+        "No es tipo 1 ni tipo 2."
+      ],
+      "media": [],
+      "version": 1,
+      "estado": "publicada"
+    },
+    {
+      "id": 967,
+      "tema_id": 84,
+      "tipo": "code",
+      "dificultad": 3,
+      "enunciado": "Caso clínico: Mujer de 48 años con síndrome de Cushing y diabetes secundaria al hipercortisolismo, sin complicaciones. Indica el diagnóstico principal (DP) y los secundarios (DS) en el orden correcto. (En modo test, marca la opción más correcta.)",
+      "explicacion": "Correcta: Síndrome de Cushing, no especificado (E24.9) + Diabetes mellitus debida a afección subyacente sin complicaciones (E08.9). E08 incluye en «codifique primero» el síndrome de Cushing (E24.-): síndrome de Cushing no especificado (E24.9) y diabetes debida a afección subyacente sin complicaciones (E08.9).",
+      "referencia": "Caso a partir de las capturas de eCIE-Maps (lista tabular CIE-10-ES 2026) · E08-E13 · Otras diabetes",
+      "pistas": [
+        "E08 pide codificar primero el síndrome de Cushing.",
+        "La diabetes es debida a una afección subyacente.",
+        "Primero la causa."
+      ],
+      "media": [],
+      "version": 1,
+      "estado": "publicada"
+    },
+    {
+      "id": 968,
+      "tema_id": 84,
+      "tipo": "code",
+      "dificultad": 3,
+      "enunciado": "Caso clínico: Varón de 70 años con fibrilación auricular que toma acenocumarol de forma continuada. Indica el código del tratamiento. Indica el código más apropiado. (En modo test, marca la opción más correcta.)",
+      "explicacion": "Correcta: Uso prolongado (actual) de anticoagulantes (Z79.01). Tratamiento farmacológico prolongado (actual) con anticoagulantes: Z79.01. Z79.02 son antitrombóticos y antiplaquetarios, Z79.82 aspirina y Z79.899 otra terapia.",
+      "referencia": "Caso a partir de las capturas de eCIE-Maps (lista tabular CIE-10-ES 2026) · Z77-Z99 · Estados",
+      "pistas": [
+        "Z79 recoge el tratamiento farmacológico prolongado.",
+        "Anticoagulante, no antiagregante.",
+        "No uses «otra terapia»."
+      ],
+      "media": [],
+      "version": 1,
+      "estado": "publicada"
+    },
+    {
+      "id": 969,
+      "tema_id": 84,
+      "tipo": "code",
+      "dificultad": 3,
+      "enunciado": "Caso clínico: Mujer de 62 años que toma ácido acetilsalicílico diario como profilaxis cardiovascular. Indica el código del tratamiento. Indica el código más apropiado. (En modo test, marca la opción más correcta.)",
+      "explicacion": "Correcta: Uso prolongado (actual) de aspirina (Z79.82). Uso prolongado (actual) de aspirina: Z79.82. Z79.01 es anticoagulantes y Z79.02 otros antiplaquetarios.",
+      "referencia": "Caso a partir de las capturas de eCIE-Maps (lista tabular CIE-10-ES 2026) · Z77-Z99 · Estados",
+      "pistas": [
+        "Z79 incluye el consumo prolongado de fármacos profilácticos.",
+        "Es aspirina.",
+        "Tiene código propio."
+      ],
+      "media": [],
+      "version": 1,
+      "estado": "publicada"
+    },
+    {
+      "id": 970,
+      "tema_id": 84,
+      "tipo": "code",
+      "dificultad": 3,
+      "enunciado": "Caso clínico: Varón de 58 años con artritis reumatoide en tratamiento continuado con prednisona oral. Indica el código del tratamiento. Indica el código más apropiado. (En modo test, marca la opción más correcta.)",
+      "explicacion": "Correcta: Uso prolongado (actual) de esteroides sistémicos (Z79.52). Uso prolongado (actual) de esteroides sistémicos: Z79.52. Z79.51 es inhalados y T38.0X5A un efecto adverso, que no consta.",
+      "referencia": "Caso a partir de las capturas de eCIE-Maps (lista tabular CIE-10-ES 2026) · Z77-Z99 · Estados",
+      "pistas": [
+        "Es un corticoide sistémico.",
+        "No hay efecto adverso.",
+        "Z79.51 es inhalado."
+      ],
+      "media": [],
+      "version": 1,
+      "estado": "publicada"
+    },
+    {
+      "id": 971,
+      "tema_id": 84,
+      "tipo": "code",
+      "dificultad": 3,
+      "enunciado": "Caso clínico: Mujer de 40 años cuya madre tuvo un cáncer de mama; no ha tenido cáncer. Indica el código del antecedente. Indica el código más apropiado. (En modo test, marca la opción más correcta.)",
+      "explicacion": "Correcta: Historia familiar de neoplasia maligna de mama (Z80.3). Historia familiar de neoplasia maligna de mama: Z80.3. Z85.3 sería historia personal.",
+      "referencia": "Caso a partir de las capturas de eCIE-Maps (lista tabular CIE-10-ES 2026) · Z77-Z99 · Estados",
+      "pistas": [
+        "Es historia familiar, no personal.",
+        "La localización es la mama.",
+        "Z80 es historia familiar de neoplasia maligna."
+      ],
+      "media": [],
+      "version": 1,
+      "estado": "publicada"
+    },
+    {
+      "id": 972,
+      "tema_id": 84,
+      "tipo": "code",
+      "dificultad": 3,
+      "enunciado": "Caso clínico: Varón de 45 años cuyo padre murió de cáncer de colon. Indica el código del antecedente familiar. Indica el código más apropiado. (En modo test, marca la opción más correcta.)",
+      "explicacion": "Correcta: Historia familiar de neoplasia maligna de órganos digestivos (Z80.0). Historia familiar de neoplasia maligna de órganos digestivos: Z80.0. Z85.038 es historia personal.",
+      "referencia": "Caso a partir de las capturas de eCIE-Maps (lista tabular CIE-10-ES 2026) · Z77-Z99 · Estados",
+      "pistas": [
+        "Es historia familiar.",
+        "El colon es un órgano digestivo.",
+        "Z80.0 recoge los órganos digestivos."
+      ],
+      "media": [],
+      "version": 1,
+      "estado": "publicada"
+    },
+    {
+      "id": 973,
+      "tema_id": 84,
+      "tipo": "code",
+      "dificultad": 3,
+      "enunciado": "Caso clínico: Mujer de 35 años, sana, con padre y abuela con diabetes mellitus. Indica el código del antecedente familiar. Indica el código más apropiado. (En modo test, marca la opción más correcta.)",
+      "explicacion": "Correcta: Historia familiar de diabetes mellitus (Z83.3). Historia familiar de diabetes mellitus: Z83.3. Z83.49 son otras enfermedades endocrinas y E11.9 sería enfermedad actual.",
+      "referencia": "Caso a partir de las capturas de eCIE-Maps (lista tabular CIE-10-ES 2026) · Z77-Z99 · Estados",
+      "pistas": [
+        "Es un antecedente familiar.",
+        "La diabetes tiene código propio en Z83.",
+        "No es una enfermedad actual."
+      ],
+      "media": [],
+      "version": 1,
+      "estado": "publicada"
+    },
+    {
+      "id": 974,
+      "tema_id": 84,
+      "tipo": "code",
+      "dificultad": 3,
+      "enunciado": "Caso clínico: Varón de 50 años cuyo padre tuvo un infarto de miocardio a los 55 años. Indica el código del antecedente familiar. Indica el código más apropiado. (En modo test, marca la opción más correcta.)",
+      "explicacion": "Correcta: Historia familiar de enfermedad cardiaca isquémica y otras enfermedades del aparato circulatorio (Z82.49). Historia familiar de enfermedad cardiaca isquémica y otras enfermedades del aparato circulatorio: Z82.49. Z82.3 es ictus y Z86.79 historia personal.",
+      "referencia": "Caso a partir de las capturas de eCIE-Maps (lista tabular CIE-10-ES 2026) · Z77-Z99 · Estados",
+      "pistas": [
+        "Historia familiar de enfermedad cardiaca isquémica.",
+        "No es un ictus.",
+        "No es historia personal."
+      ],
+      "media": [],
+      "version": 1,
+      "estado": "publicada"
+    },
+    {
+      "id": 975,
+      "tema_id": 84,
+      "tipo": "code",
+      "dificultad": 3,
+      "enunciado": "Caso clínico: Paciente que ingresa por una infección y refiere alergia a la penicilina (sin reacción actual). Indica el código de la alergia. Indica el código más apropiado. (En modo test, marca la opción más correcta.)",
+      "explicacion": "Correcta: Estado de alergia a penicilina (Z88.0). Estado de alergia a penicilina: Z88.0. Z88.1 es otros antibióticos, Z88.2 sulfonamidas y T36.0X5A un efecto adverso actual.",
+      "referencia": "Caso a partir de las capturas de eCIE-Maps (lista tabular CIE-10-ES 2026) · Z77-Z99 · Estados",
+      "pistas": [
+        "Z88 es estado de alergia a fármacos.",
+        "Es una penicilina.",
+        "No hay reacción adversa actual."
+      ],
+      "media": [],
+      "version": 1,
+      "estado": "publicada"
+    },
+    {
+      "id": 976,
+      "tema_id": 84,
+      "tipo": "code",
+      "dificultad": 3,
+      "enunciado": "Caso clínico: Varón de 78 años con amputación transfemoral derecha previa por vasculopatía, ingresado por otro motivo. Indica el código del estado de amputación. Indica el código más apropiado. (En modo test, marca la opción más correcta.)",
+      "explicacion": "Correcta: Ausencia adquirida de pierna derecha por encima de rodilla (Z89.611). Ausencia adquirida de pierna derecha por encima de rodilla: Z89.611. Z89.511 es por debajo de la rodilla y Z89.612 la pierna izquierda.",
+      "referencia": "Caso a partir de las capturas de eCIE-Maps (lista tabular CIE-10-ES 2026) · Z77-Z99 · Estados",
+      "pistas": [
+        "Z89 incluye el estado de amputación.",
+        "Por encima de la rodilla.",
+        "Lado derecho."
+      ],
+      "media": [],
+      "version": 1,
+      "estado": "publicada"
+    },
+    {
+      "id": 977,
+      "tema_id": 84,
+      "tipo": "code",
+      "dificultad": 3,
+      "enunciado": "Caso clínico: Mujer de 55 años esplenectomizada hace 10 años tras un traumatismo, ingresada por neumonía. Indica el código del estado. Indica el código más apropiado. (En modo test, marca la opción más correcta.)",
+      "explicacion": "Correcta: Ausencia adquirida de bazo (Z90.81). Ausencia adquirida de bazo: Z90.81. Z90.89 es de otros órganos.",
+      "referencia": "Caso a partir de las capturas de eCIE-Maps (lista tabular CIE-10-ES 2026) · Z77-Z99 · Estados",
+      "pistas": [
+        "Z90 recoge la pérdida de parte del cuerpo postquirúrgica.",
+        "Falta el bazo.",
+        "Tiene código propio."
+      ],
+      "media": [],
+      "version": 1,
+      "estado": "publicada"
+    },
+    {
+      "id": 978,
+      "tema_id": 84,
+      "tipo": "code",
+      "dificultad": 3,
+      "enunciado": "Caso clínico: Mujer de 62 años mastectomizada a la derecha por un cáncer de mama hace 6 años. Indica el código de la ausencia de mama. Indica el código más apropiado. (En modo test, marca la opción más correcta.)",
+      "explicacion": "Correcta: Ausencia adquirida de mama y pezón derechos (Z90.11). Ausencia adquirida de mama y pezón derechos: Z90.11. Z90.12 es la izquierda y Z85.3 recoge la historia de neoplasia, que es otro concepto.",
+      "referencia": "Caso a partir de las capturas de eCIE-Maps (lista tabular CIE-10-ES 2026) · Z77-Z99 · Estados",
+      "pistas": [
+        "Z90 es ausencia adquirida de órganos.",
+        "Mama derecha.",
+        "Z85.3 es historia de la neoplasia."
+      ],
+      "media": [],
+      "version": 1,
+      "estado": "publicada"
+    },
+    {
+      "id": 979,
+      "tema_id": 84,
+      "tipo": "code",
+      "dificultad": 3,
+      "enunciado": "Caso clínico: Mujer de 52 años a la que se practicó una histerectomía total (útero y cuello) por miomas hace 3 años. Indica el código del estado. Indica el código más apropiado. (En modo test, marca la opción más correcta.)",
+      "explicacion": "Correcta: Ausencia adquirida de ambos, de cuello uterino y de útero (Z90.710). Ausencia adquirida de ambos, de cuello uterino y de útero: Z90.710. Z90.711 es útero con muñón cervical.",
+      "referencia": "Caso a partir de las capturas de eCIE-Maps (lista tabular CIE-10-ES 2026) · Z77-Z99 · Estados",
+      "pistas": [
+        "Faltan útero y cuello.",
+        "Z90.711 deja el muñón cervical.",
+        "Es ausencia adquirida de órganos genitales."
+      ],
+      "media": [],
+      "version": 1,
+      "estado": "publicada"
+    },
+    {
+      "id": 980,
+      "tema_id": 84,
+      "tipo": "code",
+      "dificultad": 3,
+      "enunciado": "Caso clínico: Mujer de 56 años asintomática, sin tratamiento, en menopausia natural. Indica el código del estado. Indica el código más apropiado. (En modo test, marca la opción más correcta.)",
+      "explicacion": "Correcta: Estado de menopausia asintomática (Z78.0). Estado de menopausia asintomática: Z78.0. N95.1 se reserva para estados menopáusicos y climatéricos con síntomas.",
+      "referencia": "Caso a partir de las capturas de eCIE-Maps (lista tabular CIE-10-ES 2026) · Z77-Z99 · Estados",
+      "pistas": [
+        "Es un estado de salud especificado.",
+        "No hay síntomas.",
+        "N95.1 es menopausia sintomática."
+      ],
+      "media": [],
+      "version": 1,
+      "estado": "publicada"
+    },
+    {
+      "id": 981,
+      "tema_id": 84,
+      "tipo": "code",
+      "dificultad": 3,
+      "enunciado": "Caso clínico: Mujer de 38 años en revisión de seguimiento tras haber completado tratamiento de infecciones urinarias de repetición; actualmente asintomática. Indica el diagnóstico principal (DP) y los secundarios (DS) en el orden correcto. (En modo test, marca la opción más correcta.)",
+      "explicacion": "Correcta: Contacto para reconocimiento médico de seguimiento después de finalizar tratamiento de afecciones distintas de neoplasia maligna (Z09) + Historia personal de infecciones del tracto urinario (Z87.440). La captura de Z87 indica «codifique primero cualquier reconocimiento médico de seguimiento después de finalizar tratamiento (Z09)»: Z09 y después historia personal de infecciones del tracto urinario (Z87.440). N39.0 sería infección actual.",
+      "referencia": "Caso a partir de las capturas de eCIE-Maps (lista tabular CIE-10-ES 2026) · Z77-Z99 · Estados",
+      "pistas": [
+        "Z87 pide codificar primero el seguimiento.",
+        "No hay infección actual.",
+        "Historia personal de infecciones urinarias."
+      ],
+      "media": [],
+      "version": 1,
+      "estado": "publicada"
+    },
+    {
+      "id": 982,
+      "tema_id": 84,
+      "tipo": "code",
+      "dificultad": 3,
+      "enunciado": "Caso clínico: Varón de 60 años en revisión sin enfermedad actual; tuvo una embolia pulmonar hace 4 años, resuelta. Indica el código del antecedente. Indica el código más apropiado. (En modo test, marca la opción más correcta.)",
+      "explicacion": "Correcta: Historia personal de embolia pulmonar (Z86.711). Historia personal de embolia pulmonar: Z86.711. I26.99 sería la embolia actual y Z86.718 otro tipo de trombosis venosa.",
+      "referencia": "Caso a partir de las capturas de eCIE-Maps (lista tabular CIE-10-ES 2026) · Z77-Z99 · Estados",
+      "pistas": [
+        "Es una historia personal.",
+        "Embolia pulmonar tiene código propio de historia.",
+        "No hay enfermedad activa."
+      ],
+      "media": [],
+      "version": 1,
+      "estado": "publicada"
+    },
+    {
+      "id": 983,
+      "tema_id": 84,
+      "tipo": "code",
+      "dificultad": 3,
+      "enunciado": "Caso clínico: Paciente con cáncer de mama curado que recibió quimioterapia hace 2 años y consulta por otro motivo. Indica el código del antecedente de tratamiento. Indica el código más apropiado. (En modo test, marca la opción más correcta.)",
+      "explicacion": "Correcta: Historia personal de quimioterapia antineoplásica (Z92.21). Historia personal de quimioterapia antineoplásica: Z92.21. Z92.3 es irradiación y Z51.11 una sesión actual.",
+      "referencia": "Caso a partir de las capturas de eCIE-Maps (lista tabular CIE-10-ES 2026) · Z77-Z99 · Estados",
+      "pistas": [
+        "Z92 es historia personal de tratamiento médico.",
+        "Quimioterapia, no radioterapia.",
+        "No hay sesión actual."
       ],
       "media": [],
       "version": 1,
@@ -29631,7 +32889,7 @@ window.BANCO={
       "id": 2071,
       "pregunta_id": 548,
       "orden": 1,
-      "texto": "E05.91 (Tirotoxicosis, no especificada con crisis tirotóxica o tormenta tiroidea).",
+      "texto": "E05.5 (Crisis tirotóxica).",
       "es_correcta": true
     },
     {
@@ -29645,7 +32903,7 @@ window.BANCO={
       "id": 2073,
       "pregunta_id": 548,
       "orden": 3,
-      "texto": "E05.90 (Tirotoxicosis, no especificada sin crisis tirotóxica ni tormenta tiroidea).",
+      "texto": "E05.9 (Hipertiroidismo no especificado).",
       "es_correcta": false
     },
     {
@@ -29715,28 +32973,28 @@ window.BANCO={
       "id": 2083,
       "pregunta_id": 551,
       "orden": 1,
-      "texto": "F10.920 (Consumo de alcohol no especificado, con intoxicación sin complicaciones).",
+      "texto": "F10.00 (Intoxicación aguda sin complicaciones).",
       "es_correcta": true
     },
     {
       "id": 2084,
       "pregunta_id": 551,
       "orden": 2,
-      "texto": "F10.120 (Abuso de alcohol, con intoxicación, sin complicaciones).",
+      "texto": "F10.01 (Intoxicación con uso perjudicial).",
       "es_correcta": false
     },
     {
       "id": 2085,
       "pregunta_id": 551,
       "orden": 3,
-      "texto": "F10.220 (Dependencia de alcohol con intoxicación, sin complicaciones).",
+      "texto": "F10.02 (Intoxicación con dependencia).",
       "es_correcta": false
     },
     {
       "id": 2086,
       "pregunta_id": 551,
       "orden": 4,
-      "texto": "F10.929 (Consumo de alcohol no especificado, con intoxicación no especificada).",
+      "texto": "F10.08 (Intoxicación con otras complicaciones).",
       "es_correcta": false
     },
     {
@@ -29918,7 +33176,7 @@ window.BANCO={
       "id": 2112,
       "pregunta_id": 558,
       "orden": 2,
-      "texto": "Nódulo tiroideo único no tóxico.",
+      "texto": "Bocio simple no tóxico (Nódulo tiroideo).",
       "es_correcta": true
     },
     {
@@ -36248,6 +39506,5298 @@ window.BANCO={
       "orden": 4,
       "texto": "K83.0",
       "es_correcta": false
+    },
+    {
+      "id": 3017,
+      "pregunta_id": 795,
+      "orden": 1,
+      "texto": "E05.91",
+      "es_correcta": true
+    },
+    {
+      "id": 3018,
+      "pregunta_id": 795,
+      "orden": 2,
+      "texto": "E03.9",
+      "es_correcta": false
+    },
+    {
+      "id": 3019,
+      "pregunta_id": 795,
+      "orden": 3,
+      "texto": "E05.90",
+      "es_correcta": false
+    },
+    {
+      "id": 3020,
+      "pregunta_id": 795,
+      "orden": 4,
+      "texto": "I95.9",
+      "es_correcta": false
+    },
+    {
+      "id": 3021,
+      "pregunta_id": 796,
+      "orden": 1,
+      "texto": "F10.920",
+      "es_correcta": true
+    },
+    {
+      "id": 3022,
+      "pregunta_id": 796,
+      "orden": 2,
+      "texto": "F10.120",
+      "es_correcta": false
+    },
+    {
+      "id": 3023,
+      "pregunta_id": 796,
+      "orden": 3,
+      "texto": "F10.220",
+      "es_correcta": false
+    },
+    {
+      "id": 3024,
+      "pregunta_id": 796,
+      "orden": 4,
+      "texto": "F10.929",
+      "es_correcta": false
+    },
+    {
+      "id": 3025,
+      "pregunta_id": 797,
+      "orden": 1,
+      "texto": "A41.51 + N39.0",
+      "es_correcta": true
+    },
+    {
+      "id": 3026,
+      "pregunta_id": 797,
+      "orden": 2,
+      "texto": "N39.0 + A41.51",
+      "es_correcta": false
+    },
+    {
+      "id": 3027,
+      "pregunta_id": 797,
+      "orden": 3,
+      "texto": "A41.9 + N39.0",
+      "es_correcta": false
+    },
+    {
+      "id": 3028,
+      "pregunta_id": 797,
+      "orden": 4,
+      "texto": "A41.51 + N30.00",
+      "es_correcta": false
+    },
+    {
+      "id": 3029,
+      "pregunta_id": 798,
+      "orden": 1,
+      "texto": "U07.1 + J12.82",
+      "es_correcta": true
+    },
+    {
+      "id": 3030,
+      "pregunta_id": 798,
+      "orden": 2,
+      "texto": "J12.82 + U07.1",
+      "es_correcta": false
+    },
+    {
+      "id": 3031,
+      "pregunta_id": 798,
+      "orden": 3,
+      "texto": "U07.1 + J18.9",
+      "es_correcta": false
+    },
+    {
+      "id": 3032,
+      "pregunta_id": 798,
+      "orden": 4,
+      "texto": "U07.1 + J12.89",
+      "es_correcta": false
+    },
+    {
+      "id": 3033,
+      "pregunta_id": 799,
+      "orden": 1,
+      "texto": "Z21",
+      "es_correcta": true
+    },
+    {
+      "id": 3034,
+      "pregunta_id": 799,
+      "orden": 2,
+      "texto": "B20",
+      "es_correcta": false
+    },
+    {
+      "id": 3035,
+      "pregunta_id": 799,
+      "orden": 3,
+      "texto": "R75",
+      "es_correcta": false
+    },
+    {
+      "id": 3036,
+      "pregunta_id": 799,
+      "orden": 4,
+      "texto": "Z20.6",
+      "es_correcta": false
+    },
+    {
+      "id": 3037,
+      "pregunta_id": 800,
+      "orden": 1,
+      "texto": "B20 + B37.0",
+      "es_correcta": true
+    },
+    {
+      "id": 3038,
+      "pregunta_id": 800,
+      "orden": 2,
+      "texto": "B37.0 + B20",
+      "es_correcta": false
+    },
+    {
+      "id": 3039,
+      "pregunta_id": 800,
+      "orden": 3,
+      "texto": "Z21 + B37.0",
+      "es_correcta": false
+    },
+    {
+      "id": 3040,
+      "pregunta_id": 800,
+      "orden": 4,
+      "texto": "B37.0 + Z21",
+      "es_correcta": false
+    },
+    {
+      "id": 3041,
+      "pregunta_id": 801,
+      "orden": 1,
+      "texto": "A15.0",
+      "es_correcta": true
+    },
+    {
+      "id": 3042,
+      "pregunta_id": 801,
+      "orden": 2,
+      "texto": "A15.9",
+      "es_correcta": false
+    },
+    {
+      "id": 3043,
+      "pregunta_id": 801,
+      "orden": 3,
+      "texto": "A19.9",
+      "es_correcta": false
+    },
+    {
+      "id": 3044,
+      "pregunta_id": 801,
+      "orden": 4,
+      "texto": "B90.9",
+      "es_correcta": false
+    },
+    {
+      "id": 3045,
+      "pregunta_id": 802,
+      "orden": 1,
+      "texto": "A04.71",
+      "es_correcta": true
+    },
+    {
+      "id": 3046,
+      "pregunta_id": 802,
+      "orden": 2,
+      "texto": "A04.72",
+      "es_correcta": false
+    },
+    {
+      "id": 3047,
+      "pregunta_id": 802,
+      "orden": 3,
+      "texto": "A09",
+      "es_correcta": false
+    },
+    {
+      "id": 3048,
+      "pregunta_id": 802,
+      "orden": 4,
+      "texto": "K52.9",
+      "es_correcta": false
+    },
+    {
+      "id": 3049,
+      "pregunta_id": 803,
+      "orden": 1,
+      "texto": "J15.212",
+      "es_correcta": true
+    },
+    {
+      "id": 3050,
+      "pregunta_id": 803,
+      "orden": 2,
+      "texto": "J15.211",
+      "es_correcta": false
+    },
+    {
+      "id": 3051,
+      "pregunta_id": 803,
+      "orden": 3,
+      "texto": "J15.20",
+      "es_correcta": false
+    },
+    {
+      "id": 3052,
+      "pregunta_id": 803,
+      "orden": 4,
+      "texto": "J15.8",
+      "es_correcta": false
+    },
+    {
+      "id": 3053,
+      "pregunta_id": 804,
+      "orden": 1,
+      "texto": "A08.0",
+      "es_correcta": true
+    },
+    {
+      "id": 3054,
+      "pregunta_id": 804,
+      "orden": 2,
+      "texto": "A09",
+      "es_correcta": false
+    },
+    {
+      "id": 3055,
+      "pregunta_id": 804,
+      "orden": 3,
+      "texto": "A08.4",
+      "es_correcta": false
+    },
+    {
+      "id": 3056,
+      "pregunta_id": 804,
+      "orden": 4,
+      "texto": "K52.9",
+      "es_correcta": false
+    },
+    {
+      "id": 3057,
+      "pregunta_id": 805,
+      "orden": 1,
+      "texto": "C50.412",
+      "es_correcta": true
+    },
+    {
+      "id": 3058,
+      "pregunta_id": 805,
+      "orden": 2,
+      "texto": "C50.411",
+      "es_correcta": false
+    },
+    {
+      "id": 3059,
+      "pregunta_id": 805,
+      "orden": 3,
+      "texto": "C50.912",
+      "es_correcta": false
+    },
+    {
+      "id": 3060,
+      "pregunta_id": 805,
+      "orden": 4,
+      "texto": "D05.12",
+      "es_correcta": false
+    },
+    {
+      "id": 3061,
+      "pregunta_id": 806,
+      "orden": 1,
+      "texto": "C18.7 + C78.7",
+      "es_correcta": true
+    },
+    {
+      "id": 3062,
+      "pregunta_id": 806,
+      "orden": 2,
+      "texto": "C78.7 + C18.7",
+      "es_correcta": false
+    },
+    {
+      "id": 3063,
+      "pregunta_id": 806,
+      "orden": 3,
+      "texto": "C18.9 + C78.7",
+      "es_correcta": false
+    },
+    {
+      "id": 3064,
+      "pregunta_id": 806,
+      "orden": 4,
+      "texto": "C18.7 + C22.0",
+      "es_correcta": false
+    },
+    {
+      "id": 3065,
+      "pregunta_id": 807,
+      "orden": 1,
+      "texto": "Z51.11 + C34.11",
+      "es_correcta": true
+    },
+    {
+      "id": 3066,
+      "pregunta_id": 807,
+      "orden": 2,
+      "texto": "C34.11 + Z51.11",
+      "es_correcta": false
+    },
+    {
+      "id": 3067,
+      "pregunta_id": 807,
+      "orden": 3,
+      "texto": "Z51.0 + C34.11",
+      "es_correcta": false
+    },
+    {
+      "id": 3068,
+      "pregunta_id": 807,
+      "orden": 4,
+      "texto": "Z51.11 + C34.91",
+      "es_correcta": false
+    },
+    {
+      "id": 3069,
+      "pregunta_id": 808,
+      "orden": 1,
+      "texto": "D06.9",
+      "es_correcta": true
+    },
+    {
+      "id": 3070,
+      "pregunta_id": 808,
+      "orden": 2,
+      "texto": "C53.9",
+      "es_correcta": false
+    },
+    {
+      "id": 3071,
+      "pregunta_id": 808,
+      "orden": 3,
+      "texto": "D26.0",
+      "es_correcta": false
+    },
+    {
+      "id": 3072,
+      "pregunta_id": 808,
+      "orden": 4,
+      "texto": "D39.0",
+      "es_correcta": false
+    },
+    {
+      "id": 3073,
+      "pregunta_id": 809,
+      "orden": 1,
+      "texto": "D39.11",
+      "es_correcta": true
+    },
+    {
+      "id": 3074,
+      "pregunta_id": 809,
+      "orden": 2,
+      "texto": "D27.0",
+      "es_correcta": false
+    },
+    {
+      "id": 3075,
+      "pregunta_id": 809,
+      "orden": 3,
+      "texto": "C56.1",
+      "es_correcta": false
+    },
+    {
+      "id": 3076,
+      "pregunta_id": 809,
+      "orden": 4,
+      "texto": "D39.10",
+      "es_correcta": false
+    },
+    {
+      "id": 3077,
+      "pregunta_id": 810,
+      "orden": 1,
+      "texto": "G89.3 + C79.51",
+      "es_correcta": true
+    },
+    {
+      "id": 3078,
+      "pregunta_id": 810,
+      "orden": 2,
+      "texto": "C79.51 + G89.3",
+      "es_correcta": false
+    },
+    {
+      "id": 3079,
+      "pregunta_id": 810,
+      "orden": 3,
+      "texto": "G89.29 + C79.51",
+      "es_correcta": false
+    },
+    {
+      "id": 3080,
+      "pregunta_id": 810,
+      "orden": 4,
+      "texto": "R52 + C79.51",
+      "es_correcta": false
+    },
+    {
+      "id": 3081,
+      "pregunta_id": 811,
+      "orden": 1,
+      "texto": "C22.0",
+      "es_correcta": true
+    },
+    {
+      "id": 3082,
+      "pregunta_id": 811,
+      "orden": 2,
+      "texto": "C22.9",
+      "es_correcta": false
+    },
+    {
+      "id": 3083,
+      "pregunta_id": 811,
+      "orden": 3,
+      "texto": "C78.7",
+      "es_correcta": false
+    },
+    {
+      "id": 3084,
+      "pregunta_id": 811,
+      "orden": 4,
+      "texto": "K76.89",
+      "es_correcta": false
+    },
+    {
+      "id": 3085,
+      "pregunta_id": 812,
+      "orden": 1,
+      "texto": "E11.36",
+      "es_correcta": true
+    },
+    {
+      "id": 3086,
+      "pregunta_id": 812,
+      "orden": 2,
+      "texto": "E10.36",
+      "es_correcta": false
+    },
+    {
+      "id": 3087,
+      "pregunta_id": 812,
+      "orden": 3,
+      "texto": "E11.9",
+      "es_correcta": false
+    },
+    {
+      "id": 3088,
+      "pregunta_id": 812,
+      "orden": 4,
+      "texto": "E11.8",
+      "es_correcta": false
+    },
+    {
+      "id": 3089,
+      "pregunta_id": 813,
+      "orden": 1,
+      "texto": "E11.65",
+      "es_correcta": true
+    },
+    {
+      "id": 3090,
+      "pregunta_id": 813,
+      "orden": 2,
+      "texto": "E11.9",
+      "es_correcta": false
+    },
+    {
+      "id": 3091,
+      "pregunta_id": 813,
+      "orden": 3,
+      "texto": "E11.69",
+      "es_correcta": false
+    },
+    {
+      "id": 3092,
+      "pregunta_id": 813,
+      "orden": 4,
+      "texto": "R73.9",
+      "es_correcta": false
+    },
+    {
+      "id": 3093,
+      "pregunta_id": 814,
+      "orden": 1,
+      "texto": "E10.10",
+      "es_correcta": true
+    },
+    {
+      "id": 3094,
+      "pregunta_id": 814,
+      "orden": 2,
+      "texto": "E10.11",
+      "es_correcta": false
+    },
+    {
+      "id": 3095,
+      "pregunta_id": 814,
+      "orden": 3,
+      "texto": "E10.641",
+      "es_correcta": false
+    },
+    {
+      "id": 3096,
+      "pregunta_id": 814,
+      "orden": 4,
+      "texto": "E10.649",
+      "es_correcta": false
+    },
+    {
+      "id": 3097,
+      "pregunta_id": 815,
+      "orden": 1,
+      "texto": "E10.641",
+      "es_correcta": true
+    },
+    {
+      "id": 3098,
+      "pregunta_id": 815,
+      "orden": 2,
+      "texto": "E10.649",
+      "es_correcta": false
+    },
+    {
+      "id": 3099,
+      "pregunta_id": 815,
+      "orden": 3,
+      "texto": "E16.2",
+      "es_correcta": false
+    },
+    {
+      "id": 3100,
+      "pregunta_id": 815,
+      "orden": 4,
+      "texto": "E11.641",
+      "es_correcta": false
+    },
+    {
+      "id": 3101,
+      "pregunta_id": 816,
+      "orden": 1,
+      "texto": "E06.3",
+      "es_correcta": true
+    },
+    {
+      "id": 3102,
+      "pregunta_id": 816,
+      "orden": 2,
+      "texto": "E03.9",
+      "es_correcta": false
+    },
+    {
+      "id": 3103,
+      "pregunta_id": 816,
+      "orden": 3,
+      "texto": "E03.8",
+      "es_correcta": false
+    },
+    {
+      "id": 3104,
+      "pregunta_id": 816,
+      "orden": 4,
+      "texto": "E05.00",
+      "es_correcta": false
+    },
+    {
+      "id": 3105,
+      "pregunta_id": 817,
+      "orden": 1,
+      "texto": "E66.812 + Z68.37",
+      "es_correcta": true
+    },
+    {
+      "id": 3106,
+      "pregunta_id": 817,
+      "orden": 2,
+      "texto": "E66.9 + Z68.37",
+      "es_correcta": false
+    },
+    {
+      "id": 3107,
+      "pregunta_id": 817,
+      "orden": 3,
+      "texto": "E66.811 + Z68.37",
+      "es_correcta": false
+    },
+    {
+      "id": 3108,
+      "pregunta_id": 817,
+      "orden": 4,
+      "texto": "E66.812 + Z68.36",
+      "es_correcta": false
+    },
+    {
+      "id": 3109,
+      "pregunta_id": 818,
+      "orden": 1,
+      "texto": "F32.1",
+      "es_correcta": true
+    },
+    {
+      "id": 3110,
+      "pregunta_id": 818,
+      "orden": 2,
+      "texto": "F32.2",
+      "es_correcta": false
+    },
+    {
+      "id": 3111,
+      "pregunta_id": 818,
+      "orden": 3,
+      "texto": "F32.9",
+      "es_correcta": false
+    },
+    {
+      "id": 3112,
+      "pregunta_id": 818,
+      "orden": 4,
+      "texto": "F33.1",
+      "es_correcta": false
+    },
+    {
+      "id": 3113,
+      "pregunta_id": 819,
+      "orden": 1,
+      "texto": "F20.0",
+      "es_correcta": true
+    },
+    {
+      "id": 3114,
+      "pregunta_id": 819,
+      "orden": 2,
+      "texto": "F20.9",
+      "es_correcta": false
+    },
+    {
+      "id": 3115,
+      "pregunta_id": 819,
+      "orden": 3,
+      "texto": "F20.5",
+      "es_correcta": false
+    },
+    {
+      "id": 3116,
+      "pregunta_id": 819,
+      "orden": 4,
+      "texto": "F22",
+      "es_correcta": false
+    },
+    {
+      "id": 3117,
+      "pregunta_id": 820,
+      "orden": 1,
+      "texto": "F50.012",
+      "es_correcta": true
+    },
+    {
+      "id": 3118,
+      "pregunta_id": 820,
+      "orden": 2,
+      "texto": "F50.011",
+      "es_correcta": false
+    },
+    {
+      "id": 3119,
+      "pregunta_id": 820,
+      "orden": 3,
+      "texto": "F50.013",
+      "es_correcta": false
+    },
+    {
+      "id": 3120,
+      "pregunta_id": 820,
+      "orden": 4,
+      "texto": "F50.019",
+      "es_correcta": false
+    },
+    {
+      "id": 3121,
+      "pregunta_id": 821,
+      "orden": 1,
+      "texto": "F10.230",
+      "es_correcta": true
+    },
+    {
+      "id": 3122,
+      "pregunta_id": 821,
+      "orden": 2,
+      "texto": "F10.239",
+      "es_correcta": false
+    },
+    {
+      "id": 3123,
+      "pregunta_id": 821,
+      "orden": 3,
+      "texto": "F10.231",
+      "es_correcta": false
+    },
+    {
+      "id": 3124,
+      "pregunta_id": 821,
+      "orden": 4,
+      "texto": "F10.130",
+      "es_correcta": false
+    },
+    {
+      "id": 3125,
+      "pregunta_id": 822,
+      "orden": 1,
+      "texto": "F10.231",
+      "es_correcta": true
+    },
+    {
+      "id": 3126,
+      "pregunta_id": 822,
+      "orden": 2,
+      "texto": "F10.232",
+      "es_correcta": false
+    },
+    {
+      "id": 3127,
+      "pregunta_id": 822,
+      "orden": 3,
+      "texto": "F10.230",
+      "es_correcta": false
+    },
+    {
+      "id": 3128,
+      "pregunta_id": 822,
+      "orden": 4,
+      "texto": "F10.221",
+      "es_correcta": false
+    },
+    {
+      "id": 3129,
+      "pregunta_id": 823,
+      "orden": 1,
+      "texto": "G30.1 + F02.80",
+      "es_correcta": true
+    },
+    {
+      "id": 3130,
+      "pregunta_id": 823,
+      "orden": 2,
+      "texto": "F02.80 + G30.1",
+      "es_correcta": false
+    },
+    {
+      "id": 3131,
+      "pregunta_id": 823,
+      "orden": 3,
+      "texto": "G30.9 + F02.80",
+      "es_correcta": false
+    },
+    {
+      "id": 3132,
+      "pregunta_id": 823,
+      "orden": 4,
+      "texto": "G30.1 + F03.90",
+      "es_correcta": false
+    },
+    {
+      "id": 3133,
+      "pregunta_id": 824,
+      "orden": 1,
+      "texto": "M05.79",
+      "es_correcta": true
+    },
+    {
+      "id": 3134,
+      "pregunta_id": 824,
+      "orden": 2,
+      "texto": "M06.9",
+      "es_correcta": false
+    },
+    {
+      "id": 3135,
+      "pregunta_id": 824,
+      "orden": 3,
+      "texto": "M05.9",
+      "es_correcta": false
+    },
+    {
+      "id": 3136,
+      "pregunta_id": 824,
+      "orden": 4,
+      "texto": "M06.09",
+      "es_correcta": false
+    },
+    {
+      "id": 3137,
+      "pregunta_id": 825,
+      "orden": 1,
+      "texto": "I21.4",
+      "es_correcta": true
+    },
+    {
+      "id": 3138,
+      "pregunta_id": 825,
+      "orden": 2,
+      "texto": "I21.3",
+      "es_correcta": false
+    },
+    {
+      "id": 3139,
+      "pregunta_id": 825,
+      "orden": 3,
+      "texto": "I21.A1",
+      "es_correcta": false
+    },
+    {
+      "id": 3140,
+      "pregunta_id": 825,
+      "orden": 4,
+      "texto": "I20.0",
+      "es_correcta": false
+    },
+    {
+      "id": 3141,
+      "pregunta_id": 826,
+      "orden": 1,
+      "texto": "I48.0",
+      "es_correcta": true
+    },
+    {
+      "id": 3142,
+      "pregunta_id": 826,
+      "orden": 2,
+      "texto": "I48.91",
+      "es_correcta": false
+    },
+    {
+      "id": 3143,
+      "pregunta_id": 826,
+      "orden": 3,
+      "texto": "I48.19",
+      "es_correcta": false
+    },
+    {
+      "id": 3144,
+      "pregunta_id": 826,
+      "orden": 4,
+      "texto": "I48.21",
+      "es_correcta": false
+    },
+    {
+      "id": 3145,
+      "pregunta_id": 827,
+      "orden": 1,
+      "texto": "I11.0 + I50.9",
+      "es_correcta": true
+    },
+    {
+      "id": 3146,
+      "pregunta_id": 827,
+      "orden": 2,
+      "texto": "I10 + I50.9",
+      "es_correcta": false
+    },
+    {
+      "id": 3147,
+      "pregunta_id": 827,
+      "orden": 3,
+      "texto": "I50.9 + I11.0",
+      "es_correcta": false
+    },
+    {
+      "id": 3148,
+      "pregunta_id": 827,
+      "orden": 4,
+      "texto": "I11.9 + I50.9",
+      "es_correcta": false
+    },
+    {
+      "id": 3149,
+      "pregunta_id": 828,
+      "orden": 1,
+      "texto": "I63.9",
+      "es_correcta": true
+    },
+    {
+      "id": 3150,
+      "pregunta_id": 828,
+      "orden": 2,
+      "texto": "I61.9",
+      "es_correcta": false
+    },
+    {
+      "id": 3151,
+      "pregunta_id": 828,
+      "orden": 3,
+      "texto": "I62.9",
+      "es_correcta": false
+    },
+    {
+      "id": 3152,
+      "pregunta_id": 828,
+      "orden": 4,
+      "texto": "G45.9",
+      "es_correcta": false
+    },
+    {
+      "id": 3153,
+      "pregunta_id": 829,
+      "orden": 1,
+      "texto": "I82.412",
+      "es_correcta": true
+    },
+    {
+      "id": 3154,
+      "pregunta_id": 829,
+      "orden": 2,
+      "texto": "I82.411",
+      "es_correcta": false
+    },
+    {
+      "id": 3155,
+      "pregunta_id": 829,
+      "orden": 3,
+      "texto": "I82.402",
+      "es_correcta": false
+    },
+    {
+      "id": 3156,
+      "pregunta_id": 829,
+      "orden": 4,
+      "texto": "I82.409",
+      "es_correcta": false
+    },
+    {
+      "id": 3157,
+      "pregunta_id": 830,
+      "orden": 1,
+      "texto": "I20.0",
+      "es_correcta": true
+    },
+    {
+      "id": 3158,
+      "pregunta_id": 830,
+      "orden": 2,
+      "texto": "I20.9",
+      "es_correcta": false
+    },
+    {
+      "id": 3159,
+      "pregunta_id": 830,
+      "orden": 3,
+      "texto": "I21.4",
+      "es_correcta": false
+    },
+    {
+      "id": 3160,
+      "pregunta_id": 830,
+      "orden": 4,
+      "texto": "I25.10",
+      "es_correcta": false
+    },
+    {
+      "id": 3161,
+      "pregunta_id": 831,
+      "orden": 1,
+      "texto": "J13",
+      "es_correcta": true
+    },
+    {
+      "id": 3162,
+      "pregunta_id": 831,
+      "orden": 2,
+      "texto": "J18.9",
+      "es_correcta": false
+    },
+    {
+      "id": 3163,
+      "pregunta_id": 831,
+      "orden": 3,
+      "texto": "J15.9",
+      "es_correcta": false
+    },
+    {
+      "id": 3164,
+      "pregunta_id": 831,
+      "orden": 4,
+      "texto": "J12.9",
+      "es_correcta": false
+    },
+    {
+      "id": 3165,
+      "pregunta_id": 832,
+      "orden": 1,
+      "texto": "J44.1",
+      "es_correcta": true
+    },
+    {
+      "id": 3166,
+      "pregunta_id": 832,
+      "orden": 2,
+      "texto": "J44.0",
+      "es_correcta": false
+    },
+    {
+      "id": 3167,
+      "pregunta_id": 832,
+      "orden": 3,
+      "texto": "J44.9",
+      "es_correcta": false
+    },
+    {
+      "id": 3168,
+      "pregunta_id": 832,
+      "orden": 4,
+      "texto": "J45.901",
+      "es_correcta": false
+    },
+    {
+      "id": 3169,
+      "pregunta_id": 833,
+      "orden": 1,
+      "texto": "J45.41",
+      "es_correcta": true
+    },
+    {
+      "id": 3170,
+      "pregunta_id": 833,
+      "orden": 2,
+      "texto": "J45.40",
+      "es_correcta": false
+    },
+    {
+      "id": 3171,
+      "pregunta_id": 833,
+      "orden": 3,
+      "texto": "J45.901",
+      "es_correcta": false
+    },
+    {
+      "id": 3172,
+      "pregunta_id": 833,
+      "orden": 4,
+      "texto": "J45.51",
+      "es_correcta": false
+    },
+    {
+      "id": 3173,
+      "pregunta_id": 834,
+      "orden": 1,
+      "texto": "J93.11",
+      "es_correcta": true
+    },
+    {
+      "id": 3174,
+      "pregunta_id": 834,
+      "orden": 2,
+      "texto": "J93.12",
+      "es_correcta": false
+    },
+    {
+      "id": 3175,
+      "pregunta_id": 834,
+      "orden": 3,
+      "texto": "J93.83",
+      "es_correcta": false
+    },
+    {
+      "id": 3176,
+      "pregunta_id": 834,
+      "orden": 4,
+      "texto": "J93.9",
+      "es_correcta": false
+    },
+    {
+      "id": 3177,
+      "pregunta_id": 835,
+      "orden": 1,
+      "texto": "J96.01",
+      "es_correcta": true
+    },
+    {
+      "id": 3178,
+      "pregunta_id": 835,
+      "orden": 2,
+      "texto": "J96.00",
+      "es_correcta": false
+    },
+    {
+      "id": 3179,
+      "pregunta_id": 835,
+      "orden": 3,
+      "texto": "J96.11",
+      "es_correcta": false
+    },
+    {
+      "id": 3180,
+      "pregunta_id": 835,
+      "orden": 4,
+      "texto": "J96.21",
+      "es_correcta": false
+    },
+    {
+      "id": 3181,
+      "pregunta_id": 836,
+      "orden": 1,
+      "texto": "I26.92",
+      "es_correcta": true
+    },
+    {
+      "id": 3182,
+      "pregunta_id": 836,
+      "orden": 2,
+      "texto": "I26.02",
+      "es_correcta": false
+    },
+    {
+      "id": 3183,
+      "pregunta_id": 836,
+      "orden": 3,
+      "texto": "I26.99",
+      "es_correcta": false
+    },
+    {
+      "id": 3184,
+      "pregunta_id": 836,
+      "orden": 4,
+      "texto": "I26.94",
+      "es_correcta": false
+    },
+    {
+      "id": 3185,
+      "pregunta_id": 837,
+      "orden": 1,
+      "texto": "J90",
+      "es_correcta": true
+    },
+    {
+      "id": 3186,
+      "pregunta_id": 837,
+      "orden": 2,
+      "texto": "J91.0",
+      "es_correcta": false
+    },
+    {
+      "id": 3187,
+      "pregunta_id": 837,
+      "orden": 3,
+      "texto": "J94.2",
+      "es_correcta": false
+    },
+    {
+      "id": 3188,
+      "pregunta_id": 837,
+      "orden": 4,
+      "texto": "J86.9",
+      "es_correcta": false
+    },
+    {
+      "id": 3189,
+      "pregunta_id": 838,
+      "orden": 1,
+      "texto": "J21.0",
+      "es_correcta": true
+    },
+    {
+      "id": 3190,
+      "pregunta_id": 838,
+      "orden": 2,
+      "texto": "J20.5",
+      "es_correcta": false
+    },
+    {
+      "id": 3191,
+      "pregunta_id": 838,
+      "orden": 3,
+      "texto": "J21.9",
+      "es_correcta": false
+    },
+    {
+      "id": 3192,
+      "pregunta_id": 838,
+      "orden": 4,
+      "texto": "J12.1",
+      "es_correcta": false
+    },
+    {
+      "id": 3193,
+      "pregunta_id": 839,
+      "orden": 1,
+      "texto": "K35.200",
+      "es_correcta": true
+    },
+    {
+      "id": 3194,
+      "pregunta_id": 839,
+      "orden": 2,
+      "texto": "K35.30",
+      "es_correcta": false
+    },
+    {
+      "id": 3195,
+      "pregunta_id": 839,
+      "orden": 3,
+      "texto": "K35.80",
+      "es_correcta": false
+    },
+    {
+      "id": 3196,
+      "pregunta_id": 839,
+      "orden": 4,
+      "texto": "K35.201",
+      "es_correcta": false
+    },
+    {
+      "id": 3197,
+      "pregunta_id": 840,
+      "orden": 1,
+      "texto": "K40.90",
+      "es_correcta": true
+    },
+    {
+      "id": 3198,
+      "pregunta_id": 840,
+      "orden": 2,
+      "texto": "K40.30",
+      "es_correcta": false
+    },
+    {
+      "id": 3199,
+      "pregunta_id": 840,
+      "orden": 3,
+      "texto": "K40.20",
+      "es_correcta": false
+    },
+    {
+      "id": 3200,
+      "pregunta_id": 840,
+      "orden": 4,
+      "texto": "K41.90",
+      "es_correcta": false
+    },
+    {
+      "id": 3201,
+      "pregunta_id": 841,
+      "orden": 1,
+      "texto": "K80.00",
+      "es_correcta": true
+    },
+    {
+      "id": 3202,
+      "pregunta_id": 841,
+      "orden": 2,
+      "texto": "K80.01",
+      "es_correcta": false
+    },
+    {
+      "id": 3203,
+      "pregunta_id": 841,
+      "orden": 3,
+      "texto": "K81.0",
+      "es_correcta": false
+    },
+    {
+      "id": 3204,
+      "pregunta_id": 841,
+      "orden": 4,
+      "texto": "K80.20",
+      "es_correcta": false
+    },
+    {
+      "id": 3205,
+      "pregunta_id": 842,
+      "orden": 1,
+      "texto": "K50.00",
+      "es_correcta": true
+    },
+    {
+      "id": 3206,
+      "pregunta_id": 842,
+      "orden": 2,
+      "texto": "K50.10",
+      "es_correcta": false
+    },
+    {
+      "id": 3207,
+      "pregunta_id": 842,
+      "orden": 3,
+      "texto": "K50.80",
+      "es_correcta": false
+    },
+    {
+      "id": 3208,
+      "pregunta_id": 842,
+      "orden": 4,
+      "texto": "K51.90",
+      "es_correcta": false
+    },
+    {
+      "id": 3209,
+      "pregunta_id": 843,
+      "orden": 1,
+      "texto": "K51.50",
+      "es_correcta": true
+    },
+    {
+      "id": 3210,
+      "pregunta_id": 843,
+      "orden": 2,
+      "texto": "K51.20",
+      "es_correcta": false
+    },
+    {
+      "id": 3211,
+      "pregunta_id": 843,
+      "orden": 3,
+      "texto": "K51.80",
+      "es_correcta": false
+    },
+    {
+      "id": 3212,
+      "pregunta_id": 843,
+      "orden": 4,
+      "texto": "K51.90",
+      "es_correcta": false
+    },
+    {
+      "id": 3213,
+      "pregunta_id": 844,
+      "orden": 1,
+      "texto": "K26.0",
+      "es_correcta": true
+    },
+    {
+      "id": 3214,
+      "pregunta_id": 844,
+      "orden": 2,
+      "texto": "K26.4",
+      "es_correcta": false
+    },
+    {
+      "id": 3215,
+      "pregunta_id": 844,
+      "orden": 3,
+      "texto": "K26.9",
+      "es_correcta": false
+    },
+    {
+      "id": 3216,
+      "pregunta_id": 844,
+      "orden": 4,
+      "texto": "K92.2",
+      "es_correcta": false
+    },
+    {
+      "id": 3217,
+      "pregunta_id": 845,
+      "orden": 1,
+      "texto": "K85.10",
+      "es_correcta": true
+    },
+    {
+      "id": 3218,
+      "pregunta_id": 845,
+      "orden": 2,
+      "texto": "K85.00",
+      "es_correcta": false
+    },
+    {
+      "id": 3219,
+      "pregunta_id": 845,
+      "orden": 3,
+      "texto": "K85.20",
+      "es_correcta": false
+    },
+    {
+      "id": 3220,
+      "pregunta_id": 845,
+      "orden": 4,
+      "texto": "K85.90",
+      "es_correcta": false
+    },
+    {
+      "id": 3221,
+      "pregunta_id": 846,
+      "orden": 1,
+      "texto": "K70.31",
+      "es_correcta": true
+    },
+    {
+      "id": 3222,
+      "pregunta_id": 846,
+      "orden": 2,
+      "texto": "K70.30",
+      "es_correcta": false
+    },
+    {
+      "id": 3223,
+      "pregunta_id": 846,
+      "orden": 3,
+      "texto": "K74.60",
+      "es_correcta": false
+    },
+    {
+      "id": 3224,
+      "pregunta_id": 846,
+      "orden": 4,
+      "texto": "K70.0",
+      "es_correcta": false
+    },
+    {
+      "id": 3225,
+      "pregunta_id": 847,
+      "orden": 1,
+      "texto": "K57.32",
+      "es_correcta": true
+    },
+    {
+      "id": 3226,
+      "pregunta_id": 847,
+      "orden": 2,
+      "texto": "K57.30",
+      "es_correcta": false
+    },
+    {
+      "id": 3227,
+      "pregunta_id": 847,
+      "orden": 3,
+      "texto": "K57.20",
+      "es_correcta": false
+    },
+    {
+      "id": 3228,
+      "pregunta_id": 847,
+      "orden": 4,
+      "texto": "K57.92",
+      "es_correcta": false
+    },
+    {
+      "id": 3229,
+      "pregunta_id": 848,
+      "orden": 1,
+      "texto": "K21.00",
+      "es_correcta": true
+    },
+    {
+      "id": 3230,
+      "pregunta_id": 848,
+      "orden": 2,
+      "texto": "K21.9",
+      "es_correcta": false
+    },
+    {
+      "id": 3231,
+      "pregunta_id": 848,
+      "orden": 3,
+      "texto": "K20.90",
+      "es_correcta": false
+    },
+    {
+      "id": 3232,
+      "pregunta_id": 848,
+      "orden": 4,
+      "texto": "K22.10",
+      "es_correcta": false
+    },
+    {
+      "id": 3233,
+      "pregunta_id": 849,
+      "orden": 1,
+      "texto": "J81.0 + F17.210",
+      "es_correcta": true
+    },
+    {
+      "id": 3234,
+      "pregunta_id": 849,
+      "orden": 2,
+      "texto": "F17.210 + J81.0",
+      "es_correcta": false
+    },
+    {
+      "id": 3235,
+      "pregunta_id": 849,
+      "orden": 3,
+      "texto": "J81.1 + F17.210",
+      "es_correcta": false
+    },
+    {
+      "id": 3236,
+      "pregunta_id": 849,
+      "orden": 4,
+      "texto": "J68.1 + F17.210",
+      "es_correcta": false
+    },
+    {
+      "id": 3237,
+      "pregunta_id": 850,
+      "orden": 1,
+      "texto": "I50.1",
+      "es_correcta": true
+    },
+    {
+      "id": 3238,
+      "pregunta_id": 850,
+      "orden": 2,
+      "texto": "J81.0",
+      "es_correcta": false
+    },
+    {
+      "id": 3239,
+      "pregunta_id": 850,
+      "orden": 3,
+      "texto": "J81.1",
+      "es_correcta": false
+    },
+    {
+      "id": 3240,
+      "pregunta_id": 850,
+      "orden": 4,
+      "texto": "J68.1",
+      "es_correcta": false
+    },
+    {
+      "id": 3241,
+      "pregunta_id": 851,
+      "orden": 1,
+      "texto": "J68.1",
+      "es_correcta": true
+    },
+    {
+      "id": 3242,
+      "pregunta_id": 851,
+      "orden": 2,
+      "texto": "J81.0",
+      "es_correcta": false
+    },
+    {
+      "id": 3243,
+      "pregunta_id": 851,
+      "orden": 3,
+      "texto": "J81.1",
+      "es_correcta": false
+    },
+    {
+      "id": 3244,
+      "pregunta_id": 851,
+      "orden": 4,
+      "texto": "J80",
+      "es_correcta": false
+    },
+    {
+      "id": 3245,
+      "pregunta_id": 852,
+      "orden": 1,
+      "texto": "J18.2",
+      "es_correcta": true
+    },
+    {
+      "id": 3246,
+      "pregunta_id": 852,
+      "orden": 2,
+      "texto": "J81.0",
+      "es_correcta": false
+    },
+    {
+      "id": 3247,
+      "pregunta_id": 852,
+      "orden": 3,
+      "texto": "J18.9",
+      "es_correcta": false
+    },
+    {
+      "id": 3248,
+      "pregunta_id": 852,
+      "orden": 4,
+      "texto": "J18.1",
+      "es_correcta": false
+    },
+    {
+      "id": 3249,
+      "pregunta_id": 853,
+      "orden": 1,
+      "texto": "J80",
+      "es_correcta": true
+    },
+    {
+      "id": 3250,
+      "pregunta_id": 853,
+      "orden": 2,
+      "texto": "P22.0",
+      "es_correcta": false
+    },
+    {
+      "id": 3251,
+      "pregunta_id": 853,
+      "orden": 3,
+      "texto": "J96.00",
+      "es_correcta": false
+    },
+    {
+      "id": 3252,
+      "pregunta_id": 853,
+      "orden": 4,
+      "texto": "J81.0",
+      "es_correcta": false
+    },
+    {
+      "id": 3253,
+      "pregunta_id": 854,
+      "orden": 1,
+      "texto": "A02.0",
+      "es_correcta": true
+    },
+    {
+      "id": 3254,
+      "pregunta_id": 854,
+      "orden": 2,
+      "texto": "A02.9",
+      "es_correcta": false
+    },
+    {
+      "id": 3255,
+      "pregunta_id": 854,
+      "orden": 3,
+      "texto": "A02.1",
+      "es_correcta": false
+    },
+    {
+      "id": 3256,
+      "pregunta_id": 854,
+      "orden": 4,
+      "texto": "A09",
+      "es_correcta": false
+    },
+    {
+      "id": 3257,
+      "pregunta_id": 855,
+      "orden": 1,
+      "texto": "A02.1",
+      "es_correcta": true
+    },
+    {
+      "id": 3258,
+      "pregunta_id": 855,
+      "orden": 2,
+      "texto": "A02.0",
+      "es_correcta": false
+    },
+    {
+      "id": 3259,
+      "pregunta_id": 855,
+      "orden": 3,
+      "texto": "A02.29",
+      "es_correcta": false
+    },
+    {
+      "id": 3260,
+      "pregunta_id": 855,
+      "orden": 4,
+      "texto": "A41.9",
+      "es_correcta": false
+    },
+    {
+      "id": 3261,
+      "pregunta_id": 856,
+      "orden": 1,
+      "texto": "A02.24",
+      "es_correcta": true
+    },
+    {
+      "id": 3262,
+      "pregunta_id": 856,
+      "orden": 2,
+      "texto": "A02.29",
+      "es_correcta": false
+    },
+    {
+      "id": 3263,
+      "pregunta_id": 856,
+      "orden": 3,
+      "texto": "A02.20",
+      "es_correcta": false
+    },
+    {
+      "id": 3264,
+      "pregunta_id": 856,
+      "orden": 4,
+      "texto": "A02.8",
+      "es_correcta": false
+    },
+    {
+      "id": 3265,
+      "pregunta_id": 857,
+      "orden": 1,
+      "texto": "A02.21",
+      "es_correcta": true
+    },
+    {
+      "id": 3266,
+      "pregunta_id": 857,
+      "orden": 2,
+      "texto": "A02.20",
+      "es_correcta": false
+    },
+    {
+      "id": 3267,
+      "pregunta_id": 857,
+      "orden": 3,
+      "texto": "A02.29",
+      "es_correcta": false
+    },
+    {
+      "id": 3268,
+      "pregunta_id": 857,
+      "orden": 4,
+      "texto": "A02.1",
+      "es_correcta": false
+    },
+    {
+      "id": 3269,
+      "pregunta_id": 858,
+      "orden": 1,
+      "texto": "A23.0",
+      "es_correcta": true
+    },
+    {
+      "id": 3270,
+      "pregunta_id": 858,
+      "orden": 2,
+      "texto": "A23.9",
+      "es_correcta": false
+    },
+    {
+      "id": 3271,
+      "pregunta_id": 858,
+      "orden": 3,
+      "texto": "A23.1",
+      "es_correcta": false
+    },
+    {
+      "id": 3272,
+      "pregunta_id": 858,
+      "orden": 4,
+      "texto": "A28.9",
+      "es_correcta": false
+    },
+    {
+      "id": 3273,
+      "pregunta_id": 859,
+      "orden": 1,
+      "texto": "A27.0",
+      "es_correcta": true
+    },
+    {
+      "id": 3274,
+      "pregunta_id": 859,
+      "orden": 2,
+      "texto": "A27.9",
+      "es_correcta": false
+    },
+    {
+      "id": 3275,
+      "pregunta_id": 859,
+      "orden": 3,
+      "texto": "A27.89",
+      "es_correcta": false
+    },
+    {
+      "id": 3276,
+      "pregunta_id": 859,
+      "orden": 4,
+      "texto": "A28.9",
+      "es_correcta": false
+    },
+    {
+      "id": 3277,
+      "pregunta_id": 860,
+      "orden": 1,
+      "texto": "A28.0",
+      "es_correcta": true
+    },
+    {
+      "id": 3278,
+      "pregunta_id": 860,
+      "orden": 2,
+      "texto": "A28.8",
+      "es_correcta": false
+    },
+    {
+      "id": 3279,
+      "pregunta_id": 860,
+      "orden": 3,
+      "texto": "A28.9",
+      "es_correcta": false
+    },
+    {
+      "id": 3280,
+      "pregunta_id": 860,
+      "orden": 4,
+      "texto": "A27.9",
+      "es_correcta": false
+    },
+    {
+      "id": 3281,
+      "pregunta_id": 861,
+      "orden": 1,
+      "texto": "B27.12",
+      "es_correcta": true
+    },
+    {
+      "id": 3282,
+      "pregunta_id": 861,
+      "orden": 2,
+      "texto": "B25.9",
+      "es_correcta": false
+    },
+    {
+      "id": 3283,
+      "pregunta_id": 861,
+      "orden": 3,
+      "texto": "B27.02",
+      "es_correcta": false
+    },
+    {
+      "id": 3284,
+      "pregunta_id": 861,
+      "orden": 4,
+      "texto": "B27.92",
+      "es_correcta": false
+    },
+    {
+      "id": 3285,
+      "pregunta_id": 862,
+      "orden": 1,
+      "texto": "B27.01",
+      "es_correcta": true
+    },
+    {
+      "id": 3286,
+      "pregunta_id": 862,
+      "orden": 2,
+      "texto": "B27.11",
+      "es_correcta": false
+    },
+    {
+      "id": 3287,
+      "pregunta_id": 862,
+      "orden": 3,
+      "texto": "B27.81",
+      "es_correcta": false
+    },
+    {
+      "id": 3288,
+      "pregunta_id": 862,
+      "orden": 4,
+      "texto": "B27.91",
+      "es_correcta": false
+    },
+    {
+      "id": 3289,
+      "pregunta_id": 863,
+      "orden": 1,
+      "texto": "B26.0",
+      "es_correcta": true
+    },
+    {
+      "id": 3290,
+      "pregunta_id": 863,
+      "orden": 2,
+      "texto": "B26.9",
+      "es_correcta": false
+    },
+    {
+      "id": 3291,
+      "pregunta_id": 863,
+      "orden": 3,
+      "texto": "B26.89",
+      "es_correcta": false
+    },
+    {
+      "id": 3292,
+      "pregunta_id": 863,
+      "orden": 4,
+      "texto": "B26.1",
+      "es_correcta": false
+    },
+    {
+      "id": 3293,
+      "pregunta_id": 864,
+      "orden": 1,
+      "texto": "B30.1",
+      "es_correcta": true
+    },
+    {
+      "id": 3294,
+      "pregunta_id": 864,
+      "orden": 2,
+      "texto": "B30.9",
+      "es_correcta": false
+    },
+    {
+      "id": 3295,
+      "pregunta_id": 864,
+      "orden": 3,
+      "texto": "B30.2",
+      "es_correcta": false
+    },
+    {
+      "id": 3296,
+      "pregunta_id": 864,
+      "orden": 4,
+      "texto": "H10.9",
+      "es_correcta": false
+    },
+    {
+      "id": 3297,
+      "pregunta_id": 865,
+      "orden": 1,
+      "texto": "B34.9",
+      "es_correcta": true
+    },
+    {
+      "id": 3298,
+      "pregunta_id": 865,
+      "orden": 2,
+      "texto": "B33.8",
+      "es_correcta": false
+    },
+    {
+      "id": 3299,
+      "pregunta_id": 865,
+      "orden": 3,
+      "texto": "B97.89",
+      "es_correcta": false
+    },
+    {
+      "id": 3300,
+      "pregunta_id": 865,
+      "orden": 4,
+      "texto": "B34.8",
+      "es_correcta": false
+    },
+    {
+      "id": 3301,
+      "pregunta_id": 866,
+      "orden": 1,
+      "texto": "B27.00",
+      "es_correcta": true
+    },
+    {
+      "id": 3302,
+      "pregunta_id": 866,
+      "orden": 2,
+      "texto": "J02.8 + B27.00",
+      "es_correcta": false
+    },
+    {
+      "id": 3303,
+      "pregunta_id": 866,
+      "orden": 3,
+      "texto": "J02.9",
+      "es_correcta": false
+    },
+    {
+      "id": 3304,
+      "pregunta_id": 866,
+      "orden": 4,
+      "texto": "J02.0",
+      "es_correcta": false
+    },
+    {
+      "id": 3305,
+      "pregunta_id": 867,
+      "orden": 1,
+      "texto": "B37.32",
+      "es_correcta": true
+    },
+    {
+      "id": 3306,
+      "pregunta_id": 867,
+      "orden": 2,
+      "texto": "B37.31",
+      "es_correcta": false
+    },
+    {
+      "id": 3307,
+      "pregunta_id": 867,
+      "orden": 3,
+      "texto": "B37.9",
+      "es_correcta": false
+    },
+    {
+      "id": 3308,
+      "pregunta_id": 867,
+      "orden": 4,
+      "texto": "B37.89",
+      "es_correcta": false
+    },
+    {
+      "id": 3309,
+      "pregunta_id": 868,
+      "orden": 1,
+      "texto": "B37.42",
+      "es_correcta": true
+    },
+    {
+      "id": 3310,
+      "pregunta_id": 868,
+      "orden": 2,
+      "texto": "N48.1",
+      "es_correcta": false
+    },
+    {
+      "id": 3311,
+      "pregunta_id": 868,
+      "orden": 3,
+      "texto": "B37.49",
+      "es_correcta": false
+    },
+    {
+      "id": 3312,
+      "pregunta_id": 868,
+      "orden": 4,
+      "texto": "B37.9",
+      "es_correcta": false
+    },
+    {
+      "id": 3313,
+      "pregunta_id": 869,
+      "orden": 1,
+      "texto": "B37.41",
+      "es_correcta": true
+    },
+    {
+      "id": 3314,
+      "pregunta_id": 869,
+      "orden": 2,
+      "texto": "N30.00",
+      "es_correcta": false
+    },
+    {
+      "id": 3315,
+      "pregunta_id": 869,
+      "orden": 3,
+      "texto": "N30.01",
+      "es_correcta": false
+    },
+    {
+      "id": 3316,
+      "pregunta_id": 869,
+      "orden": 4,
+      "texto": "B37.49",
+      "es_correcta": false
+    },
+    {
+      "id": 3317,
+      "pregunta_id": 870,
+      "orden": 1,
+      "texto": "B37.7",
+      "es_correcta": true
+    },
+    {
+      "id": 3318,
+      "pregunta_id": 870,
+      "orden": 2,
+      "texto": "B37.9",
+      "es_correcta": false
+    },
+    {
+      "id": 3319,
+      "pregunta_id": 870,
+      "orden": 3,
+      "texto": "B37.6",
+      "es_correcta": false
+    },
+    {
+      "id": 3320,
+      "pregunta_id": 870,
+      "orden": 4,
+      "texto": "B37.1",
+      "es_correcta": false
+    },
+    {
+      "id": 3321,
+      "pregunta_id": 871,
+      "orden": 1,
+      "texto": "B20 + B39.3",
+      "es_correcta": true
+    },
+    {
+      "id": 3322,
+      "pregunta_id": 871,
+      "orden": 2,
+      "texto": "B39.3 + B20",
+      "es_correcta": false
+    },
+    {
+      "id": 3323,
+      "pregunta_id": 871,
+      "orden": 3,
+      "texto": "B20 + B39.9",
+      "es_correcta": false
+    },
+    {
+      "id": 3324,
+      "pregunta_id": 871,
+      "orden": 4,
+      "texto": "B20 + B39.4",
+      "es_correcta": false
+    },
+    {
+      "id": 3325,
+      "pregunta_id": 872,
+      "orden": 1,
+      "texto": "B35.3",
+      "es_correcta": true
+    },
+    {
+      "id": 3326,
+      "pregunta_id": 872,
+      "orden": 2,
+      "texto": "B35.9",
+      "es_correcta": false
+    },
+    {
+      "id": 3327,
+      "pregunta_id": 872,
+      "orden": 3,
+      "texto": "B35.1",
+      "es_correcta": false
+    },
+    {
+      "id": 3328,
+      "pregunta_id": 872,
+      "orden": 4,
+      "texto": "B49",
+      "es_correcta": false
+    },
+    {
+      "id": 3329,
+      "pregunta_id": 873,
+      "orden": 1,
+      "texto": "N30.01 + B96.4",
+      "es_correcta": true
+    },
+    {
+      "id": 3330,
+      "pregunta_id": 873,
+      "orden": 2,
+      "texto": "N30.00 + B96.4",
+      "es_correcta": false
+    },
+    {
+      "id": 3331,
+      "pregunta_id": 873,
+      "orden": 3,
+      "texto": "N30.01 + B96.20",
+      "es_correcta": false
+    },
+    {
+      "id": 3332,
+      "pregunta_id": 873,
+      "orden": 4,
+      "texto": "N39.0 + B96.4",
+      "es_correcta": false
+    },
+    {
+      "id": 3333,
+      "pregunta_id": 874,
+      "orden": 1,
+      "texto": "N41.3",
+      "es_correcta": true
+    },
+    {
+      "id": 3334,
+      "pregunta_id": 874,
+      "orden": 2,
+      "texto": "N30.00",
+      "es_correcta": false
+    },
+    {
+      "id": 3335,
+      "pregunta_id": 874,
+      "orden": 3,
+      "texto": "N41.0",
+      "es_correcta": false
+    },
+    {
+      "id": 3336,
+      "pregunta_id": 874,
+      "orden": 4,
+      "texto": "N39.0",
+      "es_correcta": false
+    },
+    {
+      "id": 3337,
+      "pregunta_id": 875,
+      "orden": 1,
+      "texto": "G95.89",
+      "es_correcta": true
+    },
+    {
+      "id": 3338,
+      "pregunta_id": 875,
+      "orden": 2,
+      "texto": "N31.9",
+      "es_correcta": false
+    },
+    {
+      "id": 3339,
+      "pregunta_id": 875,
+      "orden": 3,
+      "texto": "N31.2",
+      "es_correcta": false
+    },
+    {
+      "id": 3340,
+      "pregunta_id": 875,
+      "orden": 4,
+      "texto": "G83.4",
+      "es_correcta": false
+    },
+    {
+      "id": 3341,
+      "pregunta_id": 876,
+      "orden": 1,
+      "texto": "N34.1 + B96.20",
+      "es_correcta": true
+    },
+    {
+      "id": 3342,
+      "pregunta_id": 876,
+      "orden": 2,
+      "texto": "N34.2 + B96.20",
+      "es_correcta": false
+    },
+    {
+      "id": 3343,
+      "pregunta_id": 876,
+      "orden": 3,
+      "texto": "N30.00 + B96.20",
+      "es_correcta": false
+    },
+    {
+      "id": 3344,
+      "pregunta_id": 876,
+      "orden": 4,
+      "texto": "N34.1",
+      "es_correcta": false
+    },
+    {
+      "id": 3345,
+      "pregunta_id": 877,
+      "orden": 1,
+      "texto": "N39.0 + B96.1",
+      "es_correcta": true
+    },
+    {
+      "id": 3346,
+      "pregunta_id": 877,
+      "orden": 2,
+      "texto": "B96.1 + N39.0",
+      "es_correcta": false
+    },
+    {
+      "id": 3347,
+      "pregunta_id": 877,
+      "orden": 3,
+      "texto": "N39.0 + B96.20",
+      "es_correcta": false
+    },
+    {
+      "id": 3348,
+      "pregunta_id": 877,
+      "orden": 4,
+      "texto": "N39.0 + B96.5",
+      "es_correcta": false
+    },
+    {
+      "id": 3349,
+      "pregunta_id": 878,
+      "orden": 1,
+      "texto": "N39.0 + B96.83",
+      "es_correcta": true
+    },
+    {
+      "id": 3350,
+      "pregunta_id": 878,
+      "orden": 2,
+      "texto": "N39.0 + B96.89",
+      "es_correcta": false
+    },
+    {
+      "id": 3351,
+      "pregunta_id": 878,
+      "orden": 3,
+      "texto": "N39.0 + B96.5",
+      "es_correcta": false
+    },
+    {
+      "id": 3352,
+      "pregunta_id": 878,
+      "orden": 4,
+      "texto": "B96.83 + N39.0",
+      "es_correcta": false
+    },
+    {
+      "id": 3353,
+      "pregunta_id": 879,
+      "orden": 1,
+      "texto": "J15.7",
+      "es_correcta": true
+    },
+    {
+      "id": 3354,
+      "pregunta_id": 879,
+      "orden": 2,
+      "texto": "J18.9 + B96.0",
+      "es_correcta": false
+    },
+    {
+      "id": 3355,
+      "pregunta_id": 879,
+      "orden": 3,
+      "texto": "J15.9",
+      "es_correcta": false
+    },
+    {
+      "id": 3356,
+      "pregunta_id": 879,
+      "orden": 4,
+      "texto": "J15.69",
+      "es_correcta": false
+    },
+    {
+      "id": 3357,
+      "pregunta_id": 880,
+      "orden": 1,
+      "texto": "N39.0 + B95.2",
+      "es_correcta": true
+    },
+    {
+      "id": 3358,
+      "pregunta_id": 880,
+      "orden": 2,
+      "texto": "N39.0 + B95.61",
+      "es_correcta": false
+    },
+    {
+      "id": 3359,
+      "pregunta_id": 880,
+      "orden": 3,
+      "texto": "B95.2 + N39.0",
+      "es_correcta": false
+    },
+    {
+      "id": 3360,
+      "pregunta_id": 880,
+      "orden": 4,
+      "texto": "N39.0 + B96.20",
+      "es_correcta": false
+    },
+    {
+      "id": 3361,
+      "pregunta_id": 881,
+      "orden": 1,
+      "texto": "J01.11 + B95.3",
+      "es_correcta": true
+    },
+    {
+      "id": 3362,
+      "pregunta_id": 881,
+      "orden": 2,
+      "texto": "J01.10 + B95.3",
+      "es_correcta": false
+    },
+    {
+      "id": 3363,
+      "pregunta_id": 881,
+      "orden": 3,
+      "texto": "J01.11 + B96.3",
+      "es_correcta": false
+    },
+    {
+      "id": 3364,
+      "pregunta_id": 881,
+      "orden": 4,
+      "texto": "J32.1 + B95.3",
+      "es_correcta": false
+    },
+    {
+      "id": 3365,
+      "pregunta_id": 882,
+      "orden": 1,
+      "texto": "J01.40",
+      "es_correcta": true
+    },
+    {
+      "id": 3366,
+      "pregunta_id": 882,
+      "orden": 2,
+      "texto": "J01.41",
+      "es_correcta": false
+    },
+    {
+      "id": 3367,
+      "pregunta_id": 882,
+      "orden": 3,
+      "texto": "J01.90",
+      "es_correcta": false
+    },
+    {
+      "id": 3368,
+      "pregunta_id": 882,
+      "orden": 4,
+      "texto": "J32.4",
+      "es_correcta": false
+    },
+    {
+      "id": 3369,
+      "pregunta_id": 883,
+      "orden": 1,
+      "texto": "J02.8 + B96.3",
+      "es_correcta": true
+    },
+    {
+      "id": 3370,
+      "pregunta_id": 883,
+      "orden": 2,
+      "texto": "J02.9 + B96.3",
+      "es_correcta": false
+    },
+    {
+      "id": 3371,
+      "pregunta_id": 883,
+      "orden": 3,
+      "texto": "J02.0 + B96.3",
+      "es_correcta": false
+    },
+    {
+      "id": 3372,
+      "pregunta_id": 883,
+      "orden": 4,
+      "texto": "J02.8",
+      "es_correcta": false
+    },
+    {
+      "id": 3373,
+      "pregunta_id": 884,
+      "orden": 1,
+      "texto": "J00",
+      "es_correcta": true
+    },
+    {
+      "id": 3374,
+      "pregunta_id": 884,
+      "orden": 2,
+      "texto": "J06.9",
+      "es_correcta": false
+    },
+    {
+      "id": 3375,
+      "pregunta_id": 884,
+      "orden": 3,
+      "texto": "J31.0",
+      "es_correcta": false
+    },
+    {
+      "id": 3376,
+      "pregunta_id": 884,
+      "orden": 4,
+      "texto": "J02.9",
+      "es_correcta": false
+    },
+    {
+      "id": 3377,
+      "pregunta_id": 885,
+      "orden": 1,
+      "texto": "J02.9",
+      "es_correcta": true
+    },
+    {
+      "id": 3378,
+      "pregunta_id": 885,
+      "orden": 2,
+      "texto": "R07.0",
+      "es_correcta": false
+    },
+    {
+      "id": 3379,
+      "pregunta_id": 885,
+      "orden": 3,
+      "texto": "J00",
+      "es_correcta": false
+    },
+    {
+      "id": 3380,
+      "pregunta_id": 885,
+      "orden": 4,
+      "texto": "J03.90",
+      "es_correcta": false
+    },
+    {
+      "id": 3381,
+      "pregunta_id": 886,
+      "orden": 1,
+      "texto": "K29.20 + F10.20",
+      "es_correcta": true
+    },
+    {
+      "id": 3382,
+      "pregunta_id": 886,
+      "orden": 2,
+      "texto": "F10.20 + K29.20",
+      "es_correcta": false
+    },
+    {
+      "id": 3383,
+      "pregunta_id": 886,
+      "orden": 3,
+      "texto": "K29.00 + F10.20",
+      "es_correcta": false
+    },
+    {
+      "id": 3384,
+      "pregunta_id": 886,
+      "orden": 4,
+      "texto": "K29.20",
+      "es_correcta": false
+    },
+    {
+      "id": 3385,
+      "pregunta_id": 887,
+      "orden": 1,
+      "texto": "K29.41",
+      "es_correcta": true
+    },
+    {
+      "id": 3386,
+      "pregunta_id": 887,
+      "orden": 2,
+      "texto": "K29.40",
+      "es_correcta": false
+    },
+    {
+      "id": 3387,
+      "pregunta_id": 887,
+      "orden": 3,
+      "texto": "K29.51",
+      "es_correcta": false
+    },
+    {
+      "id": 3388,
+      "pregunta_id": 887,
+      "orden": 4,
+      "texto": "K29.71",
+      "es_correcta": false
+    },
+    {
+      "id": 3389,
+      "pregunta_id": 888,
+      "orden": 1,
+      "texto": "K29.60",
+      "es_correcta": true
+    },
+    {
+      "id": 3390,
+      "pregunta_id": 888,
+      "orden": 2,
+      "texto": "K29.50",
+      "es_correcta": false
+    },
+    {
+      "id": 3391,
+      "pregunta_id": 888,
+      "orden": 3,
+      "texto": "K29.70",
+      "es_correcta": false
+    },
+    {
+      "id": 3392,
+      "pregunta_id": 888,
+      "orden": 4,
+      "texto": "K31.89",
+      "es_correcta": false
+    },
+    {
+      "id": 3393,
+      "pregunta_id": 889,
+      "orden": 1,
+      "texto": "K30",
+      "es_correcta": true
+    },
+    {
+      "id": 3394,
+      "pregunta_id": 889,
+      "orden": 2,
+      "texto": "R10.13",
+      "es_correcta": false
+    },
+    {
+      "id": 3395,
+      "pregunta_id": 889,
+      "orden": 3,
+      "texto": "K21.9",
+      "es_correcta": false
+    },
+    {
+      "id": 3396,
+      "pregunta_id": 889,
+      "orden": 4,
+      "texto": "K29.70",
+      "es_correcta": false
+    },
+    {
+      "id": 3397,
+      "pregunta_id": 890,
+      "orden": 1,
+      "texto": "K29.81",
+      "es_correcta": true
+    },
+    {
+      "id": 3398,
+      "pregunta_id": 890,
+      "orden": 2,
+      "texto": "K29.80",
+      "es_correcta": false
+    },
+    {
+      "id": 3399,
+      "pregunta_id": 890,
+      "orden": 3,
+      "texto": "K26.4",
+      "es_correcta": false
+    },
+    {
+      "id": 3400,
+      "pregunta_id": 890,
+      "orden": 4,
+      "texto": "K92.2",
+      "es_correcta": false
+    },
+    {
+      "id": 3401,
+      "pregunta_id": 891,
+      "orden": 1,
+      "texto": "R12",
+      "es_correcta": true
+    },
+    {
+      "id": 3402,
+      "pregunta_id": 891,
+      "orden": 2,
+      "texto": "K21.9",
+      "es_correcta": false
+    },
+    {
+      "id": 3403,
+      "pregunta_id": 891,
+      "orden": 3,
+      "texto": "K30",
+      "es_correcta": false
+    },
+    {
+      "id": 3404,
+      "pregunta_id": 891,
+      "orden": 4,
+      "texto": "K29.70",
+      "es_correcta": false
+    },
+    {
+      "id": 3405,
+      "pregunta_id": 892,
+      "orden": 1,
+      "texto": "C43.31",
+      "es_correcta": true
+    },
+    {
+      "id": 3406,
+      "pregunta_id": 892,
+      "orden": 2,
+      "texto": "C43.39",
+      "es_correcta": false
+    },
+    {
+      "id": 3407,
+      "pregunta_id": 892,
+      "orden": 3,
+      "texto": "C43.30",
+      "es_correcta": false
+    },
+    {
+      "id": 3408,
+      "pregunta_id": 892,
+      "orden": 4,
+      "texto": "C43.4",
+      "es_correcta": false
+    },
+    {
+      "id": 3409,
+      "pregunta_id": 893,
+      "orden": 1,
+      "texto": "C43.62",
+      "es_correcta": true
+    },
+    {
+      "id": 3410,
+      "pregunta_id": 893,
+      "orden": 2,
+      "texto": "C43.61",
+      "es_correcta": false
+    },
+    {
+      "id": 3411,
+      "pregunta_id": 893,
+      "orden": 3,
+      "texto": "C43.60",
+      "es_correcta": false
+    },
+    {
+      "id": 3412,
+      "pregunta_id": 893,
+      "orden": 4,
+      "texto": "C43.59",
+      "es_correcta": false
+    },
+    {
+      "id": 3413,
+      "pregunta_id": 894,
+      "orden": 1,
+      "texto": "C43.71",
+      "es_correcta": true
+    },
+    {
+      "id": 3414,
+      "pregunta_id": 894,
+      "orden": 2,
+      "texto": "C43.72",
+      "es_correcta": false
+    },
+    {
+      "id": 3415,
+      "pregunta_id": 894,
+      "orden": 3,
+      "texto": "C43.70",
+      "es_correcta": false
+    },
+    {
+      "id": 3416,
+      "pregunta_id": 894,
+      "orden": 4,
+      "texto": "C43.9",
+      "es_correcta": false
+    },
+    {
+      "id": 3417,
+      "pregunta_id": 895,
+      "orden": 1,
+      "texto": "C63.2",
+      "es_correcta": true
+    },
+    {
+      "id": 3418,
+      "pregunta_id": 895,
+      "orden": 2,
+      "texto": "C43.59",
+      "es_correcta": false
+    },
+    {
+      "id": 3419,
+      "pregunta_id": 895,
+      "orden": 3,
+      "texto": "C44.99",
+      "es_correcta": false
+    },
+    {
+      "id": 3420,
+      "pregunta_id": 895,
+      "orden": 4,
+      "texto": "C63.9",
+      "es_correcta": false
+    },
+    {
+      "id": 3421,
+      "pregunta_id": 896,
+      "orden": 1,
+      "texto": "D03.59",
+      "es_correcta": true
+    },
+    {
+      "id": 3422,
+      "pregunta_id": 896,
+      "orden": 2,
+      "texto": "C43.59",
+      "es_correcta": false
+    },
+    {
+      "id": 3423,
+      "pregunta_id": 896,
+      "orden": 3,
+      "texto": "D04.5",
+      "es_correcta": false
+    },
+    {
+      "id": 3424,
+      "pregunta_id": 896,
+      "orden": 4,
+      "texto": "D22.5",
+      "es_correcta": false
+    },
+    {
+      "id": 3425,
+      "pregunta_id": 897,
+      "orden": 1,
+      "texto": "C4A.61",
+      "es_correcta": true
+    },
+    {
+      "id": 3426,
+      "pregunta_id": 897,
+      "orden": 2,
+      "texto": "C4A.60",
+      "es_correcta": false
+    },
+    {
+      "id": 3427,
+      "pregunta_id": 897,
+      "orden": 3,
+      "texto": "C4A.62",
+      "es_correcta": false
+    },
+    {
+      "id": 3428,
+      "pregunta_id": 897,
+      "orden": 4,
+      "texto": "C43.61",
+      "es_correcta": false
+    },
+    {
+      "id": 3429,
+      "pregunta_id": 898,
+      "orden": 1,
+      "texto": "C46.0",
+      "es_correcta": true
+    },
+    {
+      "id": 3430,
+      "pregunta_id": 898,
+      "orden": 2,
+      "texto": "C44.99",
+      "es_correcta": false
+    },
+    {
+      "id": 3431,
+      "pregunta_id": 898,
+      "orden": 3,
+      "texto": "C44.90",
+      "es_correcta": false
+    },
+    {
+      "id": 3432,
+      "pregunta_id": 898,
+      "orden": 4,
+      "texto": "C49.9",
+      "es_correcta": false
+    },
+    {
+      "id": 3433,
+      "pregunta_id": 899,
+      "orden": 1,
+      "texto": "C61 + R97.21",
+      "es_correcta": true
+    },
+    {
+      "id": 3434,
+      "pregunta_id": 899,
+      "orden": 2,
+      "texto": "R97.21 + C61",
+      "es_correcta": false
+    },
+    {
+      "id": 3435,
+      "pregunta_id": 899,
+      "orden": 3,
+      "texto": "C61 + R97.20",
+      "es_correcta": false
+    },
+    {
+      "id": 3436,
+      "pregunta_id": 899,
+      "orden": 4,
+      "texto": "Z85.46 + R97.21",
+      "es_correcta": false
+    },
+    {
+      "id": 3437,
+      "pregunta_id": 900,
+      "orden": 1,
+      "texto": "C61 + Z19.1",
+      "es_correcta": true
+    },
+    {
+      "id": 3438,
+      "pregunta_id": 900,
+      "orden": 2,
+      "texto": "C61 + Z19.2",
+      "es_correcta": false
+    },
+    {
+      "id": 3439,
+      "pregunta_id": 900,
+      "orden": 3,
+      "texto": "Z19.1 + C61",
+      "es_correcta": false
+    },
+    {
+      "id": 3440,
+      "pregunta_id": 900,
+      "orden": 4,
+      "texto": "C61",
+      "es_correcta": false
+    },
+    {
+      "id": 3441,
+      "pregunta_id": 901,
+      "orden": 1,
+      "texto": "C63.7",
+      "es_correcta": true
+    },
+    {
+      "id": 3442,
+      "pregunta_id": 901,
+      "orden": 2,
+      "texto": "C61",
+      "es_correcta": false
+    },
+    {
+      "id": 3443,
+      "pregunta_id": 901,
+      "orden": 3,
+      "texto": "C63.9",
+      "es_correcta": false
+    },
+    {
+      "id": 3444,
+      "pregunta_id": 901,
+      "orden": 4,
+      "texto": "C63.8",
+      "es_correcta": false
+    },
+    {
+      "id": 3445,
+      "pregunta_id": 902,
+      "orden": 1,
+      "texto": "C91.11",
+      "es_correcta": true
+    },
+    {
+      "id": 3446,
+      "pregunta_id": 902,
+      "orden": 2,
+      "texto": "C91.10",
+      "es_correcta": false
+    },
+    {
+      "id": 3447,
+      "pregunta_id": 902,
+      "orden": 3,
+      "texto": "C91.12",
+      "es_correcta": false
+    },
+    {
+      "id": 3448,
+      "pregunta_id": 902,
+      "orden": 4,
+      "texto": "C91.01",
+      "es_correcta": false
+    },
+    {
+      "id": 3449,
+      "pregunta_id": 903,
+      "orden": 1,
+      "texto": "C91.12",
+      "es_correcta": true
+    },
+    {
+      "id": 3450,
+      "pregunta_id": 903,
+      "orden": 2,
+      "texto": "C91.11",
+      "es_correcta": false
+    },
+    {
+      "id": 3451,
+      "pregunta_id": 903,
+      "orden": 3,
+      "texto": "C91.10",
+      "es_correcta": false
+    },
+    {
+      "id": 3452,
+      "pregunta_id": 903,
+      "orden": 4,
+      "texto": "C91.02",
+      "es_correcta": false
+    },
+    {
+      "id": 3453,
+      "pregunta_id": 904,
+      "orden": 1,
+      "texto": "C91.40",
+      "es_correcta": true
+    },
+    {
+      "id": 3454,
+      "pregunta_id": 904,
+      "orden": 2,
+      "texto": "C91.41",
+      "es_correcta": false
+    },
+    {
+      "id": 3455,
+      "pregunta_id": 904,
+      "orden": 3,
+      "texto": "C91.10",
+      "es_correcta": false
+    },
+    {
+      "id": 3456,
+      "pregunta_id": 904,
+      "orden": 4,
+      "texto": "C91.30",
+      "es_correcta": false
+    },
+    {
+      "id": 3457,
+      "pregunta_id": 905,
+      "orden": 1,
+      "texto": "C91.00",
+      "es_correcta": true
+    },
+    {
+      "id": 3458,
+      "pregunta_id": 905,
+      "orden": 2,
+      "texto": "C91.01",
+      "es_correcta": false
+    },
+    {
+      "id": 3459,
+      "pregunta_id": 905,
+      "orden": 3,
+      "texto": "C91.02",
+      "es_correcta": false
+    },
+    {
+      "id": 3460,
+      "pregunta_id": 905,
+      "orden": 4,
+      "texto": "C91.10",
+      "es_correcta": false
+    },
+    {
+      "id": 3461,
+      "pregunta_id": 906,
+      "orden": 1,
+      "texto": "Z85.6",
+      "es_correcta": true
+    },
+    {
+      "id": 3462,
+      "pregunta_id": 906,
+      "orden": 2,
+      "texto": "C91.11",
+      "es_correcta": false
+    },
+    {
+      "id": 3463,
+      "pregunta_id": 906,
+      "orden": 3,
+      "texto": "C91.01",
+      "es_correcta": false
+    },
+    {
+      "id": 3464,
+      "pregunta_id": 906,
+      "orden": 4,
+      "texto": "Z85.79",
+      "es_correcta": false
+    },
+    {
+      "id": 3465,
+      "pregunta_id": 907,
+      "orden": 1,
+      "texto": "Z85.71",
+      "es_correcta": true
+    },
+    {
+      "id": 3466,
+      "pregunta_id": 907,
+      "orden": 2,
+      "texto": "C81.90",
+      "es_correcta": false
+    },
+    {
+      "id": 3467,
+      "pregunta_id": 907,
+      "orden": 3,
+      "texto": "Z85.72",
+      "es_correcta": false
+    },
+    {
+      "id": 3468,
+      "pregunta_id": 907,
+      "orden": 4,
+      "texto": "Z85.79",
+      "es_correcta": false
+    },
+    {
+      "id": 3469,
+      "pregunta_id": 908,
+      "orden": 1,
+      "texto": "C79.52",
+      "es_correcta": true
+    },
+    {
+      "id": 3470,
+      "pregunta_id": 908,
+      "orden": 2,
+      "texto": "C79.51",
+      "es_correcta": false
+    },
+    {
+      "id": 3471,
+      "pregunta_id": 908,
+      "orden": 3,
+      "texto": "C90.00",
+      "es_correcta": false
+    },
+    {
+      "id": 3472,
+      "pregunta_id": 908,
+      "orden": 4,
+      "texto": "C77.9",
+      "es_correcta": false
+    },
+    {
+      "id": 3473,
+      "pregunta_id": 909,
+      "orden": 1,
+      "texto": "C92.10 + D61.818",
+      "es_correcta": true
+    },
+    {
+      "id": 3474,
+      "pregunta_id": 909,
+      "orden": 2,
+      "texto": "D61.818 + C92.10",
+      "es_correcta": false
+    },
+    {
+      "id": 3475,
+      "pregunta_id": 909,
+      "orden": 3,
+      "texto": "C92.10",
+      "es_correcta": false
+    },
+    {
+      "id": 3476,
+      "pregunta_id": 909,
+      "orden": 4,
+      "texto": "C92.10 + D61.9",
+      "es_correcta": false
+    },
+    {
+      "id": 3477,
+      "pregunta_id": 910,
+      "orden": 1,
+      "texto": "C50.412 + C77.3",
+      "es_correcta": true
+    },
+    {
+      "id": 3478,
+      "pregunta_id": 910,
+      "orden": 2,
+      "texto": "C77.3 + C50.412",
+      "es_correcta": false
+    },
+    {
+      "id": 3479,
+      "pregunta_id": 910,
+      "orden": 3,
+      "texto": "C50.412 + C77.9",
+      "es_correcta": false
+    },
+    {
+      "id": 3480,
+      "pregunta_id": 910,
+      "orden": 4,
+      "texto": "C50.412 + C79.89",
+      "es_correcta": false
+    },
+    {
+      "id": 3481,
+      "pregunta_id": 911,
+      "orden": 1,
+      "texto": "C80.0",
+      "es_correcta": true
+    },
+    {
+      "id": 3482,
+      "pregunta_id": 911,
+      "orden": 2,
+      "texto": "C80.1",
+      "es_correcta": false
+    },
+    {
+      "id": 3483,
+      "pregunta_id": 911,
+      "orden": 3,
+      "texto": "C79.9",
+      "es_correcta": false
+    },
+    {
+      "id": 3484,
+      "pregunta_id": 911,
+      "orden": 4,
+      "texto": "C79.89",
+      "es_correcta": false
+    },
+    {
+      "id": 3485,
+      "pregunta_id": 912,
+      "orden": 1,
+      "texto": "C78.01",
+      "es_correcta": true
+    },
+    {
+      "id": 3486,
+      "pregunta_id": 912,
+      "orden": 2,
+      "texto": "C78.00",
+      "es_correcta": false
+    },
+    {
+      "id": 3487,
+      "pregunta_id": 912,
+      "orden": 3,
+      "texto": "C78.02",
+      "es_correcta": false
+    },
+    {
+      "id": 3488,
+      "pregunta_id": 912,
+      "orden": 4,
+      "texto": "C34.91",
+      "es_correcta": false
+    },
+    {
+      "id": 3489,
+      "pregunta_id": 913,
+      "orden": 1,
+      "texto": "C18.9 + C79.63",
+      "es_correcta": true
+    },
+    {
+      "id": 3490,
+      "pregunta_id": 913,
+      "orden": 2,
+      "texto": "C18.9 + C79.60",
+      "es_correcta": false
+    },
+    {
+      "id": 3491,
+      "pregunta_id": 913,
+      "orden": 3,
+      "texto": "C18.9 + C79.61",
+      "es_correcta": false
+    },
+    {
+      "id": 3492,
+      "pregunta_id": 913,
+      "orden": 4,
+      "texto": "C79.63 + C18.9",
+      "es_correcta": false
+    },
+    {
+      "id": 3493,
+      "pregunta_id": 914,
+      "orden": 1,
+      "texto": "C79.32",
+      "es_correcta": true
+    },
+    {
+      "id": 3494,
+      "pregunta_id": 914,
+      "orden": 2,
+      "texto": "C79.31",
+      "es_correcta": false
+    },
+    {
+      "id": 3495,
+      "pregunta_id": 914,
+      "orden": 3,
+      "texto": "C79.49",
+      "es_correcta": false
+    },
+    {
+      "id": 3496,
+      "pregunta_id": 914,
+      "orden": 4,
+      "texto": "C79.40",
+      "es_correcta": false
+    },
+    {
+      "id": 3497,
+      "pregunta_id": 915,
+      "orden": 1,
+      "texto": "C79.2",
+      "es_correcta": true
+    },
+    {
+      "id": 3498,
+      "pregunta_id": 915,
+      "orden": 2,
+      "texto": "C43.9",
+      "es_correcta": false
+    },
+    {
+      "id": 3499,
+      "pregunta_id": 915,
+      "orden": 3,
+      "texto": "C44.90",
+      "es_correcta": false
+    },
+    {
+      "id": 3500,
+      "pregunta_id": 915,
+      "orden": 4,
+      "texto": "C79.89",
+      "es_correcta": false
+    },
+    {
+      "id": 3501,
+      "pregunta_id": 916,
+      "orden": 1,
+      "texto": "C34.90 + C79.72",
+      "es_correcta": true
+    },
+    {
+      "id": 3502,
+      "pregunta_id": 916,
+      "orden": 2,
+      "texto": "C34.90 + C79.71",
+      "es_correcta": false
+    },
+    {
+      "id": 3503,
+      "pregunta_id": 916,
+      "orden": 3,
+      "texto": "C79.72 + C34.90",
+      "es_correcta": false
+    },
+    {
+      "id": 3504,
+      "pregunta_id": 916,
+      "orden": 4,
+      "texto": "C34.90 + C79.70",
+      "es_correcta": false
+    },
+    {
+      "id": 3505,
+      "pregunta_id": 917,
+      "orden": 1,
+      "texto": "C32.9 + F10.20 + F17.210",
+      "es_correcta": true
+    },
+    {
+      "id": 3506,
+      "pregunta_id": 917,
+      "orden": 2,
+      "texto": "C32.9 + F10.20",
+      "es_correcta": false
+    },
+    {
+      "id": 3507,
+      "pregunta_id": 917,
+      "orden": 3,
+      "texto": "C32.9 + Z72.0 + F10.20",
+      "es_correcta": false
+    },
+    {
+      "id": 3508,
+      "pregunta_id": 917,
+      "orden": 4,
+      "texto": "F17.210 + C32.9 + F10.20",
+      "es_correcta": false
+    },
+    {
+      "id": 3509,
+      "pregunta_id": 918,
+      "orden": 1,
+      "texto": "C34.32 + Z87.891",
+      "es_correcta": true
+    },
+    {
+      "id": 3510,
+      "pregunta_id": 918,
+      "orden": 2,
+      "texto": "C34.31 + Z87.891",
+      "es_correcta": false
+    },
+    {
+      "id": 3511,
+      "pregunta_id": 918,
+      "orden": 3,
+      "texto": "C34.32 + Z72.0",
+      "es_correcta": false
+    },
+    {
+      "id": 3512,
+      "pregunta_id": 918,
+      "orden": 4,
+      "texto": "C34.92 + Z87.891",
+      "es_correcta": false
+    },
+    {
+      "id": 3513,
+      "pregunta_id": 919,
+      "orden": 1,
+      "texto": "C34.11 + Z77.22",
+      "es_correcta": true
+    },
+    {
+      "id": 3514,
+      "pregunta_id": 919,
+      "orden": 2,
+      "texto": "C34.11 + Z72.0",
+      "es_correcta": false
+    },
+    {
+      "id": 3515,
+      "pregunta_id": 919,
+      "orden": 3,
+      "texto": "C34.11 + Z57.31",
+      "es_correcta": false
+    },
+    {
+      "id": 3516,
+      "pregunta_id": 919,
+      "orden": 4,
+      "texto": "C34.11",
+      "es_correcta": false
+    },
+    {
+      "id": 3517,
+      "pregunta_id": 920,
+      "orden": 1,
+      "texto": "C45.0",
+      "es_correcta": true
+    },
+    {
+      "id": 3518,
+      "pregunta_id": 920,
+      "orden": 2,
+      "texto": "C38.4",
+      "es_correcta": false
+    },
+    {
+      "id": 3519,
+      "pregunta_id": 920,
+      "orden": 3,
+      "texto": "C34.90",
+      "es_correcta": false
+    },
+    {
+      "id": 3520,
+      "pregunta_id": 920,
+      "orden": 4,
+      "texto": "C78.2",
+      "es_correcta": false
+    },
+    {
+      "id": 3521,
+      "pregunta_id": 921,
+      "orden": 1,
+      "texto": "C7A.091",
+      "es_correcta": true
+    },
+    {
+      "id": 3522,
+      "pregunta_id": 921,
+      "orden": 2,
+      "texto": "C37",
+      "es_correcta": false
+    },
+    {
+      "id": 3523,
+      "pregunta_id": 921,
+      "orden": 3,
+      "texto": "D15.0",
+      "es_correcta": false
+    },
+    {
+      "id": 3524,
+      "pregunta_id": 921,
+      "orden": 4,
+      "texto": "C38.1",
+      "es_correcta": false
+    },
+    {
+      "id": 3525,
+      "pregunta_id": 922,
+      "orden": 1,
+      "texto": "D17.24",
+      "es_correcta": true
+    },
+    {
+      "id": 3526,
+      "pregunta_id": 922,
+      "orden": 2,
+      "texto": "D17.23",
+      "es_correcta": false
+    },
+    {
+      "id": 3527,
+      "pregunta_id": 922,
+      "orden": 3,
+      "texto": "D17.20",
+      "es_correcta": false
+    },
+    {
+      "id": 3528,
+      "pregunta_id": 922,
+      "orden": 4,
+      "texto": "D17.1",
+      "es_correcta": false
+    },
+    {
+      "id": 3529,
+      "pregunta_id": 923,
+      "orden": 1,
+      "texto": "D17.0",
+      "es_correcta": true
+    },
+    {
+      "id": 3530,
+      "pregunta_id": 923,
+      "orden": 2,
+      "texto": "D17.1",
+      "es_correcta": false
+    },
+    {
+      "id": 3531,
+      "pregunta_id": 923,
+      "orden": 3,
+      "texto": "D17.39",
+      "es_correcta": false
+    },
+    {
+      "id": 3532,
+      "pregunta_id": 923,
+      "orden": 4,
+      "texto": "D17.9",
+      "es_correcta": false
+    },
+    {
+      "id": 3533,
+      "pregunta_id": 924,
+      "orden": 1,
+      "texto": "D17.79",
+      "es_correcta": true
+    },
+    {
+      "id": 3534,
+      "pregunta_id": 924,
+      "orden": 2,
+      "texto": "D17.5",
+      "es_correcta": false
+    },
+    {
+      "id": 3535,
+      "pregunta_id": 924,
+      "orden": 3,
+      "texto": "D17.9",
+      "es_correcta": false
+    },
+    {
+      "id": 3536,
+      "pregunta_id": 924,
+      "orden": 4,
+      "texto": "D17.72",
+      "es_correcta": false
+    },
+    {
+      "id": 3537,
+      "pregunta_id": 925,
+      "orden": 1,
+      "texto": "D25.0",
+      "es_correcta": true
+    },
+    {
+      "id": 3538,
+      "pregunta_id": 925,
+      "orden": 2,
+      "texto": "D25.1",
+      "es_correcta": false
+    },
+    {
+      "id": 3539,
+      "pregunta_id": 925,
+      "orden": 3,
+      "texto": "D25.2",
+      "es_correcta": false
+    },
+    {
+      "id": 3540,
+      "pregunta_id": 925,
+      "orden": 4,
+      "texto": "D25.9",
+      "es_correcta": false
+    },
+    {
+      "id": 3541,
+      "pregunta_id": 926,
+      "orden": 1,
+      "texto": "D25.2",
+      "es_correcta": true
+    },
+    {
+      "id": 3542,
+      "pregunta_id": 926,
+      "orden": 2,
+      "texto": "D25.1",
+      "es_correcta": false
+    },
+    {
+      "id": 3543,
+      "pregunta_id": 926,
+      "orden": 3,
+      "texto": "D25.0",
+      "es_correcta": false
+    },
+    {
+      "id": 3544,
+      "pregunta_id": 926,
+      "orden": 4,
+      "texto": "D25.9",
+      "es_correcta": false
+    },
+    {
+      "id": 3545,
+      "pregunta_id": 927,
+      "orden": 1,
+      "texto": "Z08 + Z85.118 + Z87.891",
+      "es_correcta": true
+    },
+    {
+      "id": 3546,
+      "pregunta_id": 927,
+      "orden": 2,
+      "texto": "Z85.118 + Z08 + Z87.891",
+      "es_correcta": false
+    },
+    {
+      "id": 3547,
+      "pregunta_id": 927,
+      "orden": 3,
+      "texto": "Z08 + C34.90",
+      "es_correcta": false
+    },
+    {
+      "id": 3548,
+      "pregunta_id": 927,
+      "orden": 4,
+      "texto": "Z08 + Z85.118",
+      "es_correcta": false
+    },
+    {
+      "id": 3549,
+      "pregunta_id": 928,
+      "orden": 1,
+      "texto": "Z08 + Z85.46",
+      "es_correcta": true
+    },
+    {
+      "id": 3550,
+      "pregunta_id": 928,
+      "orden": 2,
+      "texto": "Z85.46 + Z08",
+      "es_correcta": false
+    },
+    {
+      "id": 3551,
+      "pregunta_id": 928,
+      "orden": 3,
+      "texto": "C61 + Z08",
+      "es_correcta": false
+    },
+    {
+      "id": 3552,
+      "pregunta_id": 928,
+      "orden": 4,
+      "texto": "Z08 + C61",
+      "es_correcta": false
+    },
+    {
+      "id": 3553,
+      "pregunta_id": 929,
+      "orden": 1,
+      "texto": "Z85.51",
+      "es_correcta": true
+    },
+    {
+      "id": 3554,
+      "pregunta_id": 929,
+      "orden": 2,
+      "texto": "C67.9",
+      "es_correcta": false
+    },
+    {
+      "id": 3555,
+      "pregunta_id": 929,
+      "orden": 3,
+      "texto": "Z86.008",
+      "es_correcta": false
+    },
+    {
+      "id": 3556,
+      "pregunta_id": 929,
+      "orden": 4,
+      "texto": "Z85.528",
+      "es_correcta": false
+    },
+    {
+      "id": 3557,
+      "pregunta_id": 930,
+      "orden": 1,
+      "texto": "Z86.001",
+      "es_correcta": true
+    },
+    {
+      "id": 3558,
+      "pregunta_id": 930,
+      "orden": 2,
+      "texto": "Z85.41",
+      "es_correcta": false
+    },
+    {
+      "id": 3559,
+      "pregunta_id": 930,
+      "orden": 3,
+      "texto": "D06.9",
+      "es_correcta": false
+    },
+    {
+      "id": 3560,
+      "pregunta_id": 930,
+      "orden": 4,
+      "texto": "Z86.008",
+      "es_correcta": false
+    },
+    {
+      "id": 3561,
+      "pregunta_id": 931,
+      "orden": 1,
+      "texto": "Z93.3",
+      "es_correcta": true
+    },
+    {
+      "id": 3562,
+      "pregunta_id": 931,
+      "orden": 2,
+      "texto": "Z43.3",
+      "es_correcta": false
+    },
+    {
+      "id": 3563,
+      "pregunta_id": 931,
+      "orden": 3,
+      "texto": "K94.09",
+      "es_correcta": false
+    },
+    {
+      "id": 3564,
+      "pregunta_id": 931,
+      "orden": 4,
+      "texto": "Z98.890",
+      "es_correcta": false
+    },
+    {
+      "id": 3565,
+      "pregunta_id": 932,
+      "orden": 1,
+      "texto": "K94.01",
+      "es_correcta": true
+    },
+    {
+      "id": 3566,
+      "pregunta_id": 932,
+      "orden": 2,
+      "texto": "Z93.3",
+      "es_correcta": false
+    },
+    {
+      "id": 3567,
+      "pregunta_id": 932,
+      "orden": 3,
+      "texto": "Z43.3",
+      "es_correcta": false
+    },
+    {
+      "id": 3568,
+      "pregunta_id": 932,
+      "orden": 4,
+      "texto": "K94.09",
+      "es_correcta": false
+    },
+    {
+      "id": 3569,
+      "pregunta_id": 933,
+      "orden": 1,
+      "texto": "Z94.0",
+      "es_correcta": true
+    },
+    {
+      "id": 3570,
+      "pregunta_id": 933,
+      "orden": 2,
+      "texto": "T86.10",
+      "es_correcta": false
+    },
+    {
+      "id": 3571,
+      "pregunta_id": 933,
+      "orden": 3,
+      "texto": "Z99.2",
+      "es_correcta": false
+    },
+    {
+      "id": 3572,
+      "pregunta_id": 933,
+      "orden": 4,
+      "texto": "Z48.22",
+      "es_correcta": false
+    },
+    {
+      "id": 3573,
+      "pregunta_id": 934,
+      "orden": 1,
+      "texto": "Z95.0",
+      "es_correcta": true
+    },
+    {
+      "id": 3574,
+      "pregunta_id": 934,
+      "orden": 2,
+      "texto": "Z95.810",
+      "es_correcta": false
+    },
+    {
+      "id": 3575,
+      "pregunta_id": 934,
+      "orden": 3,
+      "texto": "Z95.2",
+      "es_correcta": false
+    },
+    {
+      "id": 3576,
+      "pregunta_id": 934,
+      "orden": 4,
+      "texto": "Z95.5",
+      "es_correcta": false
+    },
+    {
+      "id": 3577,
+      "pregunta_id": 935,
+      "orden": 1,
+      "texto": "Z99.81",
+      "es_correcta": true
+    },
+    {
+      "id": 3578,
+      "pregunta_id": 935,
+      "orden": 2,
+      "texto": "Z99.11",
+      "es_correcta": false
+    },
+    {
+      "id": 3579,
+      "pregunta_id": 935,
+      "orden": 3,
+      "texto": "Z99.89",
+      "es_correcta": false
+    },
+    {
+      "id": 3580,
+      "pregunta_id": 935,
+      "orden": 4,
+      "texto": "Z99.3",
+      "es_correcta": false
+    },
+    {
+      "id": 3581,
+      "pregunta_id": 936,
+      "orden": 1,
+      "texto": "E11.22 + N18.32 + Z79.4",
+      "es_correcta": true
+    },
+    {
+      "id": 3582,
+      "pregunta_id": 936,
+      "orden": 2,
+      "texto": "N18.32 + E11.22 + Z79.4",
+      "es_correcta": false
+    },
+    {
+      "id": 3583,
+      "pregunta_id": 936,
+      "orden": 3,
+      "texto": "E11.21 + N18.32 + Z79.4",
+      "es_correcta": false
+    },
+    {
+      "id": 3584,
+      "pregunta_id": 936,
+      "orden": 4,
+      "texto": "E11.22 + Z79.4",
+      "es_correcta": false
+    },
+    {
+      "id": 3585,
+      "pregunta_id": 937,
+      "orden": 1,
+      "texto": "E11.21",
+      "es_correcta": true
+    },
+    {
+      "id": 3586,
+      "pregunta_id": 937,
+      "orden": 2,
+      "texto": "E11.22",
+      "es_correcta": false
+    },
+    {
+      "id": 3587,
+      "pregunta_id": 937,
+      "orden": 3,
+      "texto": "E11.29",
+      "es_correcta": false
+    },
+    {
+      "id": 3588,
+      "pregunta_id": 937,
+      "orden": 4,
+      "texto": "E11.65",
+      "es_correcta": false
+    },
+    {
+      "id": 3589,
+      "pregunta_id": 938,
+      "orden": 1,
+      "texto": "E11.29",
+      "es_correcta": true
+    },
+    {
+      "id": 3590,
+      "pregunta_id": 938,
+      "orden": 2,
+      "texto": "E11.21",
+      "es_correcta": false
+    },
+    {
+      "id": 3591,
+      "pregunta_id": 938,
+      "orden": 3,
+      "texto": "E11.22",
+      "es_correcta": false
+    },
+    {
+      "id": 3592,
+      "pregunta_id": 938,
+      "orden": 4,
+      "texto": "E11.69",
+      "es_correcta": false
+    },
+    {
+      "id": 3593,
+      "pregunta_id": 939,
+      "orden": 1,
+      "texto": "E11.3211",
+      "es_correcta": true
+    },
+    {
+      "id": 3594,
+      "pregunta_id": 939,
+      "orden": 2,
+      "texto": "E11.3212",
+      "es_correcta": false
+    },
+    {
+      "id": 3595,
+      "pregunta_id": 939,
+      "orden": 3,
+      "texto": "E11.3291",
+      "es_correcta": false
+    },
+    {
+      "id": 3596,
+      "pregunta_id": 939,
+      "orden": 4,
+      "texto": "E11.3311",
+      "es_correcta": false
+    },
+    {
+      "id": 3597,
+      "pregunta_id": 940,
+      "orden": 1,
+      "texto": "E11.3593",
+      "es_correcta": true
+    },
+    {
+      "id": 3598,
+      "pregunta_id": 940,
+      "orden": 2,
+      "texto": "E11.3592",
+      "es_correcta": false
+    },
+    {
+      "id": 3599,
+      "pregunta_id": 940,
+      "orden": 3,
+      "texto": "E11.3513",
+      "es_correcta": false
+    },
+    {
+      "id": 3600,
+      "pregunta_id": 940,
+      "orden": 4,
+      "texto": "E11.3599",
+      "es_correcta": false
+    },
+    {
+      "id": 3601,
+      "pregunta_id": 941,
+      "orden": 1,
+      "texto": "E11.3522",
+      "es_correcta": true
+    },
+    {
+      "id": 3602,
+      "pregunta_id": 941,
+      "orden": 2,
+      "texto": "E11.3521",
+      "es_correcta": false
+    },
+    {
+      "id": 3603,
+      "pregunta_id": 941,
+      "orden": 3,
+      "texto": "E11.3532",
+      "es_correcta": false
+    },
+    {
+      "id": 3604,
+      "pregunta_id": 941,
+      "orden": 4,
+      "texto": "E11.3542",
+      "es_correcta": false
+    },
+    {
+      "id": 3605,
+      "pregunta_id": 942,
+      "orden": 1,
+      "texto": "E11.3399",
+      "es_correcta": true
+    },
+    {
+      "id": 3606,
+      "pregunta_id": 942,
+      "orden": 2,
+      "texto": "E11.3391",
+      "es_correcta": false
+    },
+    {
+      "id": 3607,
+      "pregunta_id": 942,
+      "orden": 3,
+      "texto": "E11.3299",
+      "es_correcta": false
+    },
+    {
+      "id": 3608,
+      "pregunta_id": 942,
+      "orden": 4,
+      "texto": "E11.3499",
+      "es_correcta": false
+    },
+    {
+      "id": 3609,
+      "pregunta_id": 943,
+      "orden": 1,
+      "texto": "E11.3413",
+      "es_correcta": true
+    },
+    {
+      "id": 3610,
+      "pregunta_id": 943,
+      "orden": 2,
+      "texto": "E11.3411",
+      "es_correcta": false
+    },
+    {
+      "id": 3611,
+      "pregunta_id": 943,
+      "orden": 3,
+      "texto": "E11.3419",
+      "es_correcta": false
+    },
+    {
+      "id": 3612,
+      "pregunta_id": 943,
+      "orden": 4,
+      "texto": "E11.3313",
+      "es_correcta": false
+    },
+    {
+      "id": 3613,
+      "pregunta_id": 944,
+      "orden": 1,
+      "texto": "E11.37X2",
+      "es_correcta": true
+    },
+    {
+      "id": 3614,
+      "pregunta_id": 944,
+      "orden": 2,
+      "texto": "E11.37X1",
+      "es_correcta": false
+    },
+    {
+      "id": 3615,
+      "pregunta_id": 944,
+      "orden": 3,
+      "texto": "E11.37X3",
+      "es_correcta": false
+    },
+    {
+      "id": 3616,
+      "pregunta_id": 944,
+      "orden": 4,
+      "texto": "E11.311",
+      "es_correcta": false
+    },
+    {
+      "id": 3617,
+      "pregunta_id": 945,
+      "orden": 1,
+      "texto": "E11.311",
+      "es_correcta": true
+    },
+    {
+      "id": 3618,
+      "pregunta_id": 945,
+      "orden": 2,
+      "texto": "E11.319",
+      "es_correcta": false
+    },
+    {
+      "id": 3619,
+      "pregunta_id": 945,
+      "orden": 3,
+      "texto": "E11.3211",
+      "es_correcta": false
+    },
+    {
+      "id": 3620,
+      "pregunta_id": 945,
+      "orden": 4,
+      "texto": "E11.39",
+      "es_correcta": false
+    },
+    {
+      "id": 3621,
+      "pregunta_id": 946,
+      "orden": 1,
+      "texto": "E11.40",
+      "es_correcta": true
+    },
+    {
+      "id": 3622,
+      "pregunta_id": 946,
+      "orden": 2,
+      "texto": "E11.42",
+      "es_correcta": false
+    },
+    {
+      "id": 3623,
+      "pregunta_id": 946,
+      "orden": 3,
+      "texto": "E11.49",
+      "es_correcta": false
+    },
+    {
+      "id": 3624,
+      "pregunta_id": 946,
+      "orden": 4,
+      "texto": "E11.9",
+      "es_correcta": false
+    },
+    {
+      "id": 3625,
+      "pregunta_id": 947,
+      "orden": 1,
+      "texto": "E11.43",
+      "es_correcta": true
+    },
+    {
+      "id": 3626,
+      "pregunta_id": 947,
+      "orden": 2,
+      "texto": "E11.40",
+      "es_correcta": false
+    },
+    {
+      "id": 3627,
+      "pregunta_id": 947,
+      "orden": 3,
+      "texto": "E11.42",
+      "es_correcta": false
+    },
+    {
+      "id": 3628,
+      "pregunta_id": 947,
+      "orden": 4,
+      "texto": "E11.49",
+      "es_correcta": false
+    },
+    {
+      "id": 3629,
+      "pregunta_id": 948,
+      "orden": 1,
+      "texto": "E11.44",
+      "es_correcta": true
+    },
+    {
+      "id": 3630,
+      "pregunta_id": 948,
+      "orden": 2,
+      "texto": "E11.42",
+      "es_correcta": false
+    },
+    {
+      "id": 3631,
+      "pregunta_id": 948,
+      "orden": 3,
+      "texto": "E11.49",
+      "es_correcta": false
+    },
+    {
+      "id": 3632,
+      "pregunta_id": 948,
+      "orden": 4,
+      "texto": "E11.41",
+      "es_correcta": false
+    },
+    {
+      "id": 3633,
+      "pregunta_id": 949,
+      "orden": 1,
+      "texto": "E11.52",
+      "es_correcta": true
+    },
+    {
+      "id": 3634,
+      "pregunta_id": 949,
+      "orden": 2,
+      "texto": "E11.51",
+      "es_correcta": false
+    },
+    {
+      "id": 3635,
+      "pregunta_id": 949,
+      "orden": 3,
+      "texto": "E11.59",
+      "es_correcta": false
+    },
+    {
+      "id": 3636,
+      "pregunta_id": 949,
+      "orden": 4,
+      "texto": "E11.69",
+      "es_correcta": false
+    },
+    {
+      "id": 3637,
+      "pregunta_id": 950,
+      "orden": 1,
+      "texto": "E11.610",
+      "es_correcta": true
+    },
+    {
+      "id": 3638,
+      "pregunta_id": 950,
+      "orden": 2,
+      "texto": "E11.618",
+      "es_correcta": false
+    },
+    {
+      "id": 3639,
+      "pregunta_id": 950,
+      "orden": 3,
+      "texto": "E11.69",
+      "es_correcta": false
+    },
+    {
+      "id": 3640,
+      "pregunta_id": 950,
+      "orden": 4,
+      "texto": "E11.49",
+      "es_correcta": false
+    },
+    {
+      "id": 3641,
+      "pregunta_id": 951,
+      "orden": 1,
+      "texto": "E11.620",
+      "es_correcta": true
+    },
+    {
+      "id": 3642,
+      "pregunta_id": 951,
+      "orden": 2,
+      "texto": "E11.621",
+      "es_correcta": false
+    },
+    {
+      "id": 3643,
+      "pregunta_id": 951,
+      "orden": 3,
+      "texto": "E11.622",
+      "es_correcta": false
+    },
+    {
+      "id": 3644,
+      "pregunta_id": 951,
+      "orden": 4,
+      "texto": "E11.628",
+      "es_correcta": false
+    },
+    {
+      "id": 3645,
+      "pregunta_id": 952,
+      "orden": 1,
+      "texto": "E11.621 + L97.411",
+      "es_correcta": true
+    },
+    {
+      "id": 3646,
+      "pregunta_id": 952,
+      "orden": 2,
+      "texto": "L97.411 + E11.621",
+      "es_correcta": false
+    },
+    {
+      "id": 3647,
+      "pregunta_id": 952,
+      "orden": 3,
+      "texto": "E11.622 + L97.411",
+      "es_correcta": false
+    },
+    {
+      "id": 3648,
+      "pregunta_id": 952,
+      "orden": 4,
+      "texto": "E11.621 + L97.511",
+      "es_correcta": false
+    },
+    {
+      "id": 3649,
+      "pregunta_id": 953,
+      "orden": 1,
+      "texto": "E11.630",
+      "es_correcta": true
+    },
+    {
+      "id": 3650,
+      "pregunta_id": 953,
+      "orden": 2,
+      "texto": "E11.638",
+      "es_correcta": false
+    },
+    {
+      "id": 3651,
+      "pregunta_id": 953,
+      "orden": 3,
+      "texto": "E11.69",
+      "es_correcta": false
+    },
+    {
+      "id": 3652,
+      "pregunta_id": 953,
+      "orden": 4,
+      "texto": "K05.30",
+      "es_correcta": false
+    },
+    {
+      "id": 3653,
+      "pregunta_id": 954,
+      "orden": 1,
+      "texto": "E11.649 + E16.A2",
+      "es_correcta": true
+    },
+    {
+      "id": 3654,
+      "pregunta_id": 954,
+      "orden": 2,
+      "texto": "E11.649 + E16.A1",
+      "es_correcta": false
+    },
+    {
+      "id": 3655,
+      "pregunta_id": 954,
+      "orden": 3,
+      "texto": "E11.641 + E16.A2",
+      "es_correcta": false
+    },
+    {
+      "id": 3656,
+      "pregunta_id": 954,
+      "orden": 4,
+      "texto": "E16.A2 + E11.649",
+      "es_correcta": false
+    },
+    {
+      "id": 3657,
+      "pregunta_id": 955,
+      "orden": 1,
+      "texto": "E11.01",
+      "es_correcta": true
+    },
+    {
+      "id": 3658,
+      "pregunta_id": 955,
+      "orden": 2,
+      "texto": "E11.00",
+      "es_correcta": false
+    },
+    {
+      "id": 3659,
+      "pregunta_id": 955,
+      "orden": 3,
+      "texto": "E11.11",
+      "es_correcta": false
+    },
+    {
+      "id": 3660,
+      "pregunta_id": 955,
+      "orden": 4,
+      "texto": "E11.65",
+      "es_correcta": false
+    },
+    {
+      "id": 3661,
+      "pregunta_id": 956,
+      "orden": 1,
+      "texto": "E11.10",
+      "es_correcta": true
+    },
+    {
+      "id": 3662,
+      "pregunta_id": 956,
+      "orden": 2,
+      "texto": "E11.11",
+      "es_correcta": false
+    },
+    {
+      "id": 3663,
+      "pregunta_id": 956,
+      "orden": 3,
+      "texto": "E10.10",
+      "es_correcta": false
+    },
+    {
+      "id": 3664,
+      "pregunta_id": 956,
+      "orden": 4,
+      "texto": "E11.65",
+      "es_correcta": false
+    },
+    {
+      "id": 3665,
+      "pregunta_id": 957,
+      "orden": 1,
+      "texto": "E11.8",
+      "es_correcta": true
+    },
+    {
+      "id": 3666,
+      "pregunta_id": 957,
+      "orden": 2,
+      "texto": "E11.9",
+      "es_correcta": false
+    },
+    {
+      "id": 3667,
+      "pregunta_id": 957,
+      "orden": 3,
+      "texto": "E11.69",
+      "es_correcta": false
+    },
+    {
+      "id": 3668,
+      "pregunta_id": 957,
+      "orden": 4,
+      "texto": "E11.59",
+      "es_correcta": false
+    },
+    {
+      "id": 3669,
+      "pregunta_id": 958,
+      "orden": 1,
+      "texto": "E11.69 + N52.1",
+      "es_correcta": true
+    },
+    {
+      "id": 3670,
+      "pregunta_id": 958,
+      "orden": 2,
+      "texto": "N52.1 + E11.69",
+      "es_correcta": false
+    },
+    {
+      "id": 3671,
+      "pregunta_id": 958,
+      "orden": 3,
+      "texto": "E11.9 + N52.1",
+      "es_correcta": false
+    },
+    {
+      "id": 3672,
+      "pregunta_id": 958,
+      "orden": 4,
+      "texto": "E11.65 + N52.1",
+      "es_correcta": false
+    },
+    {
+      "id": 3673,
+      "pregunta_id": 959,
+      "orden": 1,
+      "texto": "E11.9 + Z79.84",
+      "es_correcta": true
+    },
+    {
+      "id": 3674,
+      "pregunta_id": 959,
+      "orden": 2,
+      "texto": "E11.9 + Z79.4",
+      "es_correcta": false
+    },
+    {
+      "id": 3675,
+      "pregunta_id": 959,
+      "orden": 3,
+      "texto": "Z79.84 + E11.9",
+      "es_correcta": false
+    },
+    {
+      "id": 3676,
+      "pregunta_id": 959,
+      "orden": 4,
+      "texto": "E10.9 + Z79.84",
+      "es_correcta": false
+    },
+    {
+      "id": 3677,
+      "pregunta_id": 960,
+      "orden": 1,
+      "texto": "E11.9 + Z79.85",
+      "es_correcta": true
+    },
+    {
+      "id": 3678,
+      "pregunta_id": 960,
+      "orden": 2,
+      "texto": "E11.9 + Z79.4",
+      "es_correcta": false
+    },
+    {
+      "id": 3679,
+      "pregunta_id": 960,
+      "orden": 3,
+      "texto": "E11.9 + Z79.84",
+      "es_correcta": false
+    },
+    {
+      "id": 3680,
+      "pregunta_id": 960,
+      "orden": 4,
+      "texto": "E11.9",
+      "es_correcta": false
+    },
+    {
+      "id": 3681,
+      "pregunta_id": 961,
+      "orden": 1,
+      "texto": "E11.9 + Z79.4 + Z79.84",
+      "es_correcta": true
+    },
+    {
+      "id": 3682,
+      "pregunta_id": 961,
+      "orden": 2,
+      "texto": "E11.9 + Z79.4",
+      "es_correcta": false
+    },
+    {
+      "id": 3683,
+      "pregunta_id": 961,
+      "orden": 3,
+      "texto": "E11.9 + Z79.84",
+      "es_correcta": false
+    },
+    {
+      "id": 3684,
+      "pregunta_id": 961,
+      "orden": 4,
+      "texto": "E11.9 + Z79.85",
+      "es_correcta": false
+    },
+    {
+      "id": 3685,
+      "pregunta_id": 962,
+      "orden": 1,
+      "texto": "O24.410",
+      "es_correcta": true
+    },
+    {
+      "id": 3686,
+      "pregunta_id": 962,
+      "orden": 2,
+      "texto": "E11.9",
+      "es_correcta": false
+    },
+    {
+      "id": 3687,
+      "pregunta_id": 962,
+      "orden": 3,
+      "texto": "E13.9",
+      "es_correcta": false
+    },
+    {
+      "id": 3688,
+      "pregunta_id": 962,
+      "orden": 4,
+      "texto": "O24.419",
+      "es_correcta": false
+    },
+    {
+      "id": 3689,
+      "pregunta_id": 963,
+      "orden": 1,
+      "texto": "P70.2",
+      "es_correcta": true
+    },
+    {
+      "id": 3690,
+      "pregunta_id": 963,
+      "orden": 2,
+      "texto": "E10.9",
+      "es_correcta": false
+    },
+    {
+      "id": 3691,
+      "pregunta_id": 963,
+      "orden": 3,
+      "texto": "E13.9",
+      "es_correcta": false
+    },
+    {
+      "id": 3692,
+      "pregunta_id": 963,
+      "orden": 4,
+      "texto": "E11.9",
+      "es_correcta": false
+    },
+    {
+      "id": 3693,
+      "pregunta_id": 964,
+      "orden": 1,
+      "texto": "E09.65 + T38.0X5A",
+      "es_correcta": true
+    },
+    {
+      "id": 3694,
+      "pregunta_id": 964,
+      "orden": 2,
+      "texto": "T38.0X5A + E09.65",
+      "es_correcta": false
+    },
+    {
+      "id": 3695,
+      "pregunta_id": 964,
+      "orden": 3,
+      "texto": "E11.65 + T38.0X5A",
+      "es_correcta": false
+    },
+    {
+      "id": 3696,
+      "pregunta_id": 964,
+      "orden": 4,
+      "texto": "E09.65",
+      "es_correcta": false
+    },
+    {
+      "id": 3697,
+      "pregunta_id": 965,
+      "orden": 1,
+      "texto": "E13.9 + Z79.4",
+      "es_correcta": true
+    },
+    {
+      "id": 3698,
+      "pregunta_id": 965,
+      "orden": 2,
+      "texto": "E11.9 + Z79.4",
+      "es_correcta": false
+    },
+    {
+      "id": 3699,
+      "pregunta_id": 965,
+      "orden": 3,
+      "texto": "E10.9 + Z79.4",
+      "es_correcta": false
+    },
+    {
+      "id": 3700,
+      "pregunta_id": 965,
+      "orden": 4,
+      "texto": "E13.9",
+      "es_correcta": false
+    },
+    {
+      "id": 3701,
+      "pregunta_id": 966,
+      "orden": 1,
+      "texto": "E84.9 + E08.9",
+      "es_correcta": true
+    },
+    {
+      "id": 3702,
+      "pregunta_id": 966,
+      "orden": 2,
+      "texto": "E08.9 + E84.9",
+      "es_correcta": false
+    },
+    {
+      "id": 3703,
+      "pregunta_id": 966,
+      "orden": 3,
+      "texto": "E84.9 + E13.9",
+      "es_correcta": false
+    },
+    {
+      "id": 3704,
+      "pregunta_id": 966,
+      "orden": 4,
+      "texto": "E84.9 + E11.9",
+      "es_correcta": false
+    },
+    {
+      "id": 3705,
+      "pregunta_id": 967,
+      "orden": 1,
+      "texto": "E24.9 + E08.9",
+      "es_correcta": true
+    },
+    {
+      "id": 3706,
+      "pregunta_id": 967,
+      "orden": 2,
+      "texto": "E08.9 + E24.9",
+      "es_correcta": false
+    },
+    {
+      "id": 3707,
+      "pregunta_id": 967,
+      "orden": 3,
+      "texto": "E24.9 + E11.9",
+      "es_correcta": false
+    },
+    {
+      "id": 3708,
+      "pregunta_id": 967,
+      "orden": 4,
+      "texto": "E24.9 + E13.9",
+      "es_correcta": false
+    },
+    {
+      "id": 3709,
+      "pregunta_id": 968,
+      "orden": 1,
+      "texto": "Z79.01",
+      "es_correcta": true
+    },
+    {
+      "id": 3710,
+      "pregunta_id": 968,
+      "orden": 2,
+      "texto": "Z79.02",
+      "es_correcta": false
+    },
+    {
+      "id": 3711,
+      "pregunta_id": 968,
+      "orden": 3,
+      "texto": "Z79.82",
+      "es_correcta": false
+    },
+    {
+      "id": 3712,
+      "pregunta_id": 968,
+      "orden": 4,
+      "texto": "Z79.899",
+      "es_correcta": false
+    },
+    {
+      "id": 3713,
+      "pregunta_id": 969,
+      "orden": 1,
+      "texto": "Z79.82",
+      "es_correcta": true
+    },
+    {
+      "id": 3714,
+      "pregunta_id": 969,
+      "orden": 2,
+      "texto": "Z79.01",
+      "es_correcta": false
+    },
+    {
+      "id": 3715,
+      "pregunta_id": 969,
+      "orden": 3,
+      "texto": "Z79.02",
+      "es_correcta": false
+    },
+    {
+      "id": 3716,
+      "pregunta_id": 969,
+      "orden": 4,
+      "texto": "Z79.899",
+      "es_correcta": false
+    },
+    {
+      "id": 3717,
+      "pregunta_id": 970,
+      "orden": 1,
+      "texto": "Z79.52",
+      "es_correcta": true
+    },
+    {
+      "id": 3718,
+      "pregunta_id": 970,
+      "orden": 2,
+      "texto": "Z79.51",
+      "es_correcta": false
+    },
+    {
+      "id": 3719,
+      "pregunta_id": 970,
+      "orden": 3,
+      "texto": "Z79.899",
+      "es_correcta": false
+    },
+    {
+      "id": 3720,
+      "pregunta_id": 970,
+      "orden": 4,
+      "texto": "T38.0X5A",
+      "es_correcta": false
+    },
+    {
+      "id": 3721,
+      "pregunta_id": 971,
+      "orden": 1,
+      "texto": "Z80.3",
+      "es_correcta": true
+    },
+    {
+      "id": 3722,
+      "pregunta_id": 971,
+      "orden": 2,
+      "texto": "Z85.3",
+      "es_correcta": false
+    },
+    {
+      "id": 3723,
+      "pregunta_id": 971,
+      "orden": 3,
+      "texto": "Z80.8",
+      "es_correcta": false
+    },
+    {
+      "id": 3724,
+      "pregunta_id": 971,
+      "orden": 4,
+      "texto": "Z80.9",
+      "es_correcta": false
+    },
+    {
+      "id": 3725,
+      "pregunta_id": 972,
+      "orden": 1,
+      "texto": "Z80.0",
+      "es_correcta": true
+    },
+    {
+      "id": 3726,
+      "pregunta_id": 972,
+      "orden": 2,
+      "texto": "Z85.038",
+      "es_correcta": false
+    },
+    {
+      "id": 3727,
+      "pregunta_id": 972,
+      "orden": 3,
+      "texto": "Z80.8",
+      "es_correcta": false
+    },
+    {
+      "id": 3728,
+      "pregunta_id": 972,
+      "orden": 4,
+      "texto": "Z80.9",
+      "es_correcta": false
+    },
+    {
+      "id": 3729,
+      "pregunta_id": 973,
+      "orden": 1,
+      "texto": "Z83.3",
+      "es_correcta": true
+    },
+    {
+      "id": 3730,
+      "pregunta_id": 973,
+      "orden": 2,
+      "texto": "Z83.49",
+      "es_correcta": false
+    },
+    {
+      "id": 3731,
+      "pregunta_id": 973,
+      "orden": 3,
+      "texto": "Z82.49",
+      "es_correcta": false
+    },
+    {
+      "id": 3732,
+      "pregunta_id": 973,
+      "orden": 4,
+      "texto": "E11.9",
+      "es_correcta": false
+    },
+    {
+      "id": 3733,
+      "pregunta_id": 974,
+      "orden": 1,
+      "texto": "Z82.49",
+      "es_correcta": true
+    },
+    {
+      "id": 3734,
+      "pregunta_id": 974,
+      "orden": 2,
+      "texto": "Z82.3",
+      "es_correcta": false
+    },
+    {
+      "id": 3735,
+      "pregunta_id": 974,
+      "orden": 3,
+      "texto": "Z86.79",
+      "es_correcta": false
+    },
+    {
+      "id": 3736,
+      "pregunta_id": 974,
+      "orden": 4,
+      "texto": "Z80.9",
+      "es_correcta": false
+    },
+    {
+      "id": 3737,
+      "pregunta_id": 975,
+      "orden": 1,
+      "texto": "Z88.0",
+      "es_correcta": true
+    },
+    {
+      "id": 3738,
+      "pregunta_id": 975,
+      "orden": 2,
+      "texto": "Z88.1",
+      "es_correcta": false
+    },
+    {
+      "id": 3739,
+      "pregunta_id": 975,
+      "orden": 3,
+      "texto": "Z88.2",
+      "es_correcta": false
+    },
+    {
+      "id": 3740,
+      "pregunta_id": 975,
+      "orden": 4,
+      "texto": "T36.0X5A",
+      "es_correcta": false
+    },
+    {
+      "id": 3741,
+      "pregunta_id": 976,
+      "orden": 1,
+      "texto": "Z89.611",
+      "es_correcta": true
+    },
+    {
+      "id": 3742,
+      "pregunta_id": 976,
+      "orden": 2,
+      "texto": "Z89.511",
+      "es_correcta": false
+    },
+    {
+      "id": 3743,
+      "pregunta_id": 976,
+      "orden": 3,
+      "texto": "Z89.612",
+      "es_correcta": false
+    },
+    {
+      "id": 3744,
+      "pregunta_id": 976,
+      "orden": 4,
+      "texto": "Z89.619",
+      "es_correcta": false
+    },
+    {
+      "id": 3745,
+      "pregunta_id": 977,
+      "orden": 1,
+      "texto": "Z90.81",
+      "es_correcta": true
+    },
+    {
+      "id": 3746,
+      "pregunta_id": 977,
+      "orden": 2,
+      "texto": "Z90.89",
+      "es_correcta": false
+    },
+    {
+      "id": 3747,
+      "pregunta_id": 977,
+      "orden": 3,
+      "texto": "Z87.440",
+      "es_correcta": false
+    },
+    {
+      "id": 3748,
+      "pregunta_id": 977,
+      "orden": 4,
+      "texto": "Z90.79",
+      "es_correcta": false
+    },
+    {
+      "id": 3749,
+      "pregunta_id": 978,
+      "orden": 1,
+      "texto": "Z90.11",
+      "es_correcta": true
+    },
+    {
+      "id": 3750,
+      "pregunta_id": 978,
+      "orden": 2,
+      "texto": "Z90.12",
+      "es_correcta": false
+    },
+    {
+      "id": 3751,
+      "pregunta_id": 978,
+      "orden": 3,
+      "texto": "Z90.10",
+      "es_correcta": false
+    },
+    {
+      "id": 3752,
+      "pregunta_id": 978,
+      "orden": 4,
+      "texto": "Z85.3",
+      "es_correcta": false
+    },
+    {
+      "id": 3753,
+      "pregunta_id": 979,
+      "orden": 1,
+      "texto": "Z90.710",
+      "es_correcta": true
+    },
+    {
+      "id": 3754,
+      "pregunta_id": 979,
+      "orden": 2,
+      "texto": "Z90.711",
+      "es_correcta": false
+    },
+    {
+      "id": 3755,
+      "pregunta_id": 979,
+      "orden": 3,
+      "texto": "Z90.79",
+      "es_correcta": false
+    },
+    {
+      "id": 3756,
+      "pregunta_id": 979,
+      "orden": 4,
+      "texto": "Z78.9",
+      "es_correcta": false
+    },
+    {
+      "id": 3757,
+      "pregunta_id": 980,
+      "orden": 1,
+      "texto": "Z78.0",
+      "es_correcta": true
+    },
+    {
+      "id": 3758,
+      "pregunta_id": 980,
+      "orden": 2,
+      "texto": "N95.1",
+      "es_correcta": false
+    },
+    {
+      "id": 3759,
+      "pregunta_id": 980,
+      "orden": 3,
+      "texto": "Z78.9",
+      "es_correcta": false
+    },
+    {
+      "id": 3760,
+      "pregunta_id": 980,
+      "orden": 4,
+      "texto": "Z90.710",
+      "es_correcta": false
+    },
+    {
+      "id": 3761,
+      "pregunta_id": 981,
+      "orden": 1,
+      "texto": "Z09 + Z87.440",
+      "es_correcta": true
+    },
+    {
+      "id": 3762,
+      "pregunta_id": 981,
+      "orden": 2,
+      "texto": "Z87.440 + Z09",
+      "es_correcta": false
+    },
+    {
+      "id": 3763,
+      "pregunta_id": 981,
+      "orden": 3,
+      "texto": "N39.0 + Z09",
+      "es_correcta": false
+    },
+    {
+      "id": 3764,
+      "pregunta_id": 981,
+      "orden": 4,
+      "texto": "Z09 + N39.0",
+      "es_correcta": false
+    },
+    {
+      "id": 3765,
+      "pregunta_id": 982,
+      "orden": 1,
+      "texto": "Z86.711",
+      "es_correcta": true
+    },
+    {
+      "id": 3766,
+      "pregunta_id": 982,
+      "orden": 2,
+      "texto": "I26.99",
+      "es_correcta": false
+    },
+    {
+      "id": 3767,
+      "pregunta_id": 982,
+      "orden": 3,
+      "texto": "Z86.718",
+      "es_correcta": false
+    },
+    {
+      "id": 3768,
+      "pregunta_id": 982,
+      "orden": 4,
+      "texto": "Z86.79",
+      "es_correcta": false
+    },
+    {
+      "id": 3769,
+      "pregunta_id": 983,
+      "orden": 1,
+      "texto": "Z92.21",
+      "es_correcta": true
+    },
+    {
+      "id": 3770,
+      "pregunta_id": 983,
+      "orden": 2,
+      "texto": "Z92.3",
+      "es_correcta": false
+    },
+    {
+      "id": 3771,
+      "pregunta_id": 983,
+      "orden": 3,
+      "texto": "Z51.11",
+      "es_correcta": false
+    },
+    {
+      "id": 3772,
+      "pregunta_id": 983,
+      "orden": 4,
+      "texto": "Z79.899",
+      "es_correcta": false
     }
   ],
   "soluciones_codigo": [
@@ -37419,6 +45969,1590 @@ window.BANCO={
       "alt_dp": null,
       "alt_ds": null,
       "patron_dp": null
+    },
+    {
+      "pregunta_id": 797,
+      "dp": "A41.51",
+      "ds": [
+        "N39.0"
+      ],
+      "alt_dp": null,
+      "alt_ds": null,
+      "patron_dp": null
+    },
+    {
+      "pregunta_id": 798,
+      "dp": "U07.1",
+      "ds": [
+        "J12.82"
+      ],
+      "alt_dp": null,
+      "alt_ds": null,
+      "patron_dp": null
+    },
+    {
+      "pregunta_id": 799,
+      "dp": "Z21",
+      "ds": [],
+      "alt_dp": null,
+      "alt_ds": null,
+      "patron_dp": null
+    },
+    {
+      "pregunta_id": 800,
+      "dp": "B20",
+      "ds": [
+        "B37.0"
+      ],
+      "alt_dp": null,
+      "alt_ds": null,
+      "patron_dp": null
+    },
+    {
+      "pregunta_id": 801,
+      "dp": "A15.0",
+      "ds": [],
+      "alt_dp": null,
+      "alt_ds": null,
+      "patron_dp": null
+    },
+    {
+      "pregunta_id": 802,
+      "dp": "A04.71",
+      "ds": [],
+      "alt_dp": null,
+      "alt_ds": null,
+      "patron_dp": null
+    },
+    {
+      "pregunta_id": 803,
+      "dp": "J15.212",
+      "ds": [],
+      "alt_dp": null,
+      "alt_ds": null,
+      "patron_dp": null
+    },
+    {
+      "pregunta_id": 804,
+      "dp": "A08.0",
+      "ds": [],
+      "alt_dp": null,
+      "alt_ds": null,
+      "patron_dp": null
+    },
+    {
+      "pregunta_id": 805,
+      "dp": "C50.412",
+      "ds": [],
+      "alt_dp": null,
+      "alt_ds": null,
+      "patron_dp": null
+    },
+    {
+      "pregunta_id": 806,
+      "dp": "C18.7",
+      "ds": [
+        "C78.7"
+      ],
+      "alt_dp": null,
+      "alt_ds": null,
+      "patron_dp": null
+    },
+    {
+      "pregunta_id": 807,
+      "dp": "Z51.11",
+      "ds": [
+        "C34.11"
+      ],
+      "alt_dp": null,
+      "alt_ds": null,
+      "patron_dp": null
+    },
+    {
+      "pregunta_id": 808,
+      "dp": "D06.9",
+      "ds": [],
+      "alt_dp": null,
+      "alt_ds": null,
+      "patron_dp": null
+    },
+    {
+      "pregunta_id": 809,
+      "dp": "D39.11",
+      "ds": [],
+      "alt_dp": null,
+      "alt_ds": null,
+      "patron_dp": null
+    },
+    {
+      "pregunta_id": 810,
+      "dp": "G89.3",
+      "ds": [
+        "C79.51"
+      ],
+      "alt_dp": null,
+      "alt_ds": null,
+      "patron_dp": null
+    },
+    {
+      "pregunta_id": 811,
+      "dp": "C22.0",
+      "ds": [],
+      "alt_dp": null,
+      "alt_ds": null,
+      "patron_dp": null
+    },
+    {
+      "pregunta_id": 812,
+      "dp": "E11.36",
+      "ds": [],
+      "alt_dp": null,
+      "alt_ds": null,
+      "patron_dp": null
+    },
+    {
+      "pregunta_id": 813,
+      "dp": "E11.65",
+      "ds": [],
+      "alt_dp": null,
+      "alt_ds": null,
+      "patron_dp": null
+    },
+    {
+      "pregunta_id": 814,
+      "dp": "E10.10",
+      "ds": [],
+      "alt_dp": null,
+      "alt_ds": null,
+      "patron_dp": null
+    },
+    {
+      "pregunta_id": 815,
+      "dp": "E10.641",
+      "ds": [],
+      "alt_dp": null,
+      "alt_ds": null,
+      "patron_dp": null
+    },
+    {
+      "pregunta_id": 816,
+      "dp": "E06.3",
+      "ds": [],
+      "alt_dp": null,
+      "alt_ds": null,
+      "patron_dp": null
+    },
+    {
+      "pregunta_id": 817,
+      "dp": "E66.812",
+      "ds": [
+        "Z68.37"
+      ],
+      "alt_dp": null,
+      "alt_ds": null,
+      "patron_dp": null
+    },
+    {
+      "pregunta_id": 818,
+      "dp": "F32.1",
+      "ds": [],
+      "alt_dp": null,
+      "alt_ds": null,
+      "patron_dp": null
+    },
+    {
+      "pregunta_id": 819,
+      "dp": "F20.0",
+      "ds": [],
+      "alt_dp": null,
+      "alt_ds": null,
+      "patron_dp": null
+    },
+    {
+      "pregunta_id": 820,
+      "dp": "F50.012",
+      "ds": [],
+      "alt_dp": null,
+      "alt_ds": null,
+      "patron_dp": null
+    },
+    {
+      "pregunta_id": 821,
+      "dp": "F10.230",
+      "ds": [],
+      "alt_dp": null,
+      "alt_ds": null,
+      "patron_dp": null
+    },
+    {
+      "pregunta_id": 822,
+      "dp": "F10.231",
+      "ds": [],
+      "alt_dp": null,
+      "alt_ds": null,
+      "patron_dp": null
+    },
+    {
+      "pregunta_id": 823,
+      "dp": "G30.1",
+      "ds": [
+        "F02.80"
+      ],
+      "alt_dp": null,
+      "alt_ds": null,
+      "patron_dp": null
+    },
+    {
+      "pregunta_id": 824,
+      "dp": "M05.79",
+      "ds": [],
+      "alt_dp": null,
+      "alt_ds": null,
+      "patron_dp": null
+    },
+    {
+      "pregunta_id": 825,
+      "dp": "I21.4",
+      "ds": [],
+      "alt_dp": null,
+      "alt_ds": null,
+      "patron_dp": null
+    },
+    {
+      "pregunta_id": 826,
+      "dp": "I48.0",
+      "ds": [],
+      "alt_dp": null,
+      "alt_ds": null,
+      "patron_dp": null
+    },
+    {
+      "pregunta_id": 827,
+      "dp": "I11.0",
+      "ds": [
+        "I50.9"
+      ],
+      "alt_dp": null,
+      "alt_ds": null,
+      "patron_dp": null
+    },
+    {
+      "pregunta_id": 828,
+      "dp": "I63.9",
+      "ds": [],
+      "alt_dp": null,
+      "alt_ds": null,
+      "patron_dp": null
+    },
+    {
+      "pregunta_id": 829,
+      "dp": "I82.412",
+      "ds": [],
+      "alt_dp": null,
+      "alt_ds": null,
+      "patron_dp": null
+    },
+    {
+      "pregunta_id": 830,
+      "dp": "I20.0",
+      "ds": [],
+      "alt_dp": null,
+      "alt_ds": null,
+      "patron_dp": null
+    },
+    {
+      "pregunta_id": 831,
+      "dp": "J13",
+      "ds": [],
+      "alt_dp": null,
+      "alt_ds": null,
+      "patron_dp": null
+    },
+    {
+      "pregunta_id": 832,
+      "dp": "J44.1",
+      "ds": [],
+      "alt_dp": null,
+      "alt_ds": null,
+      "patron_dp": null
+    },
+    {
+      "pregunta_id": 833,
+      "dp": "J45.41",
+      "ds": [],
+      "alt_dp": null,
+      "alt_ds": null,
+      "patron_dp": null
+    },
+    {
+      "pregunta_id": 834,
+      "dp": "J93.11",
+      "ds": [],
+      "alt_dp": null,
+      "alt_ds": null,
+      "patron_dp": null
+    },
+    {
+      "pregunta_id": 835,
+      "dp": "J96.01",
+      "ds": [],
+      "alt_dp": null,
+      "alt_ds": null,
+      "patron_dp": null
+    },
+    {
+      "pregunta_id": 836,
+      "dp": "I26.92",
+      "ds": [],
+      "alt_dp": null,
+      "alt_ds": null,
+      "patron_dp": null
+    },
+    {
+      "pregunta_id": 837,
+      "dp": "J90",
+      "ds": [],
+      "alt_dp": null,
+      "alt_ds": null,
+      "patron_dp": null
+    },
+    {
+      "pregunta_id": 838,
+      "dp": "J21.0",
+      "ds": [],
+      "alt_dp": null,
+      "alt_ds": null,
+      "patron_dp": null
+    },
+    {
+      "pregunta_id": 839,
+      "dp": "K35.200",
+      "ds": [],
+      "alt_dp": null,
+      "alt_ds": null,
+      "patron_dp": null
+    },
+    {
+      "pregunta_id": 840,
+      "dp": "K40.90",
+      "ds": [],
+      "alt_dp": null,
+      "alt_ds": null,
+      "patron_dp": null
+    },
+    {
+      "pregunta_id": 841,
+      "dp": "K80.00",
+      "ds": [],
+      "alt_dp": null,
+      "alt_ds": null,
+      "patron_dp": null
+    },
+    {
+      "pregunta_id": 842,
+      "dp": "K50.00",
+      "ds": [],
+      "alt_dp": null,
+      "alt_ds": null,
+      "patron_dp": null
+    },
+    {
+      "pregunta_id": 843,
+      "dp": "K51.50",
+      "ds": [],
+      "alt_dp": null,
+      "alt_ds": null,
+      "patron_dp": null
+    },
+    {
+      "pregunta_id": 844,
+      "dp": "K26.0",
+      "ds": [],
+      "alt_dp": null,
+      "alt_ds": null,
+      "patron_dp": null
+    },
+    {
+      "pregunta_id": 845,
+      "dp": "K85.10",
+      "ds": [],
+      "alt_dp": null,
+      "alt_ds": null,
+      "patron_dp": null
+    },
+    {
+      "pregunta_id": 846,
+      "dp": "K70.31",
+      "ds": [],
+      "alt_dp": null,
+      "alt_ds": null,
+      "patron_dp": null
+    },
+    {
+      "pregunta_id": 847,
+      "dp": "K57.32",
+      "ds": [],
+      "alt_dp": null,
+      "alt_ds": null,
+      "patron_dp": null
+    },
+    {
+      "pregunta_id": 848,
+      "dp": "K21.00",
+      "ds": [],
+      "alt_dp": null,
+      "alt_ds": null,
+      "patron_dp": null
+    },
+    {
+      "pregunta_id": 849,
+      "dp": "J81.0",
+      "ds": [
+        "F17.210"
+      ],
+      "alt_dp": null,
+      "alt_ds": null,
+      "patron_dp": null
+    },
+    {
+      "pregunta_id": 850,
+      "dp": "I50.1",
+      "ds": [],
+      "alt_dp": null,
+      "alt_ds": null,
+      "patron_dp": null
+    },
+    {
+      "pregunta_id": 851,
+      "dp": "J68.1",
+      "ds": [],
+      "alt_dp": null,
+      "alt_ds": null,
+      "patron_dp": null
+    },
+    {
+      "pregunta_id": 852,
+      "dp": "J18.2",
+      "ds": [],
+      "alt_dp": null,
+      "alt_ds": null,
+      "patron_dp": null
+    },
+    {
+      "pregunta_id": 853,
+      "dp": "J80",
+      "ds": [],
+      "alt_dp": null,
+      "alt_ds": null,
+      "patron_dp": null
+    },
+    {
+      "pregunta_id": 854,
+      "dp": "A02.0",
+      "ds": [],
+      "alt_dp": null,
+      "alt_ds": null,
+      "patron_dp": null
+    },
+    {
+      "pregunta_id": 855,
+      "dp": "A02.1",
+      "ds": [],
+      "alt_dp": null,
+      "alt_ds": null,
+      "patron_dp": null
+    },
+    {
+      "pregunta_id": 856,
+      "dp": "A02.24",
+      "ds": [],
+      "alt_dp": null,
+      "alt_ds": null,
+      "patron_dp": null
+    },
+    {
+      "pregunta_id": 857,
+      "dp": "A02.21",
+      "ds": [],
+      "alt_dp": null,
+      "alt_ds": null,
+      "patron_dp": null
+    },
+    {
+      "pregunta_id": 858,
+      "dp": "A23.0",
+      "ds": [],
+      "alt_dp": null,
+      "alt_ds": null,
+      "patron_dp": null
+    },
+    {
+      "pregunta_id": 859,
+      "dp": "A27.0",
+      "ds": [],
+      "alt_dp": null,
+      "alt_ds": null,
+      "patron_dp": null
+    },
+    {
+      "pregunta_id": 860,
+      "dp": "A28.0",
+      "ds": [],
+      "alt_dp": null,
+      "alt_ds": null,
+      "patron_dp": null
+    },
+    {
+      "pregunta_id": 861,
+      "dp": "B27.12",
+      "ds": [],
+      "alt_dp": null,
+      "alt_ds": null,
+      "patron_dp": null
+    },
+    {
+      "pregunta_id": 862,
+      "dp": "B27.01",
+      "ds": [],
+      "alt_dp": null,
+      "alt_ds": null,
+      "patron_dp": null
+    },
+    {
+      "pregunta_id": 863,
+      "dp": "B26.0",
+      "ds": [],
+      "alt_dp": null,
+      "alt_ds": null,
+      "patron_dp": null
+    },
+    {
+      "pregunta_id": 864,
+      "dp": "B30.1",
+      "ds": [],
+      "alt_dp": null,
+      "alt_ds": null,
+      "patron_dp": null
+    },
+    {
+      "pregunta_id": 865,
+      "dp": "B34.9",
+      "ds": [],
+      "alt_dp": null,
+      "alt_ds": null,
+      "patron_dp": null
+    },
+    {
+      "pregunta_id": 866,
+      "dp": "B27.00",
+      "ds": [],
+      "alt_dp": null,
+      "alt_ds": null,
+      "patron_dp": null
+    },
+    {
+      "pregunta_id": 867,
+      "dp": "B37.32",
+      "ds": [],
+      "alt_dp": null,
+      "alt_ds": null,
+      "patron_dp": null
+    },
+    {
+      "pregunta_id": 868,
+      "dp": "B37.42",
+      "ds": [],
+      "alt_dp": null,
+      "alt_ds": null,
+      "patron_dp": null
+    },
+    {
+      "pregunta_id": 869,
+      "dp": "B37.41",
+      "ds": [],
+      "alt_dp": null,
+      "alt_ds": null,
+      "patron_dp": null
+    },
+    {
+      "pregunta_id": 870,
+      "dp": "B37.7",
+      "ds": [],
+      "alt_dp": null,
+      "alt_ds": null,
+      "patron_dp": null
+    },
+    {
+      "pregunta_id": 871,
+      "dp": "B20",
+      "ds": [
+        "B39.3"
+      ],
+      "alt_dp": null,
+      "alt_ds": null,
+      "patron_dp": null
+    },
+    {
+      "pregunta_id": 872,
+      "dp": "B35.3",
+      "ds": [],
+      "alt_dp": null,
+      "alt_ds": null,
+      "patron_dp": null
+    },
+    {
+      "pregunta_id": 873,
+      "dp": "N30.01",
+      "ds": [
+        "B96.4"
+      ],
+      "alt_dp": null,
+      "alt_ds": null,
+      "patron_dp": null
+    },
+    {
+      "pregunta_id": 874,
+      "dp": "N41.3",
+      "ds": [],
+      "alt_dp": null,
+      "alt_ds": null,
+      "patron_dp": null
+    },
+    {
+      "pregunta_id": 875,
+      "dp": "G95.89",
+      "ds": [],
+      "alt_dp": null,
+      "alt_ds": null,
+      "patron_dp": null
+    },
+    {
+      "pregunta_id": 876,
+      "dp": "N34.1",
+      "ds": [
+        "B96.20"
+      ],
+      "alt_dp": null,
+      "alt_ds": null,
+      "patron_dp": null
+    },
+    {
+      "pregunta_id": 877,
+      "dp": "N39.0",
+      "ds": [
+        "B96.1"
+      ],
+      "alt_dp": null,
+      "alt_ds": null,
+      "patron_dp": null
+    },
+    {
+      "pregunta_id": 878,
+      "dp": "N39.0",
+      "ds": [
+        "B96.83"
+      ],
+      "alt_dp": null,
+      "alt_ds": null,
+      "patron_dp": null
+    },
+    {
+      "pregunta_id": 879,
+      "dp": "J15.7",
+      "ds": [],
+      "alt_dp": null,
+      "alt_ds": null,
+      "patron_dp": null
+    },
+    {
+      "pregunta_id": 880,
+      "dp": "N39.0",
+      "ds": [
+        "B95.2"
+      ],
+      "alt_dp": null,
+      "alt_ds": null,
+      "patron_dp": null
+    },
+    {
+      "pregunta_id": 881,
+      "dp": "J01.11",
+      "ds": [
+        "B95.3"
+      ],
+      "alt_dp": null,
+      "alt_ds": null,
+      "patron_dp": null
+    },
+    {
+      "pregunta_id": 882,
+      "dp": "J01.40",
+      "ds": [],
+      "alt_dp": null,
+      "alt_ds": null,
+      "patron_dp": null
+    },
+    {
+      "pregunta_id": 883,
+      "dp": "J02.8",
+      "ds": [
+        "B96.3"
+      ],
+      "alt_dp": null,
+      "alt_ds": null,
+      "patron_dp": null
+    },
+    {
+      "pregunta_id": 884,
+      "dp": "J00",
+      "ds": [],
+      "alt_dp": null,
+      "alt_ds": null,
+      "patron_dp": null
+    },
+    {
+      "pregunta_id": 885,
+      "dp": "J02.9",
+      "ds": [],
+      "alt_dp": null,
+      "alt_ds": null,
+      "patron_dp": null
+    },
+    {
+      "pregunta_id": 886,
+      "dp": "K29.20",
+      "ds": [
+        "F10.20"
+      ],
+      "alt_dp": null,
+      "alt_ds": null,
+      "patron_dp": null
+    },
+    {
+      "pregunta_id": 887,
+      "dp": "K29.41",
+      "ds": [],
+      "alt_dp": null,
+      "alt_ds": null,
+      "patron_dp": null
+    },
+    {
+      "pregunta_id": 888,
+      "dp": "K29.60",
+      "ds": [],
+      "alt_dp": null,
+      "alt_ds": null,
+      "patron_dp": null
+    },
+    {
+      "pregunta_id": 889,
+      "dp": "K30",
+      "ds": [],
+      "alt_dp": null,
+      "alt_ds": null,
+      "patron_dp": null
+    },
+    {
+      "pregunta_id": 890,
+      "dp": "K29.81",
+      "ds": [],
+      "alt_dp": null,
+      "alt_ds": null,
+      "patron_dp": null
+    },
+    {
+      "pregunta_id": 891,
+      "dp": "R12",
+      "ds": [],
+      "alt_dp": null,
+      "alt_ds": null,
+      "patron_dp": null
+    },
+    {
+      "pregunta_id": 892,
+      "dp": "C43.31",
+      "ds": [],
+      "alt_dp": null,
+      "alt_ds": null,
+      "patron_dp": null
+    },
+    {
+      "pregunta_id": 893,
+      "dp": "C43.62",
+      "ds": [],
+      "alt_dp": null,
+      "alt_ds": null,
+      "patron_dp": null
+    },
+    {
+      "pregunta_id": 894,
+      "dp": "C43.71",
+      "ds": [],
+      "alt_dp": null,
+      "alt_ds": null,
+      "patron_dp": null
+    },
+    {
+      "pregunta_id": 895,
+      "dp": "C63.2",
+      "ds": [],
+      "alt_dp": null,
+      "alt_ds": null,
+      "patron_dp": null
+    },
+    {
+      "pregunta_id": 896,
+      "dp": "D03.59",
+      "ds": [],
+      "alt_dp": null,
+      "alt_ds": null,
+      "patron_dp": null
+    },
+    {
+      "pregunta_id": 897,
+      "dp": "C4A.61",
+      "ds": [],
+      "alt_dp": null,
+      "alt_ds": null,
+      "patron_dp": null
+    },
+    {
+      "pregunta_id": 898,
+      "dp": "C46.0",
+      "ds": [],
+      "alt_dp": null,
+      "alt_ds": null,
+      "patron_dp": null
+    },
+    {
+      "pregunta_id": 899,
+      "dp": "C61",
+      "ds": [
+        "R97.21"
+      ],
+      "alt_dp": null,
+      "alt_ds": null,
+      "patron_dp": null
+    },
+    {
+      "pregunta_id": 900,
+      "dp": "C61",
+      "ds": [
+        "Z19.1"
+      ],
+      "alt_dp": null,
+      "alt_ds": null,
+      "patron_dp": null
+    },
+    {
+      "pregunta_id": 901,
+      "dp": "C63.7",
+      "ds": [],
+      "alt_dp": null,
+      "alt_ds": null,
+      "patron_dp": null
+    },
+    {
+      "pregunta_id": 902,
+      "dp": "C91.11",
+      "ds": [],
+      "alt_dp": null,
+      "alt_ds": null,
+      "patron_dp": null
+    },
+    {
+      "pregunta_id": 903,
+      "dp": "C91.12",
+      "ds": [],
+      "alt_dp": null,
+      "alt_ds": null,
+      "patron_dp": null
+    },
+    {
+      "pregunta_id": 904,
+      "dp": "C91.40",
+      "ds": [],
+      "alt_dp": null,
+      "alt_ds": null,
+      "patron_dp": null
+    },
+    {
+      "pregunta_id": 905,
+      "dp": "C91.00",
+      "ds": [],
+      "alt_dp": null,
+      "alt_ds": null,
+      "patron_dp": null
+    },
+    {
+      "pregunta_id": 906,
+      "dp": "Z85.6",
+      "ds": [],
+      "alt_dp": null,
+      "alt_ds": null,
+      "patron_dp": null
+    },
+    {
+      "pregunta_id": 907,
+      "dp": "Z85.71",
+      "ds": [],
+      "alt_dp": null,
+      "alt_ds": null,
+      "patron_dp": null
+    },
+    {
+      "pregunta_id": 908,
+      "dp": "C79.52",
+      "ds": [],
+      "alt_dp": null,
+      "alt_ds": null,
+      "patron_dp": null
+    },
+    {
+      "pregunta_id": 909,
+      "dp": "C92.10",
+      "ds": [
+        "D61.818"
+      ],
+      "alt_dp": null,
+      "alt_ds": null,
+      "patron_dp": null
+    },
+    {
+      "pregunta_id": 910,
+      "dp": "C50.412",
+      "ds": [
+        "C77.3"
+      ],
+      "alt_dp": null,
+      "alt_ds": null,
+      "patron_dp": null
+    },
+    {
+      "pregunta_id": 911,
+      "dp": "C80.0",
+      "ds": [],
+      "alt_dp": null,
+      "alt_ds": null,
+      "patron_dp": null
+    },
+    {
+      "pregunta_id": 912,
+      "dp": "C78.01",
+      "ds": [],
+      "alt_dp": null,
+      "alt_ds": null,
+      "patron_dp": null
+    },
+    {
+      "pregunta_id": 913,
+      "dp": "C18.9",
+      "ds": [
+        "C79.63"
+      ],
+      "alt_dp": null,
+      "alt_ds": null,
+      "patron_dp": null
+    },
+    {
+      "pregunta_id": 914,
+      "dp": "C79.32",
+      "ds": [],
+      "alt_dp": null,
+      "alt_ds": null,
+      "patron_dp": null
+    },
+    {
+      "pregunta_id": 915,
+      "dp": "C79.2",
+      "ds": [],
+      "alt_dp": null,
+      "alt_ds": null,
+      "patron_dp": null
+    },
+    {
+      "pregunta_id": 916,
+      "dp": "C34.90",
+      "ds": [
+        "C79.72"
+      ],
+      "alt_dp": null,
+      "alt_ds": null,
+      "patron_dp": null
+    },
+    {
+      "pregunta_id": 917,
+      "dp": "C32.9",
+      "ds": [
+        "F10.20",
+        "F17.210"
+      ],
+      "alt_dp": null,
+      "alt_ds": null,
+      "patron_dp": null
+    },
+    {
+      "pregunta_id": 918,
+      "dp": "C34.32",
+      "ds": [
+        "Z87.891"
+      ],
+      "alt_dp": null,
+      "alt_ds": null,
+      "patron_dp": null
+    },
+    {
+      "pregunta_id": 919,
+      "dp": "C34.11",
+      "ds": [
+        "Z77.22"
+      ],
+      "alt_dp": null,
+      "alt_ds": null,
+      "patron_dp": null
+    },
+    {
+      "pregunta_id": 920,
+      "dp": "C45.0",
+      "ds": [],
+      "alt_dp": null,
+      "alt_ds": null,
+      "patron_dp": null
+    },
+    {
+      "pregunta_id": 921,
+      "dp": "C7A.091",
+      "ds": [],
+      "alt_dp": null,
+      "alt_ds": null,
+      "patron_dp": null
+    },
+    {
+      "pregunta_id": 922,
+      "dp": "D17.24",
+      "ds": [],
+      "alt_dp": null,
+      "alt_ds": null,
+      "patron_dp": null
+    },
+    {
+      "pregunta_id": 923,
+      "dp": "D17.0",
+      "ds": [],
+      "alt_dp": null,
+      "alt_ds": null,
+      "patron_dp": null
+    },
+    {
+      "pregunta_id": 924,
+      "dp": "D17.79",
+      "ds": [],
+      "alt_dp": null,
+      "alt_ds": null,
+      "patron_dp": null
+    },
+    {
+      "pregunta_id": 925,
+      "dp": "D25.0",
+      "ds": [],
+      "alt_dp": null,
+      "alt_ds": null,
+      "patron_dp": null
+    },
+    {
+      "pregunta_id": 926,
+      "dp": "D25.2",
+      "ds": [],
+      "alt_dp": null,
+      "alt_ds": null,
+      "patron_dp": null
+    },
+    {
+      "pregunta_id": 927,
+      "dp": "Z08",
+      "ds": [
+        "Z85.118",
+        "Z87.891"
+      ],
+      "alt_dp": null,
+      "alt_ds": null,
+      "patron_dp": null
+    },
+    {
+      "pregunta_id": 928,
+      "dp": "Z08",
+      "ds": [
+        "Z85.46"
+      ],
+      "alt_dp": null,
+      "alt_ds": null,
+      "patron_dp": null
+    },
+    {
+      "pregunta_id": 929,
+      "dp": "Z85.51",
+      "ds": [],
+      "alt_dp": null,
+      "alt_ds": null,
+      "patron_dp": null
+    },
+    {
+      "pregunta_id": 930,
+      "dp": "Z86.001",
+      "ds": [],
+      "alt_dp": null,
+      "alt_ds": null,
+      "patron_dp": null
+    },
+    {
+      "pregunta_id": 931,
+      "dp": "Z93.3",
+      "ds": [],
+      "alt_dp": null,
+      "alt_ds": null,
+      "patron_dp": null
+    },
+    {
+      "pregunta_id": 932,
+      "dp": "K94.01",
+      "ds": [],
+      "alt_dp": null,
+      "alt_ds": null,
+      "patron_dp": null
+    },
+    {
+      "pregunta_id": 933,
+      "dp": "Z94.0",
+      "ds": [],
+      "alt_dp": null,
+      "alt_ds": null,
+      "patron_dp": null
+    },
+    {
+      "pregunta_id": 934,
+      "dp": "Z95.0",
+      "ds": [],
+      "alt_dp": null,
+      "alt_ds": null,
+      "patron_dp": null
+    },
+    {
+      "pregunta_id": 935,
+      "dp": "Z99.81",
+      "ds": [],
+      "alt_dp": null,
+      "alt_ds": null,
+      "patron_dp": null
+    },
+    {
+      "pregunta_id": 936,
+      "dp": "E11.22",
+      "ds": [
+        "N18.32",
+        "Z79.4"
+      ],
+      "alt_dp": null,
+      "alt_ds": null,
+      "patron_dp": null
+    },
+    {
+      "pregunta_id": 937,
+      "dp": "E11.21",
+      "ds": [],
+      "alt_dp": null,
+      "alt_ds": null,
+      "patron_dp": null
+    },
+    {
+      "pregunta_id": 938,
+      "dp": "E11.29",
+      "ds": [],
+      "alt_dp": null,
+      "alt_ds": null,
+      "patron_dp": null
+    },
+    {
+      "pregunta_id": 939,
+      "dp": "E11.3211",
+      "ds": [],
+      "alt_dp": null,
+      "alt_ds": null,
+      "patron_dp": null
+    },
+    {
+      "pregunta_id": 940,
+      "dp": "E11.3593",
+      "ds": [],
+      "alt_dp": null,
+      "alt_ds": null,
+      "patron_dp": null
+    },
+    {
+      "pregunta_id": 941,
+      "dp": "E11.3522",
+      "ds": [],
+      "alt_dp": null,
+      "alt_ds": null,
+      "patron_dp": null
+    },
+    {
+      "pregunta_id": 942,
+      "dp": "E11.3399",
+      "ds": [],
+      "alt_dp": null,
+      "alt_ds": null,
+      "patron_dp": null
+    },
+    {
+      "pregunta_id": 943,
+      "dp": "E11.3413",
+      "ds": [],
+      "alt_dp": null,
+      "alt_ds": null,
+      "patron_dp": null
+    },
+    {
+      "pregunta_id": 944,
+      "dp": "E11.37X2",
+      "ds": [],
+      "alt_dp": null,
+      "alt_ds": null,
+      "patron_dp": null
+    },
+    {
+      "pregunta_id": 945,
+      "dp": "E11.311",
+      "ds": [],
+      "alt_dp": null,
+      "alt_ds": null,
+      "patron_dp": null
+    },
+    {
+      "pregunta_id": 946,
+      "dp": "E11.40",
+      "ds": [],
+      "alt_dp": null,
+      "alt_ds": null,
+      "patron_dp": null
+    },
+    {
+      "pregunta_id": 947,
+      "dp": "E11.43",
+      "ds": [],
+      "alt_dp": null,
+      "alt_ds": null,
+      "patron_dp": null
+    },
+    {
+      "pregunta_id": 948,
+      "dp": "E11.44",
+      "ds": [],
+      "alt_dp": null,
+      "alt_ds": null,
+      "patron_dp": null
+    },
+    {
+      "pregunta_id": 949,
+      "dp": "E11.52",
+      "ds": [],
+      "alt_dp": null,
+      "alt_ds": null,
+      "patron_dp": null
+    },
+    {
+      "pregunta_id": 950,
+      "dp": "E11.610",
+      "ds": [],
+      "alt_dp": null,
+      "alt_ds": null,
+      "patron_dp": null
+    },
+    {
+      "pregunta_id": 951,
+      "dp": "E11.620",
+      "ds": [],
+      "alt_dp": null,
+      "alt_ds": null,
+      "patron_dp": null
+    },
+    {
+      "pregunta_id": 952,
+      "dp": "E11.621",
+      "ds": [
+        "L97.411"
+      ],
+      "alt_dp": null,
+      "alt_ds": null,
+      "patron_dp": null
+    },
+    {
+      "pregunta_id": 953,
+      "dp": "E11.630",
+      "ds": [],
+      "alt_dp": null,
+      "alt_ds": null,
+      "patron_dp": null
+    },
+    {
+      "pregunta_id": 954,
+      "dp": "E11.649",
+      "ds": [
+        "E16.A2"
+      ],
+      "alt_dp": null,
+      "alt_ds": null,
+      "patron_dp": null
+    },
+    {
+      "pregunta_id": 955,
+      "dp": "E11.01",
+      "ds": [],
+      "alt_dp": null,
+      "alt_ds": null,
+      "patron_dp": null
+    },
+    {
+      "pregunta_id": 956,
+      "dp": "E11.10",
+      "ds": [],
+      "alt_dp": null,
+      "alt_ds": null,
+      "patron_dp": null
+    },
+    {
+      "pregunta_id": 957,
+      "dp": "E11.8",
+      "ds": [],
+      "alt_dp": null,
+      "alt_ds": null,
+      "patron_dp": null
+    },
+    {
+      "pregunta_id": 958,
+      "dp": "E11.69",
+      "ds": [
+        "N52.1"
+      ],
+      "alt_dp": null,
+      "alt_ds": null,
+      "patron_dp": null
+    },
+    {
+      "pregunta_id": 959,
+      "dp": "E11.9",
+      "ds": [
+        "Z79.84"
+      ],
+      "alt_dp": null,
+      "alt_ds": null,
+      "patron_dp": null
+    },
+    {
+      "pregunta_id": 960,
+      "dp": "E11.9",
+      "ds": [
+        "Z79.85"
+      ],
+      "alt_dp": null,
+      "alt_ds": null,
+      "patron_dp": null
+    },
+    {
+      "pregunta_id": 961,
+      "dp": "E11.9",
+      "ds": [
+        "Z79.4",
+        "Z79.84"
+      ],
+      "alt_dp": null,
+      "alt_ds": null,
+      "patron_dp": null
+    },
+    {
+      "pregunta_id": 962,
+      "dp": "O24.410",
+      "ds": [],
+      "alt_dp": null,
+      "alt_ds": null,
+      "patron_dp": null
+    },
+    {
+      "pregunta_id": 963,
+      "dp": "P70.2",
+      "ds": [],
+      "alt_dp": null,
+      "alt_ds": null,
+      "patron_dp": null
+    },
+    {
+      "pregunta_id": 964,
+      "dp": "E09.65",
+      "ds": [
+        "T38.0X5A"
+      ],
+      "alt_dp": null,
+      "alt_ds": null,
+      "patron_dp": null
+    },
+    {
+      "pregunta_id": 965,
+      "dp": "E13.9",
+      "ds": [
+        "Z79.4"
+      ],
+      "alt_dp": null,
+      "alt_ds": null,
+      "patron_dp": null
+    },
+    {
+      "pregunta_id": 966,
+      "dp": "E84.9",
+      "ds": [
+        "E08.9"
+      ],
+      "alt_dp": null,
+      "alt_ds": null,
+      "patron_dp": null
+    },
+    {
+      "pregunta_id": 967,
+      "dp": "E24.9",
+      "ds": [
+        "E08.9"
+      ],
+      "alt_dp": null,
+      "alt_ds": null,
+      "patron_dp": null
+    },
+    {
+      "pregunta_id": 968,
+      "dp": "Z79.01",
+      "ds": [],
+      "alt_dp": null,
+      "alt_ds": null,
+      "patron_dp": null
+    },
+    {
+      "pregunta_id": 969,
+      "dp": "Z79.82",
+      "ds": [],
+      "alt_dp": null,
+      "alt_ds": null,
+      "patron_dp": null
+    },
+    {
+      "pregunta_id": 970,
+      "dp": "Z79.52",
+      "ds": [],
+      "alt_dp": null,
+      "alt_ds": null,
+      "patron_dp": null
+    },
+    {
+      "pregunta_id": 971,
+      "dp": "Z80.3",
+      "ds": [],
+      "alt_dp": null,
+      "alt_ds": null,
+      "patron_dp": null
+    },
+    {
+      "pregunta_id": 972,
+      "dp": "Z80.0",
+      "ds": [],
+      "alt_dp": null,
+      "alt_ds": null,
+      "patron_dp": null
+    },
+    {
+      "pregunta_id": 973,
+      "dp": "Z83.3",
+      "ds": [],
+      "alt_dp": null,
+      "alt_ds": null,
+      "patron_dp": null
+    },
+    {
+      "pregunta_id": 974,
+      "dp": "Z82.49",
+      "ds": [],
+      "alt_dp": null,
+      "alt_ds": null,
+      "patron_dp": null
+    },
+    {
+      "pregunta_id": 975,
+      "dp": "Z88.0",
+      "ds": [],
+      "alt_dp": null,
+      "alt_ds": null,
+      "patron_dp": null
+    },
+    {
+      "pregunta_id": 976,
+      "dp": "Z89.611",
+      "ds": [],
+      "alt_dp": null,
+      "alt_ds": null,
+      "patron_dp": null
+    },
+    {
+      "pregunta_id": 977,
+      "dp": "Z90.81",
+      "ds": [],
+      "alt_dp": null,
+      "alt_ds": null,
+      "patron_dp": null
+    },
+    {
+      "pregunta_id": 978,
+      "dp": "Z90.11",
+      "ds": [],
+      "alt_dp": null,
+      "alt_ds": null,
+      "patron_dp": null
+    },
+    {
+      "pregunta_id": 979,
+      "dp": "Z90.710",
+      "ds": [],
+      "alt_dp": null,
+      "alt_ds": null,
+      "patron_dp": null
+    },
+    {
+      "pregunta_id": 980,
+      "dp": "Z78.0",
+      "ds": [],
+      "alt_dp": null,
+      "alt_ds": null,
+      "patron_dp": null
+    },
+    {
+      "pregunta_id": 981,
+      "dp": "Z09",
+      "ds": [
+        "Z87.440"
+      ],
+      "alt_dp": null,
+      "alt_ds": null,
+      "patron_dp": null
+    },
+    {
+      "pregunta_id": 982,
+      "dp": "Z86.711",
+      "ds": [],
+      "alt_dp": null,
+      "alt_ds": null,
+      "patron_dp": null
+    },
+    {
+      "pregunta_id": 983,
+      "dp": "Z92.21",
+      "ds": [],
+      "alt_dp": null,
+      "alt_ds": null,
+      "patron_dp": null
     }
   ],
   "pregunta_codigo": [
@@ -38490,6 +48624,1171 @@ window.BANCO={
     {
       "pregunta_id": 794,
       "codigo": "K74.3",
+      "rol": "dp"
+    },
+    {
+      "pregunta_id": 797,
+      "codigo": "A41.51",
+      "rol": "dp"
+    },
+    {
+      "pregunta_id": 797,
+      "codigo": "N39.0",
+      "rol": "ds"
+    },
+    {
+      "pregunta_id": 798,
+      "codigo": "U07.1",
+      "rol": "dp"
+    },
+    {
+      "pregunta_id": 798,
+      "codigo": "J12.82",
+      "rol": "ds"
+    },
+    {
+      "pregunta_id": 799,
+      "codigo": "Z21",
+      "rol": "dp"
+    },
+    {
+      "pregunta_id": 800,
+      "codigo": "B20",
+      "rol": "dp"
+    },
+    {
+      "pregunta_id": 800,
+      "codigo": "B37.0",
+      "rol": "ds"
+    },
+    {
+      "pregunta_id": 801,
+      "codigo": "A15.0",
+      "rol": "dp"
+    },
+    {
+      "pregunta_id": 802,
+      "codigo": "A04.71",
+      "rol": "dp"
+    },
+    {
+      "pregunta_id": 803,
+      "codigo": "J15.212",
+      "rol": "dp"
+    },
+    {
+      "pregunta_id": 804,
+      "codigo": "A08.0",
+      "rol": "dp"
+    },
+    {
+      "pregunta_id": 805,
+      "codigo": "C50.412",
+      "rol": "dp"
+    },
+    {
+      "pregunta_id": 806,
+      "codigo": "C18.7",
+      "rol": "dp"
+    },
+    {
+      "pregunta_id": 806,
+      "codigo": "C78.7",
+      "rol": "ds"
+    },
+    {
+      "pregunta_id": 807,
+      "codigo": "Z51.11",
+      "rol": "dp"
+    },
+    {
+      "pregunta_id": 807,
+      "codigo": "C34.11",
+      "rol": "ds"
+    },
+    {
+      "pregunta_id": 808,
+      "codigo": "D06.9",
+      "rol": "dp"
+    },
+    {
+      "pregunta_id": 809,
+      "codigo": "D39.11",
+      "rol": "dp"
+    },
+    {
+      "pregunta_id": 810,
+      "codigo": "G89.3",
+      "rol": "dp"
+    },
+    {
+      "pregunta_id": 810,
+      "codigo": "C79.51",
+      "rol": "ds"
+    },
+    {
+      "pregunta_id": 811,
+      "codigo": "C22.0",
+      "rol": "dp"
+    },
+    {
+      "pregunta_id": 812,
+      "codigo": "E11.36",
+      "rol": "dp"
+    },
+    {
+      "pregunta_id": 813,
+      "codigo": "E11.65",
+      "rol": "dp"
+    },
+    {
+      "pregunta_id": 814,
+      "codigo": "E10.10",
+      "rol": "dp"
+    },
+    {
+      "pregunta_id": 815,
+      "codigo": "E10.641",
+      "rol": "dp"
+    },
+    {
+      "pregunta_id": 816,
+      "codigo": "E06.3",
+      "rol": "dp"
+    },
+    {
+      "pregunta_id": 817,
+      "codigo": "E66.812",
+      "rol": "dp"
+    },
+    {
+      "pregunta_id": 817,
+      "codigo": "Z68.37",
+      "rol": "ds"
+    },
+    {
+      "pregunta_id": 818,
+      "codigo": "F32.1",
+      "rol": "dp"
+    },
+    {
+      "pregunta_id": 819,
+      "codigo": "F20.0",
+      "rol": "dp"
+    },
+    {
+      "pregunta_id": 820,
+      "codigo": "F50.012",
+      "rol": "dp"
+    },
+    {
+      "pregunta_id": 821,
+      "codigo": "F10.230",
+      "rol": "dp"
+    },
+    {
+      "pregunta_id": 822,
+      "codigo": "F10.231",
+      "rol": "dp"
+    },
+    {
+      "pregunta_id": 823,
+      "codigo": "G30.1",
+      "rol": "dp"
+    },
+    {
+      "pregunta_id": 823,
+      "codigo": "F02.80",
+      "rol": "ds"
+    },
+    {
+      "pregunta_id": 824,
+      "codigo": "M05.79",
+      "rol": "dp"
+    },
+    {
+      "pregunta_id": 825,
+      "codigo": "I21.4",
+      "rol": "dp"
+    },
+    {
+      "pregunta_id": 826,
+      "codigo": "I48.0",
+      "rol": "dp"
+    },
+    {
+      "pregunta_id": 827,
+      "codigo": "I11.0",
+      "rol": "dp"
+    },
+    {
+      "pregunta_id": 827,
+      "codigo": "I50.9",
+      "rol": "ds"
+    },
+    {
+      "pregunta_id": 828,
+      "codigo": "I63.9",
+      "rol": "dp"
+    },
+    {
+      "pregunta_id": 829,
+      "codigo": "I82.412",
+      "rol": "dp"
+    },
+    {
+      "pregunta_id": 830,
+      "codigo": "I20.0",
+      "rol": "dp"
+    },
+    {
+      "pregunta_id": 831,
+      "codigo": "J13",
+      "rol": "dp"
+    },
+    {
+      "pregunta_id": 832,
+      "codigo": "J44.1",
+      "rol": "dp"
+    },
+    {
+      "pregunta_id": 833,
+      "codigo": "J45.41",
+      "rol": "dp"
+    },
+    {
+      "pregunta_id": 834,
+      "codigo": "J93.11",
+      "rol": "dp"
+    },
+    {
+      "pregunta_id": 835,
+      "codigo": "J96.01",
+      "rol": "dp"
+    },
+    {
+      "pregunta_id": 836,
+      "codigo": "I26.92",
+      "rol": "dp"
+    },
+    {
+      "pregunta_id": 837,
+      "codigo": "J90",
+      "rol": "dp"
+    },
+    {
+      "pregunta_id": 838,
+      "codigo": "J21.0",
+      "rol": "dp"
+    },
+    {
+      "pregunta_id": 839,
+      "codigo": "K35.200",
+      "rol": "dp"
+    },
+    {
+      "pregunta_id": 840,
+      "codigo": "K40.90",
+      "rol": "dp"
+    },
+    {
+      "pregunta_id": 841,
+      "codigo": "K80.00",
+      "rol": "dp"
+    },
+    {
+      "pregunta_id": 842,
+      "codigo": "K50.00",
+      "rol": "dp"
+    },
+    {
+      "pregunta_id": 843,
+      "codigo": "K51.50",
+      "rol": "dp"
+    },
+    {
+      "pregunta_id": 844,
+      "codigo": "K26.0",
+      "rol": "dp"
+    },
+    {
+      "pregunta_id": 845,
+      "codigo": "K85.10",
+      "rol": "dp"
+    },
+    {
+      "pregunta_id": 846,
+      "codigo": "K70.31",
+      "rol": "dp"
+    },
+    {
+      "pregunta_id": 847,
+      "codigo": "K57.32",
+      "rol": "dp"
+    },
+    {
+      "pregunta_id": 848,
+      "codigo": "K21.00",
+      "rol": "dp"
+    },
+    {
+      "pregunta_id": 849,
+      "codigo": "J81.0",
+      "rol": "dp"
+    },
+    {
+      "pregunta_id": 849,
+      "codigo": "F17.210",
+      "rol": "ds"
+    },
+    {
+      "pregunta_id": 850,
+      "codigo": "I50.1",
+      "rol": "dp"
+    },
+    {
+      "pregunta_id": 851,
+      "codigo": "J68.1",
+      "rol": "dp"
+    },
+    {
+      "pregunta_id": 852,
+      "codigo": "J18.2",
+      "rol": "dp"
+    },
+    {
+      "pregunta_id": 853,
+      "codigo": "J80",
+      "rol": "dp"
+    },
+    {
+      "pregunta_id": 854,
+      "codigo": "A02.0",
+      "rol": "dp"
+    },
+    {
+      "pregunta_id": 855,
+      "codigo": "A02.1",
+      "rol": "dp"
+    },
+    {
+      "pregunta_id": 856,
+      "codigo": "A02.24",
+      "rol": "dp"
+    },
+    {
+      "pregunta_id": 857,
+      "codigo": "A02.21",
+      "rol": "dp"
+    },
+    {
+      "pregunta_id": 858,
+      "codigo": "A23.0",
+      "rol": "dp"
+    },
+    {
+      "pregunta_id": 859,
+      "codigo": "A27.0",
+      "rol": "dp"
+    },
+    {
+      "pregunta_id": 860,
+      "codigo": "A28.0",
+      "rol": "dp"
+    },
+    {
+      "pregunta_id": 861,
+      "codigo": "B27.12",
+      "rol": "dp"
+    },
+    {
+      "pregunta_id": 862,
+      "codigo": "B27.01",
+      "rol": "dp"
+    },
+    {
+      "pregunta_id": 863,
+      "codigo": "B26.0",
+      "rol": "dp"
+    },
+    {
+      "pregunta_id": 864,
+      "codigo": "B30.1",
+      "rol": "dp"
+    },
+    {
+      "pregunta_id": 865,
+      "codigo": "B34.9",
+      "rol": "dp"
+    },
+    {
+      "pregunta_id": 866,
+      "codigo": "B27.00",
+      "rol": "dp"
+    },
+    {
+      "pregunta_id": 867,
+      "codigo": "B37.32",
+      "rol": "dp"
+    },
+    {
+      "pregunta_id": 868,
+      "codigo": "B37.42",
+      "rol": "dp"
+    },
+    {
+      "pregunta_id": 869,
+      "codigo": "B37.41",
+      "rol": "dp"
+    },
+    {
+      "pregunta_id": 870,
+      "codigo": "B37.7",
+      "rol": "dp"
+    },
+    {
+      "pregunta_id": 871,
+      "codigo": "B20",
+      "rol": "dp"
+    },
+    {
+      "pregunta_id": 871,
+      "codigo": "B39.3",
+      "rol": "ds"
+    },
+    {
+      "pregunta_id": 872,
+      "codigo": "B35.3",
+      "rol": "dp"
+    },
+    {
+      "pregunta_id": 873,
+      "codigo": "N30.01",
+      "rol": "dp"
+    },
+    {
+      "pregunta_id": 873,
+      "codigo": "B96.4",
+      "rol": "ds"
+    },
+    {
+      "pregunta_id": 874,
+      "codigo": "N41.3",
+      "rol": "dp"
+    },
+    {
+      "pregunta_id": 875,
+      "codigo": "G95.89",
+      "rol": "dp"
+    },
+    {
+      "pregunta_id": 876,
+      "codigo": "N34.1",
+      "rol": "dp"
+    },
+    {
+      "pregunta_id": 876,
+      "codigo": "B96.20",
+      "rol": "ds"
+    },
+    {
+      "pregunta_id": 877,
+      "codigo": "N39.0",
+      "rol": "dp"
+    },
+    {
+      "pregunta_id": 877,
+      "codigo": "B96.1",
+      "rol": "ds"
+    },
+    {
+      "pregunta_id": 878,
+      "codigo": "N39.0",
+      "rol": "dp"
+    },
+    {
+      "pregunta_id": 878,
+      "codigo": "B96.83",
+      "rol": "ds"
+    },
+    {
+      "pregunta_id": 879,
+      "codigo": "J15.7",
+      "rol": "dp"
+    },
+    {
+      "pregunta_id": 880,
+      "codigo": "N39.0",
+      "rol": "dp"
+    },
+    {
+      "pregunta_id": 880,
+      "codigo": "B95.2",
+      "rol": "ds"
+    },
+    {
+      "pregunta_id": 881,
+      "codigo": "J01.11",
+      "rol": "dp"
+    },
+    {
+      "pregunta_id": 881,
+      "codigo": "B95.3",
+      "rol": "ds"
+    },
+    {
+      "pregunta_id": 882,
+      "codigo": "J01.40",
+      "rol": "dp"
+    },
+    {
+      "pregunta_id": 883,
+      "codigo": "J02.8",
+      "rol": "dp"
+    },
+    {
+      "pregunta_id": 883,
+      "codigo": "B96.3",
+      "rol": "ds"
+    },
+    {
+      "pregunta_id": 884,
+      "codigo": "J00",
+      "rol": "dp"
+    },
+    {
+      "pregunta_id": 885,
+      "codigo": "J02.9",
+      "rol": "dp"
+    },
+    {
+      "pregunta_id": 886,
+      "codigo": "K29.20",
+      "rol": "dp"
+    },
+    {
+      "pregunta_id": 886,
+      "codigo": "F10.20",
+      "rol": "ds"
+    },
+    {
+      "pregunta_id": 887,
+      "codigo": "K29.41",
+      "rol": "dp"
+    },
+    {
+      "pregunta_id": 888,
+      "codigo": "K29.60",
+      "rol": "dp"
+    },
+    {
+      "pregunta_id": 889,
+      "codigo": "K30",
+      "rol": "dp"
+    },
+    {
+      "pregunta_id": 890,
+      "codigo": "K29.81",
+      "rol": "dp"
+    },
+    {
+      "pregunta_id": 891,
+      "codigo": "R12",
+      "rol": "dp"
+    },
+    {
+      "pregunta_id": 892,
+      "codigo": "C43.31",
+      "rol": "dp"
+    },
+    {
+      "pregunta_id": 893,
+      "codigo": "C43.62",
+      "rol": "dp"
+    },
+    {
+      "pregunta_id": 894,
+      "codigo": "C43.71",
+      "rol": "dp"
+    },
+    {
+      "pregunta_id": 895,
+      "codigo": "C63.2",
+      "rol": "dp"
+    },
+    {
+      "pregunta_id": 896,
+      "codigo": "D03.59",
+      "rol": "dp"
+    },
+    {
+      "pregunta_id": 897,
+      "codigo": "C4A.61",
+      "rol": "dp"
+    },
+    {
+      "pregunta_id": 898,
+      "codigo": "C46.0",
+      "rol": "dp"
+    },
+    {
+      "pregunta_id": 899,
+      "codigo": "C61",
+      "rol": "dp"
+    },
+    {
+      "pregunta_id": 899,
+      "codigo": "R97.21",
+      "rol": "ds"
+    },
+    {
+      "pregunta_id": 900,
+      "codigo": "C61",
+      "rol": "dp"
+    },
+    {
+      "pregunta_id": 900,
+      "codigo": "Z19.1",
+      "rol": "ds"
+    },
+    {
+      "pregunta_id": 901,
+      "codigo": "C63.7",
+      "rol": "dp"
+    },
+    {
+      "pregunta_id": 902,
+      "codigo": "C91.11",
+      "rol": "dp"
+    },
+    {
+      "pregunta_id": 903,
+      "codigo": "C91.12",
+      "rol": "dp"
+    },
+    {
+      "pregunta_id": 904,
+      "codigo": "C91.40",
+      "rol": "dp"
+    },
+    {
+      "pregunta_id": 905,
+      "codigo": "C91.00",
+      "rol": "dp"
+    },
+    {
+      "pregunta_id": 906,
+      "codigo": "Z85.6",
+      "rol": "dp"
+    },
+    {
+      "pregunta_id": 907,
+      "codigo": "Z85.71",
+      "rol": "dp"
+    },
+    {
+      "pregunta_id": 908,
+      "codigo": "C79.52",
+      "rol": "dp"
+    },
+    {
+      "pregunta_id": 909,
+      "codigo": "C92.10",
+      "rol": "dp"
+    },
+    {
+      "pregunta_id": 909,
+      "codigo": "D61.818",
+      "rol": "ds"
+    },
+    {
+      "pregunta_id": 910,
+      "codigo": "C50.412",
+      "rol": "dp"
+    },
+    {
+      "pregunta_id": 910,
+      "codigo": "C77.3",
+      "rol": "ds"
+    },
+    {
+      "pregunta_id": 911,
+      "codigo": "C80.0",
+      "rol": "dp"
+    },
+    {
+      "pregunta_id": 912,
+      "codigo": "C78.01",
+      "rol": "dp"
+    },
+    {
+      "pregunta_id": 913,
+      "codigo": "C18.9",
+      "rol": "dp"
+    },
+    {
+      "pregunta_id": 913,
+      "codigo": "C79.63",
+      "rol": "ds"
+    },
+    {
+      "pregunta_id": 914,
+      "codigo": "C79.32",
+      "rol": "dp"
+    },
+    {
+      "pregunta_id": 915,
+      "codigo": "C79.2",
+      "rol": "dp"
+    },
+    {
+      "pregunta_id": 916,
+      "codigo": "C34.90",
+      "rol": "dp"
+    },
+    {
+      "pregunta_id": 916,
+      "codigo": "C79.72",
+      "rol": "ds"
+    },
+    {
+      "pregunta_id": 917,
+      "codigo": "C32.9",
+      "rol": "dp"
+    },
+    {
+      "pregunta_id": 917,
+      "codigo": "F10.20",
+      "rol": "ds"
+    },
+    {
+      "pregunta_id": 917,
+      "codigo": "F17.210",
+      "rol": "ds"
+    },
+    {
+      "pregunta_id": 918,
+      "codigo": "C34.32",
+      "rol": "dp"
+    },
+    {
+      "pregunta_id": 918,
+      "codigo": "Z87.891",
+      "rol": "ds"
+    },
+    {
+      "pregunta_id": 919,
+      "codigo": "C34.11",
+      "rol": "dp"
+    },
+    {
+      "pregunta_id": 919,
+      "codigo": "Z77.22",
+      "rol": "ds"
+    },
+    {
+      "pregunta_id": 920,
+      "codigo": "C45.0",
+      "rol": "dp"
+    },
+    {
+      "pregunta_id": 921,
+      "codigo": "C7A.091",
+      "rol": "dp"
+    },
+    {
+      "pregunta_id": 922,
+      "codigo": "D17.24",
+      "rol": "dp"
+    },
+    {
+      "pregunta_id": 923,
+      "codigo": "D17.0",
+      "rol": "dp"
+    },
+    {
+      "pregunta_id": 924,
+      "codigo": "D17.79",
+      "rol": "dp"
+    },
+    {
+      "pregunta_id": 925,
+      "codigo": "D25.0",
+      "rol": "dp"
+    },
+    {
+      "pregunta_id": 926,
+      "codigo": "D25.2",
+      "rol": "dp"
+    },
+    {
+      "pregunta_id": 927,
+      "codigo": "Z08",
+      "rol": "dp"
+    },
+    {
+      "pregunta_id": 927,
+      "codigo": "Z85.118",
+      "rol": "ds"
+    },
+    {
+      "pregunta_id": 927,
+      "codigo": "Z87.891",
+      "rol": "ds"
+    },
+    {
+      "pregunta_id": 928,
+      "codigo": "Z08",
+      "rol": "dp"
+    },
+    {
+      "pregunta_id": 928,
+      "codigo": "Z85.46",
+      "rol": "ds"
+    },
+    {
+      "pregunta_id": 929,
+      "codigo": "Z85.51",
+      "rol": "dp"
+    },
+    {
+      "pregunta_id": 930,
+      "codigo": "Z86.001",
+      "rol": "dp"
+    },
+    {
+      "pregunta_id": 931,
+      "codigo": "Z93.3",
+      "rol": "dp"
+    },
+    {
+      "pregunta_id": 932,
+      "codigo": "K94.01",
+      "rol": "dp"
+    },
+    {
+      "pregunta_id": 933,
+      "codigo": "Z94.0",
+      "rol": "dp"
+    },
+    {
+      "pregunta_id": 934,
+      "codigo": "Z95.0",
+      "rol": "dp"
+    },
+    {
+      "pregunta_id": 935,
+      "codigo": "Z99.81",
+      "rol": "dp"
+    },
+    {
+      "pregunta_id": 936,
+      "codigo": "E11.22",
+      "rol": "dp"
+    },
+    {
+      "pregunta_id": 936,
+      "codigo": "N18.32",
+      "rol": "ds"
+    },
+    {
+      "pregunta_id": 936,
+      "codigo": "Z79.4",
+      "rol": "ds"
+    },
+    {
+      "pregunta_id": 937,
+      "codigo": "E11.21",
+      "rol": "dp"
+    },
+    {
+      "pregunta_id": 938,
+      "codigo": "E11.29",
+      "rol": "dp"
+    },
+    {
+      "pregunta_id": 939,
+      "codigo": "E11.3211",
+      "rol": "dp"
+    },
+    {
+      "pregunta_id": 940,
+      "codigo": "E11.3593",
+      "rol": "dp"
+    },
+    {
+      "pregunta_id": 941,
+      "codigo": "E11.3522",
+      "rol": "dp"
+    },
+    {
+      "pregunta_id": 942,
+      "codigo": "E11.3399",
+      "rol": "dp"
+    },
+    {
+      "pregunta_id": 943,
+      "codigo": "E11.3413",
+      "rol": "dp"
+    },
+    {
+      "pregunta_id": 944,
+      "codigo": "E11.37X2",
+      "rol": "dp"
+    },
+    {
+      "pregunta_id": 945,
+      "codigo": "E11.311",
+      "rol": "dp"
+    },
+    {
+      "pregunta_id": 946,
+      "codigo": "E11.40",
+      "rol": "dp"
+    },
+    {
+      "pregunta_id": 947,
+      "codigo": "E11.43",
+      "rol": "dp"
+    },
+    {
+      "pregunta_id": 948,
+      "codigo": "E11.44",
+      "rol": "dp"
+    },
+    {
+      "pregunta_id": 949,
+      "codigo": "E11.52",
+      "rol": "dp"
+    },
+    {
+      "pregunta_id": 950,
+      "codigo": "E11.610",
+      "rol": "dp"
+    },
+    {
+      "pregunta_id": 951,
+      "codigo": "E11.620",
+      "rol": "dp"
+    },
+    {
+      "pregunta_id": 952,
+      "codigo": "E11.621",
+      "rol": "dp"
+    },
+    {
+      "pregunta_id": 952,
+      "codigo": "L97.411",
+      "rol": "ds"
+    },
+    {
+      "pregunta_id": 953,
+      "codigo": "E11.630",
+      "rol": "dp"
+    },
+    {
+      "pregunta_id": 954,
+      "codigo": "E11.649",
+      "rol": "dp"
+    },
+    {
+      "pregunta_id": 954,
+      "codigo": "E16.A2",
+      "rol": "ds"
+    },
+    {
+      "pregunta_id": 955,
+      "codigo": "E11.01",
+      "rol": "dp"
+    },
+    {
+      "pregunta_id": 956,
+      "codigo": "E11.10",
+      "rol": "dp"
+    },
+    {
+      "pregunta_id": 957,
+      "codigo": "E11.8",
+      "rol": "dp"
+    },
+    {
+      "pregunta_id": 958,
+      "codigo": "E11.69",
+      "rol": "dp"
+    },
+    {
+      "pregunta_id": 958,
+      "codigo": "N52.1",
+      "rol": "ds"
+    },
+    {
+      "pregunta_id": 959,
+      "codigo": "E11.9",
+      "rol": "dp"
+    },
+    {
+      "pregunta_id": 959,
+      "codigo": "Z79.84",
+      "rol": "ds"
+    },
+    {
+      "pregunta_id": 960,
+      "codigo": "E11.9",
+      "rol": "dp"
+    },
+    {
+      "pregunta_id": 960,
+      "codigo": "Z79.85",
+      "rol": "ds"
+    },
+    {
+      "pregunta_id": 961,
+      "codigo": "E11.9",
+      "rol": "dp"
+    },
+    {
+      "pregunta_id": 961,
+      "codigo": "Z79.4",
+      "rol": "ds"
+    },
+    {
+      "pregunta_id": 961,
+      "codigo": "Z79.84",
+      "rol": "ds"
+    },
+    {
+      "pregunta_id": 962,
+      "codigo": "O24.410",
+      "rol": "dp"
+    },
+    {
+      "pregunta_id": 963,
+      "codigo": "P70.2",
+      "rol": "dp"
+    },
+    {
+      "pregunta_id": 964,
+      "codigo": "E09.65",
+      "rol": "dp"
+    },
+    {
+      "pregunta_id": 964,
+      "codigo": "T38.0X5A",
+      "rol": "ds"
+    },
+    {
+      "pregunta_id": 965,
+      "codigo": "E13.9",
+      "rol": "dp"
+    },
+    {
+      "pregunta_id": 965,
+      "codigo": "Z79.4",
+      "rol": "ds"
+    },
+    {
+      "pregunta_id": 966,
+      "codigo": "E84.9",
+      "rol": "dp"
+    },
+    {
+      "pregunta_id": 966,
+      "codigo": "E08.9",
+      "rol": "ds"
+    },
+    {
+      "pregunta_id": 967,
+      "codigo": "E24.9",
+      "rol": "dp"
+    },
+    {
+      "pregunta_id": 967,
+      "codigo": "E08.9",
+      "rol": "ds"
+    },
+    {
+      "pregunta_id": 968,
+      "codigo": "Z79.01",
+      "rol": "dp"
+    },
+    {
+      "pregunta_id": 969,
+      "codigo": "Z79.82",
+      "rol": "dp"
+    },
+    {
+      "pregunta_id": 970,
+      "codigo": "Z79.52",
+      "rol": "dp"
+    },
+    {
+      "pregunta_id": 971,
+      "codigo": "Z80.3",
+      "rol": "dp"
+    },
+    {
+      "pregunta_id": 972,
+      "codigo": "Z80.0",
+      "rol": "dp"
+    },
+    {
+      "pregunta_id": 973,
+      "codigo": "Z83.3",
+      "rol": "dp"
+    },
+    {
+      "pregunta_id": 974,
+      "codigo": "Z82.49",
+      "rol": "dp"
+    },
+    {
+      "pregunta_id": 975,
+      "codigo": "Z88.0",
+      "rol": "dp"
+    },
+    {
+      "pregunta_id": 976,
+      "codigo": "Z89.611",
+      "rol": "dp"
+    },
+    {
+      "pregunta_id": 977,
+      "codigo": "Z90.81",
+      "rol": "dp"
+    },
+    {
+      "pregunta_id": 978,
+      "codigo": "Z90.11",
+      "rol": "dp"
+    },
+    {
+      "pregunta_id": 979,
+      "codigo": "Z90.710",
+      "rol": "dp"
+    },
+    {
+      "pregunta_id": 980,
+      "codigo": "Z78.0",
+      "rol": "dp"
+    },
+    {
+      "pregunta_id": 981,
+      "codigo": "Z09",
+      "rol": "dp"
+    },
+    {
+      "pregunta_id": 981,
+      "codigo": "Z87.440",
+      "rol": "ds"
+    },
+    {
+      "pregunta_id": 982,
+      "codigo": "Z86.711",
+      "rol": "dp"
+    },
+    {
+      "pregunta_id": 983,
+      "codigo": "Z92.21",
       "rol": "dp"
     }
   ],
